@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pedro Lima | Copywriter e estrategista de marketing no Rio de Janeiro</title>
-<meta name="description" content="Copywriter e estrategista de marketing. Páginas de venda, anúncios, tráfego pago e roteiros, com resultados reais: R$ 260 mil em uma página de vendas e nota 5,0 de clientes.">
+<title>Pedro Lima | Copywriter freelancer e estrategista de marketing digital no RJ</title>
+<meta name="description" content="Copywriter freelancer e estrategista de marketing digital no Rio de Janeiro. Copy de conversão, páginas de venda, gestão de tráfego pago (Meta e Google Ads) e roteiros para YouTube.">
 <meta name="author" content="Pedro Lima">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#12233D">
@@ -175,6 +175,66 @@ html[lang="en"] .quote .en{display:block}
 .about{display:grid;grid-template-columns:300px 1fr;gap:64px}
 .about p{font-family:var(--serif);font-size:21px;line-height:1.6;margin:0 0 18px;max-width:62ch}
 
+
+/* case explorer */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-24px 0 28px}
+.chip{font:600 14px var(--display);padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;grid-auto-flow:dense}
+.cases .case{display:block;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--white);overflow:hidden;transition:border-color .2s, box-shadow .2s}
+.cases .case:last-child{border-bottom:1px solid var(--line)}
+.cases .case:hover{border-color:var(--ink)}
+.cases .case.open{grid-column:1/-1;border-color:var(--ink);box-shadow:8px 8px 0 var(--marker)}
+.cases .case.gone{display:none}
+.case-top{all:unset;box-sizing:border-box;display:grid;width:100%;padding:28px 28px 24px;cursor:pointer;position:relative;gap:6px;align-content:start;min-height:100%}
+.case-top:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
+.case-top .num{font-weight:800;font-size:clamp(34px,3.6vw,48px);line-height:.95;letter-spacing:-.04em}
+.case-top small{font-size:14px;color:var(--slate);line-height:1.4;margin-bottom:14px}
+.case-top .ct{font-weight:700;font-size:19px;line-height:1.25}
+.case-top .tags{font-size:13px;color:var(--slate);margin-top:6px}
+.case-top .plus{position:absolute;top:24px;right:24px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);transition:transform .3s, background .2s}
+.case-top .plus::before,.case-top .plus::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+.case-top .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.case.open .plus{transform:rotate(45deg);background:var(--marker);border-color:var(--marker)}
+.case-body{padding:0 28px 28px;max-width:80ch}
+.case-body p{margin:0 0 10px;font-family:var(--serif);font-size:20px;line-height:1.55}
+.cases .case.open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:start}
+.case.open .case-body{padding:28px 72px 28px 0}
+@media (max-width:760px){.cases .case.open{display:block}.case.open .case-body{padding:0 28px 28px}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* project explorer */
+.explorer{display:grid;grid-template-columns:340px 1fr;border:1px solid var(--line);border-radius:12px;background:var(--white);overflow:hidden}
+.xlist{display:flex;flex-direction:column;border-right:1px solid var(--line);max-height:520px;overflow:auto}
+.xlist button{all:unset;box-sizing:border-box;cursor:pointer;padding:16px 22px;border-bottom:1px solid var(--line);display:grid;gap:2px;font-weight:600;font-size:16px;line-height:1.3;transition:background .15s}
+.xlist button .sec{font-size:12px;font-weight:600;color:var(--slate)}
+.xlist button:hover{background:var(--paper)}
+.xlist button[aria-selected="true"]{background:var(--ink);color:var(--white)}
+.xlist button[aria-selected="true"] .sec{color:var(--marker)}
+.xlist button:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
+.xpanels{padding:44px 48px;display:flex;align-items:center}
+.xpanel .sec{display:inline-block;font-size:13px;font-weight:700;background:var(--marker);padding:4px 10px;border-radius:4px}
+.xpanel h3{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.02em;margin:16px 0 14px}
+.xpanel p{margin:0;font-family:var(--serif);font-size:21px;line-height:1.55;max-width:56ch}
+
+.shots.one{grid-template-columns:minmax(0,560px)}
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 48px 22px 0;font-weight:700;font-size:19px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{margin:0 0 22px;color:var(--slate);font-size:17px;max-width:70ch}
+@media (max-width:960px){
+  .cases{grid-template-columns:1fr 1fr}
+  .explorer{grid-template-columns:1fr}
+  .xlist{flex-direction:row;max-height:none;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .xlist button{flex:0 0 auto;border-bottom:0;border-right:1px solid var(--line);max-width:240px}
+  .xpanels{padding:28px 24px}
+}
+@media (max-width:560px){ .cases{grid-template-columns:1fr} .filters{margin-top:-8px} }
+
 /* contact + form */
 .contact{background:var(--signal);color:var(--white)}
 .contact .wrap{padding-top:96px;padding-bottom:96px;display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
@@ -246,6 +306,13 @@ fbq('init', '29353461717657229');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=29353461717657229&ev=PageView&noscript=1"></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quanto custa contratar um copywriter freelancer?","acceptedAnswer":{"@type":"Answer","text":"Os valores de entrada são R$ 690 para estratégia e posicionamento, R$ 1.200 por página de vendas ou landing page, R$ 1.200 por mês para gestão de tráfego pago (fora a verba dos anúncios) e R$ 350 por roteiro de vídeo longo. O preço final depende do escopo."}},
+{"@type":"Question","name":"Você atende empresas fora do Rio de Janeiro?","acceptedAnswer":{"@type":"Answer","text":"Sim. Trabalho à distância com empresas de todo o Brasil e de fora, em português e em inglês."}},
+{"@type":"Question","name":"Você faz gestão de tráfego pago no Meta Ads e no Google Ads?","acceptedAnswer":{"@type":"Answer","text":"Sim. Planejo e rodo campanhas no Meta e no Google, com funil para WhatsApp, formulário ou landing page, e acompanho os números para ajustar o que não está performando."}},
+{"@type":"Question","name":"Como funciona o pagamento?","acceptedAnswer":{"@type":"Answer","text":"50% no início e 50% na entrega."}}]}
+</script>
 </head>
 <body>
 
@@ -271,14 +338,14 @@ fbq('track', 'PageView');
     <div class="wrap">
       <div>
         <h1 data-i18n="h1">Copy e estratégia que <span class="mark">viram faturamento</span>.</h1>
-        <p class="lede" data-i18n="lede">Sou copywriter e estrategista de marketing. Escrevo páginas, anúncios e roteiros, monto o funil e cuido do tráfego, sempre olhando para o problema de negócio que está por trás do texto.</p>
+        <p class="lede" data-i18n="lede">Sou copywriter freelancer e estrategista de marketing digital no Rio de Janeiro. Escrevo páginas de venda, anúncios e roteiros, monto o funil e faço a gestão de tráfego pago, sempre olhando para o problema de negócio que está por trás do texto.</p>
         <div class="ctas">
           <a class="btn solid" href="#contato" data-i18n="cta0">Pedir orçamento</a>
           <a class="btn ghost" href="https://wa.me/5521974515911" target="_blank" rel="noopener" data-i18n="cta1">Falar no WhatsApp</a>
         </div>
       </div>
       <figure class="portrait">
-        <img src="pedro.jpg" alt="Foto de Pedro Lima" width="320" height="400">
+        <img src="pedro.jpg" alt="Pedro Lima, copywriter freelancer e estrategista de marketing digital no Rio de Janeiro" width="320" height="400">
         <figcaption><strong>Pedro Lima</strong><span data-i18n="cap">Rio de Janeiro. Atende empresas do Brasil e de fora.</span></figcaption>
       </figure>
     </div>
@@ -287,7 +354,7 @@ fbq('track', 'PageView');
   <div class="ledger">
     <div class="wrap">
       <ul>
-        <li><b>#20</b><span data-i18n="l1">no Brasil em Marketing e Vendas no ranking da Workana, entre 15,6 milhões de usuários</span><button class="proof" type="button" data-print="ranking" data-i18n="seeprint">Ver o print</button></li>
+        <li><b>Top 1%</b><span data-i18n="l1">nível HERO na Workana: entre os melhores freelancers de marketing e vendas do Brasil</span><button class="proof" type="button" data-print="perfil" data-i18n="seeprint">Ver o print</button></li>
         <li><b>5,0</b><span data-i18n="l2">de nota em 40 avaliações de clientes, com 6 clientes que me recontrataram</span><button class="proof" type="button" data-print="perfil" data-i18n="seeprint">Ver o print</button></li>
         <li><b>95+</b><span data-i18n="l3">projetos ao longo da carreira, dentro e fora de plataformas</span></li>
         <li><b>303 mil</b><span data-i18n="l4">visualizações no documentário feito a partir do meu roteiro</span><button class="proof" type="button" data-print="video" data-i18n="seeprint">Ver o print</button></li>
@@ -299,63 +366,96 @@ fbq('track', 'PageView');
     <div class="wrap">
       <div class="head reveal">
         <h2 data-i18n="rh">Resultados</h2>
-        <p data-i18n="rp">Números reais de projetos que eu conduzi. Os nomes das empresas ficam de fora quando eu não tenho autorização para divulgar.</p>
+        <p data-i18n="rp">Cases reais de copywriting, estratégia e tráfego pago que eu conduzi. Clique em um case para ver o que foi feito. Os nomes das empresas ficam de fora quando eu não tenho autorização para divulgar.</p>
       </div>
 
-      <article class="case reveal">
-        <div class="num">R$ 260 mil+<small data-i18n="c1s">com 16% de conversão</small></div>
-        <div>
-          <h3 data-i18n="c1h">Página de vendas para advogados</h3>
-          <p data-i18n="c1p">Escrevi a página de vendas de uma oferta voltada a advogados. A página passou de R$ 260 mil em faturamento, convertendo 16% de quem chegava até ela.</p>
-          <div class="tags" data-i18n="c1t">Jurídico. Página de vendas, copy de conversão.</div>
-        </div>
-      </article>
-
-      <article class="case reveal">
-        <div class="num">141 vendas<small data-i18n="c2s">R$ 22 mil em vendas com 3 copies de teste</small></div>
-        <div>
-          <h3 data-i18n="c2h">E-commerce de cosméticos naturais premium</h3>
-          <p data-i18n="c2p">A marca tinha tráfego, equipe e influenciadores, mas as vendas não saíam. Refiz a pesquisa de público, encontrei o ângulo de exclusividade e escrevi três copies de teste. Elas destravaram as vendas da loja.</p>
-          <div class="tags" data-i18n="c2t">E-commerce. Pesquisa de público, posicionamento, anúncios.</div>
-        </div>
-      </article>
-
-      <article class="case reveal">
-        <div class="num">R$ 70 mil<small data-i18n="c3s">de faturamento e R$ 50 mil de lucro em um teste</small></div>
-        <div>
-          <h3 data-i18n="c3h">Faculdade EAD de psicologia</h3>
-          <p data-i18n="c3p">Desenhei a estratégia de copy para anúncios, VSL e páginas de venda de cursos e e-book, com foco em autoridade e clareza técnica para um público exigente. O teste de copy e consultoria gerou R$ 70 mil de faturamento.</p>
-          <div class="tags" data-i18n="c3t">Educação. Funil de vendas, VSL, anúncios.</div>
-        </div>
-      </article>
-
-      <article class="case reveal">
-        <div class="num">1.000 leads<small data-i18n="c4s">qualificados para um site de tecnologia</small></div>
-        <div>
-          <h3 data-i18n="c4h">Geração de leads em um nicho difícil</h3>
-          <p data-i18n="c4p">Num nicho de tecnologia em que os canais tradicionais não funcionavam, usei uma estratégia fora do comum para gerar mil leads qualificados.</p>
-          <div class="tags" data-i18n="c4t">Tecnologia. Estratégia de aquisição.</div>
-        </div>
-      </article>
-
-      <article class="case reveal">
-        <div class="num">303 mil<small data-i18n="c5s">visualizações em um documentário de 42 minutos</small></div>
-        <div>
-          <h3 data-i18n="c5h">Roteiros de documentário para o Natureza Sinistra</h3>
-          <p data-i18n="c5p">Escrevo roteiros longos de documentário para o canal, a partir de várias fontes de referência e com checagem de cada informação antes da gravação. O vídeo sobre o tornado EF5 de Parkersburg, feito a partir do meu roteiro, passou de 303 mil visualizações. Também já corrigi e refinei roteiros para o Ciência Todo Dia, canal de ciência com quase 8 milhões de inscritos.</p>
-          <div class="tags" data-i18n="c5t">YouTube. Roteiro, pesquisa e checagem.</div>
-          <button class="proof" type="button" data-print="video" data-i18n="seeprint">Ver o print</button>
-        </div>
-      </article>
-
-      <article class="case reveal">
-        <div class="num">4 pessoas<small data-i18n="c6s">na equipe que liderei em um SaaS de educação médica</small></div>
-        <div>
-          <h3 data-i18n="c6h">Crescimento de uma plataforma médica com IA</h3>
-          <p data-i18n="c6p">Liderei a frente de marketing com desenvolvedor, designer e gestor de tráfego. Cuidei de estratégia, copy e branding, rodei campanhas no Meta e no Google e montei uma operação de prospecção com base de mil médicos e mensagens personalizadas.</p>
-          <div class="tags" data-i18n="c6t">Saúde e SaaS. Tráfego pago, prospecção, liderança.</div>
-        </div>
-      </article>
+      <div class="filters reveal" role="group" aria-label="Filtrar cases">
+        <button type="button" class="chip" aria-pressed="true" data-f="all" data-i18n="fa">Todos</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="copy" data-i18n="fc">Copy</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="estrategia" data-i18n="fe2">Estratégia</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="trafego" data-i18n="fpt">Tráfego pago</button>
+        <button type="button" class="chip" aria-pressed="false" data-f="roteiro" data-i18n="fr">Roteiro</button>
+      </div>
+      <div class="cases">
+        <article class="case reveal" data-cat="copy">
+          <button class="case-top" type="button" aria-expanded="false" aria-controls="cd1">
+            <span class="num">R$ 260 mil+</span>
+            <small data-i18n="c1s">com 16% de conversão</small>
+            <span class="ct" data-i18n="c1h">Página de vendas para advogados</span>
+            <span class="tags" data-i18n="c1t">Jurídico. Página de vendas, copy de conversão.</span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="case-body" id="cd1" hidden>
+            <p data-i18n="c1p">Escrevi a página de vendas de uma oferta voltada a advogados. A página passou de R$ 260 mil em faturamento, convertendo 16% de quem chegava até ela.</p>
+            
+          </div>
+        </article>
+        <article class="case reveal" data-cat="copy estrategia">
+          <button class="case-top" type="button" aria-expanded="false" aria-controls="cd2">
+            <span class="num">141 vendas</span>
+            <small data-i18n="c2s">R$ 22 mil em vendas com 3 copies de teste</small>
+            <span class="ct" data-i18n="c2h">E-commerce de cosméticos naturais premium</span>
+            <span class="tags" data-i18n="c2t">E-commerce. Pesquisa de público, posicionamento, anúncios.</span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="case-body" id="cd2" hidden>
+            <p data-i18n="c2p">A marca tinha tráfego, equipe e influenciadores, mas as vendas não saíam. Refiz a pesquisa de público, mapeei dores, objeções e percepção de valor, encontrei o ângulo de exclusividade e escrevi três copies de teste. Elas destravaram as vendas e responderam por cerca de 80% das vendas dos anúncios ativos.</p>
+            
+          </div>
+        </article>
+        <article class="case reveal" data-cat="copy estrategia">
+          <button class="case-top" type="button" aria-expanded="false" aria-controls="cd3">
+            <span class="num">R$ 70 mil</span>
+            <small data-i18n="c3s">de faturamento e R$ 50 mil de lucro em um teste</small>
+            <span class="ct" data-i18n="c3h">Faculdade EAD de psicologia</span>
+            <span class="tags" data-i18n="c3t">Educação. Funil de vendas, VSL, anúncios.</span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="case-body" id="cd3" hidden>
+            <p data-i18n="c3p">Desenhei a estratégia de copy para anúncios, VSL e páginas de venda de cursos e e-book, com foco em autoridade e clareza técnica para um público exigente. O teste de copy e consultoria gerou R$ 70 mil de faturamento.</p>
+            
+          </div>
+        </article>
+        <article class="case reveal" data-cat="estrategia trafego">
+          <button class="case-top" type="button" aria-expanded="false" aria-controls="cd4">
+            <span class="num">1.000 leads</span>
+            <small data-i18n="c4s">qualificados para um site de tecnologia</small>
+            <span class="ct" data-i18n="c4h">Geração de leads em um nicho difícil</span>
+            <span class="tags" data-i18n="c4t">Tecnologia. Estratégia de aquisição.</span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="case-body" id="cd4" hidden>
+            <p data-i18n="c4p">Num nicho de tecnologia em que os canais tradicionais não funcionavam, usei uma estratégia fora do comum para gerar mil leads qualificados.</p>
+            
+          </div>
+        </article>
+        <article class="case reveal" data-cat="roteiro">
+          <button class="case-top" type="button" aria-expanded="false" aria-controls="cd5">
+            <span class="num">303 mil</span>
+            <small data-i18n="c5s">visualizações em um documentário de 42 minutos</small>
+            <span class="ct" data-i18n="c5h">Roteiros de documentário para o Natureza Sinistra</span>
+            <span class="tags" data-i18n="c5t">YouTube. Roteiro, pesquisa e checagem.</span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="case-body" id="cd5" hidden>
+            <p data-i18n="c5p">Escrevo roteiros longos de documentário para o canal, a partir de várias fontes de referência e com checagem de cada informação antes da gravação. O vídeo sobre o tornado EF5 de Parkersburg, feito a partir do meu roteiro, passou de 303 mil visualizações. Também já corrigi e refinei roteiros para o Ciência Todo Dia, canal de ciência com quase 8 milhões de inscritos.</p>
+            <button class="proof" type="button" data-print="video" data-i18n="seeprint">Ver o print</button>
+          </div>
+        </article>
+        <article class="case reveal" data-cat="trafego estrategia">
+          <button class="case-top" type="button" aria-expanded="false" aria-controls="cd6">
+            <span class="num">4 pessoas</span>
+            <small data-i18n="c6s">na equipe que liderei em um SaaS de educação médica</small>
+            <span class="ct" data-i18n="c6h">Crescimento de uma plataforma médica com IA</span>
+            <span class="tags" data-i18n="c6t">Saúde e SaaS. Tráfego pago, prospecção, liderança.</span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="case-body" id="cd6" hidden>
+            <p data-i18n="c6p">Liderei a frente de marketing com desenvolvedor, designer e gestor de tráfego. Cuidei de estratégia, copy e branding, rodei campanhas no Meta e no Google e montei uma operação de prospecção com base de mil médicos e mensagens personalizadas.</p>
+            
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -377,7 +477,7 @@ fbq('track', 'PageView');
     <div class="wrap">
       <div class="head reveal">
         <h2 data-i18n="sh">O que eu faço</h2>
-        <p data-i18n="sp">Pode ser uma frente só ou o conjunto. O ponto de partida é sempre entender onde a venda está travando.</p>
+        <p data-i18n="sp">Copywriting para empresas, estratégia de marketing, gestão de tráfego pago e roteiros. Pode ser uma frente só ou o conjunto, e o ponto de partida é sempre entender onde a venda está travando.</p>
       </div>
       <div class="services">
         <div class="service reveal"><h3 data-i18n="s1h">Estratégia e posicionamento</h3><p data-i18n="s1p">Diagnóstico da comunicação, público, concorrência e mensagem. O que a sua marca precisa dizer para ser escolhida.</p><div class="price" data-i18n="s1v"><small>a partir de</small><b>R$ 690</b></div></div>
@@ -393,20 +493,81 @@ fbq('track', 'PageView');
     <div class="wrap">
       <div class="head reveal">
         <h2 data-i18n="ph">Outros projetos</h2>
-        <p data-i18n="pp">Uma amostra dos setores em que já trabalhei, dentro e fora de plataformas de freelancer.</p>
+        <p data-i18n="pp">Uma amostra dos setores em que já trabalhei com copywriting, estratégia e tráfego pago, dentro e fora de plataformas de freelancer. Escolha um projeto para ver o que eu fiz.</p>
       </div>
-      <div class="sectors reveal">
-        <div class="sector"><h3 data-i18n="p1h">Tecnologia para corretoras de seguros</h3><p data-i18n="p1p">Posicionamento B2B em dados e IA, copy do site e do LinkedIn, campanhas de lançamento e funil de tráfego.</p></div>
-        <div class="sector"><h3 data-i18n="p2h">Fábrica de brindes corporativos</h3><p data-i18n="p2p">UX writing, SEO e CRO do site, manual de copy, páginas por área compradora e pesquisa de cliente oculto.</p></div>
-        <div class="sector"><h3 data-i18n="p3h">Gestão financeira de condomínios</h3><p data-i18n="p3p">Apresentações comerciais para prospects e campanhas de captação no Meta.</p></div>
-        <div class="sector"><h3 data-i18n="p4h">Agtech de fertilizante orgânico</h3><p data-i18n="p4p">Marca e estratégia de entrada no mercado, calendário editorial, plano de tráfego e roteiros.</p></div>
-        <div class="sector"><h3 data-i18n="p5h">Rede de lojas de smartphones</h3><p data-i18n="p5p">Consultoria de marketing, persona, campanhas, calendário editorial e landing page para tráfego frio.</p></div>
-        <div class="sector"><h3 data-i18n="p6h">Educação financeira</h3><p data-i18n="p6p">Diagnóstico estratégico de produtos, público e funil.</p></div>
-        <div class="sector"><h3 data-i18n="p7h">Clínica de harmonização orofacial</h3><p data-i18n="p7p">Consultoria para recuperar faturamento e estruturar a expansão.</p></div>
-        <div class="sector"><h3 data-i18n="p8h">Canal próprio de cibersegurança</h3><p data-i18n="p8p">Documentários sobre ataques reais, do roteiro à edição, com narração em seis idiomas.</p></div>
+      <div class="explorer reveal">
+        <div class="xlist" role="tablist" aria-label="Projetos">
+          <button type="button" role="tab" id="tab-p1" aria-selected="true" aria-controls="pan-p1" tabindex="0"><span class="sec" data-i18n="p1s">B2B e SaaS</span><span data-i18n="p1h">Tecnologia para corretoras de seguros</span></button>
+          <button type="button" role="tab" id="tab-x9" aria-selected="false" aria-controls="pan-x9" tabindex="-1"><span class="sec" data-i18n="x9s">Serviços</span><span data-i18n="x9h">Agência de social media</span></button>
+          <button type="button" role="tab" id="tab-x11" aria-selected="false" aria-controls="pan-x11" tabindex="-1"><span class="sec" data-i18n="x11s">Imobiliário</span><span data-i18n="x11h">Imobiliária no Rio de Janeiro</span></button>
+          <button type="button" role="tab" id="tab-x10" aria-selected="false" aria-controls="pan-x10" tabindex="-1"><span class="sec" data-i18n="x10s">Saúde</span><span data-i18n="x10h">Consultório médico de diálise</span></button>
+          <button type="button" role="tab" id="tab-p2" aria-selected="false" aria-controls="pan-p2" tabindex="-1"><span class="sec" data-i18n="p2s">Indústria</span><span data-i18n="p2h">Fábrica de brindes corporativos</span></button>
+          <button type="button" role="tab" id="tab-p3" aria-selected="false" aria-controls="pan-p3" tabindex="-1"><span class="sec" data-i18n="p3s">B2B</span><span data-i18n="p3h">Gestão financeira de condomínios</span></button>
+          <button type="button" role="tab" id="tab-p4" aria-selected="false" aria-controls="pan-p4" tabindex="-1"><span class="sec" data-i18n="p4s">Agro</span><span data-i18n="p4h">Agtech de fertilizante orgânico</span></button>
+          <button type="button" role="tab" id="tab-p5" aria-selected="false" aria-controls="pan-p5" tabindex="-1"><span class="sec" data-i18n="p5s">Varejo</span><span data-i18n="p5h">Rede de lojas de smartphones</span></button>
+          <button type="button" role="tab" id="tab-p7" aria-selected="false" aria-controls="pan-p7" tabindex="-1"><span class="sec" data-i18n="p7s">Saúde e estética</span><span data-i18n="p7h">Clínica de harmonização orofacial</span></button>
+          <button type="button" role="tab" id="tab-p6" aria-selected="false" aria-controls="pan-p6" tabindex="-1"><span class="sec" data-i18n="p6s">Educação</span><span data-i18n="p6h">Educação financeira</span></button>
+          <button type="button" role="tab" id="tab-p8" aria-selected="false" aria-controls="pan-p8" tabindex="-1"><span class="sec" data-i18n="p8s">Conteúdo</span><span data-i18n="p8h">Canal próprio de cibersegurança</span></button>
+        </div>
+        <div class="xpanels">
+        <div class="xpanel" role="tabpanel" id="pan-p1" aria-labelledby="tab-p1">
+          <span class="sec" data-i18n="p1s">B2B e SaaS</span>
+          <h3 data-i18n="p1h">Tecnologia para corretoras de seguros</h3>
+          <p data-i18n="p1p">Posicionamento B2B em dados e IA, copy do site e do LinkedIn, campanhas de lançamento e funil de tráfego.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-x9" aria-labelledby="tab-x9" hidden>
+          <span class="sec" data-i18n="x9s">Serviços</span>
+          <h3 data-i18n="x9h">Agência de social media</h3>
+          <p data-i18n="x9p">Fiz a pesquisa de mercado, defini o posicionamento e montei o funil de vendas completo: páginas de pré-venda, landing page e VSL, com foco em qualificar leads e aumentar o ticket médio. O funil aumentou o volume de contatos e trouxe contratos de alto ticket.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-x11" aria-labelledby="tab-x11" hidden>
+          <span class="sec" data-i18n="x11s">Imobiliário</span>
+          <h3 data-i18n="x11h">Imobiliária no Rio de Janeiro</h3>
+          <p data-i18n="x11p">Otimizei scripts de vendas e a copy de atendimento para um volume alto de leads frios, ajustando a abordagem em tempo real para gerar interesse e levar o lead até a reunião presencial. A taxa de resposta subiu e as reuniões ficaram acima da média histórica.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-x10" aria-labelledby="tab-x10" hidden>
+          <span class="sec" data-i18n="x10s">Saúde</span>
+          <h3 data-i18n="x10h">Consultório médico de diálise</h3>
+          <p data-i18n="x10p">Escrevi a copy institucional e cuidei do SEO do site, organizando informações técnicas de forma clara e confiável para pacientes e familiares, com foco educativo e sem apelo comercial agressivo.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p2" aria-labelledby="tab-p2" hidden>
+          <span class="sec" data-i18n="p2s">Indústria</span>
+          <h3 data-i18n="p2h">Fábrica de brindes corporativos</h3>
+          <p data-i18n="p2p">UX writing, SEO e CRO do site, manual de copy, páginas por área compradora e pesquisa de cliente oculto.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p3" aria-labelledby="tab-p3" hidden>
+          <span class="sec" data-i18n="p3s">B2B</span>
+          <h3 data-i18n="p3h">Gestão financeira de condomínios</h3>
+          <p data-i18n="p3p">Apresentações comerciais para prospects e campanhas de captação no Meta.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p4" aria-labelledby="tab-p4" hidden>
+          <span class="sec" data-i18n="p4s">Agro</span>
+          <h3 data-i18n="p4h">Agtech de fertilizante orgânico</h3>
+          <p data-i18n="p4p">Marca e estratégia de entrada no mercado, calendário editorial, plano de tráfego e roteiros.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p5" aria-labelledby="tab-p5" hidden>
+          <span class="sec" data-i18n="p5s">Varejo</span>
+          <h3 data-i18n="p5h">Rede de lojas de smartphones</h3>
+          <p data-i18n="p5p">Consultoria de marketing, persona, campanhas, calendário editorial e landing page para tráfego frio.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p7" aria-labelledby="tab-p7" hidden>
+          <span class="sec" data-i18n="p7s">Saúde e estética</span>
+          <h3 data-i18n="p7h">Clínica de harmonização orofacial</h3>
+          <p data-i18n="p7p">Consultoria para recuperar faturamento e estruturar a expansão.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p6" aria-labelledby="tab-p6" hidden>
+          <span class="sec" data-i18n="p6s">Educação</span>
+          <h3 data-i18n="p6h">Educação financeira</h3>
+          <p data-i18n="p6p">Diagnóstico estratégico de produtos, público e funil.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p8" aria-labelledby="tab-p8" hidden>
+          <span class="sec" data-i18n="p8s">Conteúdo</span>
+          <h3 data-i18n="p8h">Canal próprio de cibersegurança</h3>
+          <p data-i18n="p8p">Documentários sobre ataques reais, do roteiro à edição, com narração em seis idiomas.</p>
+        </div>
+        </div>
       </div>
       <div class="shots">
-        <button class="print wide reveal" type="button" data-print="projetos"><img loading="lazy" decoding="async" src="projetos.jpg" alt="Print dos projetos em destaque no meu perfil: e-commerce de cosméticos, faculdade EAD, agência de social media, consultório médico, imobiliária e SaaS médico"><span data-i18n="pr7">Projetos em destaque no meu perfil, descritos por mim</span></button>
         <button class="print reveal" type="button" data-print="video"><img loading="lazy" decoding="async" src="video_parkersburg.jpg" alt="Print do documentário do Natureza Sinistra com 303 mil visualizações"><span data-i18n="pr8">Documentário do Natureza Sinistra, feito a partir do meu roteiro</span></button>
         <button class="print reveal" type="button" data-print="yt"><img loading="lazy" decoding="async" src="yt_titulo.jpg" alt="Print do título e das visualizações do vídeo no YouTube"><span data-i18n="pr9">303.652 visualizações, conferidas em 20/12/2026</span></button>
       </div>
@@ -451,9 +612,8 @@ fbq('track', 'PageView');
           <button class="print" type="button" data-print="rv3"><img loading="lazy" decoding="async" src="rv_lore.jpg" alt="Print de avaliação 5 estrelas: copy mensal para redes sociais"><span data-i18n="pr6">Copy mensal para redes sociais</span></button>
         </div>
       </div>
-      <div class="shots">
+      <div class="shots one">
         <button class="print reveal" type="button" data-print="perfil"><img loading="lazy" decoding="async" src="workana_perfil.jpg" alt="Print do perfil HERO na Workana, nota 5 em 40 avaliações"><span data-i18n="pr2">Nível HERO, nota 5,0 em 40 avaliações</span></button>
-        <button class="print reveal" type="button" data-print="ranking"><img loading="lazy" decoding="async" src="workana_ranking.jpg" alt="Print do ranking: 455 de 15,6 milhões, número 20 no Brasil em Marketing e Vendas"><span data-i18n="pr3">Ranking em Marketing e Vendas</span></button>
       </div>
     </div>
   </section>
@@ -472,6 +632,22 @@ fbq('track', 'PageView');
         <figure class="reveal"><img loading="lazy" decoding="async" src="imoveis.jpg" alt="Pedro diante da maquete de um empreendimento imobiliário"><figcaption data-i18n="f1">Antes da copy, vendas. Também passei pelo mercado imobiliário.</figcaption></figure>
         <figure class="reveal"><img loading="lazy" decoding="async" src="jiujitsu.jpg" alt="Pedro recebendo a faixa azul de jiu-jitsu"><figcaption data-i18n="f2">Faixa azul no jiu-jitsu. A mesma rotina de treino que levo para os projetos.</figcaption></figure>
         <figure class="reveal"><img loading="lazy" decoding="async" src="casual.jpg" alt="Pedro Lima no Rio de Janeiro"><figcaption data-i18n="f3">Rio de Janeiro. Atendo empresas do Brasil e de fora, à distância.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 data-i18n="qh">Perguntas frequentes</h2>
+        <p data-i18n="qp">O que as pessoas costumam perguntar antes de contratar.</p>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-i18n="q1">Quanto custa contratar um copywriter freelancer?</summary><p data-i18n="a1">Os valores de entrada são R$ 690 para estratégia e posicionamento, R$ 1.200 por página de vendas ou landing page, R$ 1.200 por mês para gestão de tráfego pago (fora a verba dos anúncios) e R$ 350 por roteiro de vídeo longo. O preço final depende do escopo.</p></details>
+        <details><summary data-i18n="q2">Você atende empresas fora do Rio de Janeiro?</summary><p data-i18n="a2">Sim. Trabalho à distância com empresas de todo o Brasil e de fora, em português e em inglês.</p></details>
+        <details><summary data-i18n="q3">Você faz gestão de tráfego pago no Meta Ads e no Google Ads?</summary><p data-i18n="a3">Sim. Planejo e rodo campanhas no Meta e no Google, com funil para WhatsApp, formulário ou landing page, e acompanho os números para ajustar o que não está performando.</p></details>
+        <details><summary data-i18n="q4">Como funciona o pagamento?</summary><p data-i18n="a4">50% no início e 50% na entrega.</p></details>
+        <details><summary data-i18n="q5">Por onde eu começo?</summary><p data-i18n="a5">Preencha o formulário abaixo com o que você vende e o problema que quer resolver. Eu estudo o caso e respondo por e-mail em até um dia útil.</p></details>
       </div>
     </div>
   </section>
@@ -532,39 +708,49 @@ fbq('track', 'PageView');
 <script>
 const PRINTS = {
   perfil: {src: "workana_perfil.jpg", pt: "Perfil na Workana: nível HERO, nota 5,0 em 40 avaliações, 39 projetos concluídos na plataforma.", en: "Workana profile: HERO level, 5.0 rating across 40 reviews, 39 projects completed on the platform."},
-  ranking: {src: "workana_ranking.jpg", pt: "Ranking da Workana: 455º entre 15,6 milhões de usuários, #20 no Brasil e #47 global em Marketing e Vendas.", en: "Workana ranking: 455th among 15.6M users, #20 in Brazil and #47 worldwide in Sales & Marketing."},
   rv1: {src: "rv_cristiane_marcelo.jpg", pt: "Avaliações 5 estrelas: branding para uma marca de saúde emocional e roteiros para um canal de documentários.", en: "5-star reviews: branding for an emotional health brand and scripts for a documentary channel."},
   rv2: {src: "rv_eduardo.jpg", pt: "Avaliação 5 estrelas: estratégia de marketing e reposicionamento de marca B2B em IA e dados.", en: "5-star review: marketing strategy and B2B brand repositioning in AI and data."},
   rv3: {src: "rv_lore.jpg", pt: "Avaliação 5 estrelas: copy mensal para redes sociais de músicos e técnicos de áudio.", en: "5-star review: monthly social media copy for musicians and audio engineers."},
   rv4: {src: "rv_marcelop.jpg", pt: "Avaliações 5 estrelas: estratégia de marketing digital para um SaaS de educação médica.", en: "5-star reviews: digital marketing strategy for a medical education SaaS."},
-  projetos: {src: "projetos.jpg", pt: "Projetos em destaque no meu perfil da Workana.", en: "Featured projects on my Workana profile."},
   video: {src: "video_parkersburg.jpg", pt: "Documentário do canal Natureza Sinistra feito a partir do meu roteiro.", en: "Natureza Sinistra documentary built on my script."},
   yt: {src: "yt_titulo.jpg", pt: "O Monstro EF5 que Apagou uma Cidade Inteira em Minutos: 303.652 visualizações em 20/12/2026.", en: "Natureza Sinistra documentary: 303,652 views on Dec 20, 2026."}
 };
 
 const EN = {
+  fa:"All", fc:"Copy", fe2:"Strategy", fpt:"Paid traffic", fr:"Scripts",
+  p1s:"B2B and SaaS", x9s:"Services", x11s:"Real estate", x10s:"Healthcare", p2s:"Manufacturing", p3s:"B2B", p4s:"Agriculture", p5s:"Retail", p7s:"Health and aesthetics", p6s:"Education", p8s:"Content",
+  x9h:"Social media agency", x9p:"I did the market research, defined the positioning and built the full sales funnel: pre-sale pages, landing page and VSL, focused on qualifying leads and raising the average ticket. The funnel increased inbound contacts and closed high-ticket contracts.",
+  x11h:"Real estate agency in Rio de Janeiro", x11p:"I optimized sales scripts and service copy for a high volume of cold leads, adjusting the approach in real time to build interest and get leads to in-person meetings. Reply rates went up and meetings beat the historical average.",
+  x10h:"Dialysis medical practice", x10p:"I wrote the institutional copy and handled the site's SEO, presenting technical information clearly and reliably for patients and families, with an educational focus and no aggressive sales pitch.",
+  qh:"Frequently asked questions", qp:"What people usually ask before hiring.",
+  q1:"How much does it cost to hire a freelance copywriter?", a1:"My starting prices are US$250 for strategy and positioning, US$400 per sales page or landing page, US$450 per month for paid traffic management (ad spend not included) and US$250 per long-form video script. The final quote depends on scope.",
+  q2:"Do you work with companies outside Rio de Janeiro?", a2:"Yes. I work remotely with companies across Brazil and abroad, in Portuguese and English.",
+  q3:"Do you manage paid traffic on Meta Ads and Google Ads?", a3:"Yes. I plan and run campaigns on Meta and Google, with funnels to WhatsApp, forms or landing pages, and I track the numbers to adjust what isn't performing.",
+  q4:"How does payment work?", a4:"50% upfront and 50% on delivery.",
+  q5:"Where do I start?", a5:"Fill in the form below with what you sell and the problem you want to solve. I study the case and reply by email within one business day.",
+
   nav1:"Results", nav2:"Services", nav3:"Reviews", nav4:"About", topcta:"Get a quote", cta0:"Get a quote",
   h1:'Copy and strategy that <span class="mark on">turn into revenue</span>.',
-  lede:"I'm a copywriter and marketing strategist. I write pages, ads and scripts, build the funnel and run paid traffic, always looking at the business problem behind the words.",
+  lede:"I'm a freelance copywriter and digital marketing strategist based in Rio de Janeiro. I write sales pages, ads and scripts, build the funnel and manage paid traffic, always looking at the business problem behind the words.",
   cta1:"Message on WhatsApp", cta2:"Book 30 minutes", cap:"Rio de Janeiro. Working with companies in Brazil and abroad.",
-  l1:"in Brazil in Sales & Marketing on Workana's ranking, among 15.6 million users", l2:"rating across 40 client reviews, with 6 clients who hired me again",
+  l1:"HERO level on Workana: among the best sales and marketing freelancers in Brazil", l2:"rating across 40 client reviews, with 6 clients who hired me again",
   l3:"projects across my career, on and off freelance platforms", l4:"views on the documentary built on my script", seeprint:"See the screenshot",
-  rh:"Results", rp:"Real numbers from projects I led. Company names are left out when I don't have permission to share them.",
+  rh:"Results", rp:"Real copywriting, strategy and paid traffic cases I led. Click a case to see what was done. Company names are left out when I don't have permission to share them.",
   c1s:"at a 16% conversion rate", c1h:"Sales page for lawyers", c1p:"I wrote the sales page for an offer aimed at lawyers. It brought in over R$260K in revenue, converting 16% of visitors.", c1t:"Legal. Sales page, conversion copy.",
-  c2s:"R$22K in sales from 3 test copies", c2h:"Premium natural cosmetics e-commerce", c2p:"The brand had traffic, a team and influencers, but sales were stuck. I redid the audience research, found the exclusivity angle and wrote three test copies. They unlocked the store's sales.", c2t:"E-commerce. Audience research, positioning, ads.",
+  c2s:"R$22K in sales from 3 test copies", c2h:"Premium natural cosmetics e-commerce", c2p:"The brand had traffic, a team and influencers, but sales were stuck. I redid the audience research, mapped pains, objections and perceived value, found the exclusivity angle and wrote three test copies. They unlocked sales and drove about 80% of sales from the active ads.", c2t:"E-commerce. Audience research, positioning, ads.",
   c3s:"revenue and R$50K profit from a single test", c3h:"Online psychology college", c3p:"I designed the copy strategy for ads, VSL and sales pages for courses and an e-book, focused on authority and technical clarity for a demanding audience. The copy and consulting test brought in R$70K.", c3t:"Education. Sales funnel, VSL, ads.",
   c4s:"qualified leads for a tech website", c4h:"Lead generation in a hard niche", c4p:"In a tech niche where the usual channels didn't work, I used an unconventional strategy to generate one thousand qualified leads.", c4t:"Technology. Acquisition strategy.",
   c5s:"views on a 42-minute documentary", c5h:"Documentary scripts for Natureza Sinistra", c5p:"I write long-form documentary scripts for the channel from multiple reference sources, fact-checking every claim before recording. The video on the Parkersburg EF5 tornado, built on my script, passed 303K views. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.", c5t:"YouTube. Scriptwriting, research and fact-checking.",
   c6s:"on the team I led at a medical education SaaS", c6h:"Growing an AI medical platform", c6p:"I led marketing with a developer, a designer and a media buyer. I handled strategy, copy and branding, ran Meta and Google campaigns and built a prospecting operation with a base of one thousand physicians and personalized messaging.", c6t:"Health and SaaS. Paid traffic, outreach, leadership.",
   vh:"In 79 seconds", vp:"A short motion video on the problem I solve, how I work and what I deliver.", vsoon:"Intro video in production.",
-  sh:"What I do", sp:"One front or all of them. The starting point is always understanding where the sale gets stuck.",
+  sh:"What I do", sp:"Copywriting for businesses, marketing strategy, paid traffic management and scripts. One front or all of them; the starting point is always understanding where the sale gets stuck.",
   s1h:"Strategy and positioning", s1p:"A diagnosis of messaging, audience, competitors and offer. What your brand needs to say to be chosen.",
   s2h:"Conversion copy", s2p:"Sales pages, landing pages, ads, VSLs, emails, websites and sales decks.",
   s3h:"Paid traffic", s3p:"Meta and Google campaigns with funnels to WhatsApp, lead forms or landing pages, with the numbers tracked.",
   s4h:"Scripts and video", s4p:"Scripts for YouTube, documentaries and ads, plus video editing and motion for campaigns.",
   s1v:"<small>from</small><b>US$250</b>", s2v:"<small>from</small><b>US$400</b><small>per page</small>", s3v:"<small>from</small><b>US$450</b><small>per month, ad spend not included</small>", s4v:"<small>from</small><b>US$250</b><small>per long-form video script</small>",
   snote:"Starting prices. The final quote depends on scope; payment is 50% upfront and 50% on delivery.",
-  ph:"More projects", pp:"A sample of the industries I've worked in, on and off freelance platforms.",
+  ph:"More projects", pp:"A sample of the industries where I've worked on copywriting, strategy and paid traffic, on and off freelance platforms. Pick a project to see what I did.",
   p1h:"Tech for insurance brokers", p1p:"B2B positioning in data and AI, website and LinkedIn copy, launch campaigns and a paid traffic funnel.",
   p2h:"Corporate gifts factory", p2p:"UX writing, SEO and CRO for the website, a copy manual, pages per buyer persona and mystery shopper research.",
   p3h:"Condo financial management", p3p:"Sales decks for prospects and lead campaigns on Meta.",
@@ -601,7 +787,7 @@ let lang = 'pt';
 function setLang(l){
   lang = l;
   document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
-  document.title = l === 'en' ? 'Pedro Lima | Copywriter and marketing strategist in Rio de Janeiro, Brazil' : 'Pedro Lima | Copywriter e estrategista de marketing no Rio de Janeiro';
+  document.title = l === 'en' ? 'Pedro Lima | Freelance copywriter and digital marketing strategist (Brazil)' : 'Pedro Lima | Copywriter freelancer e estrategista de marketing digital no RJ';
   const dict = l === 'en' ? EN : PT;
   document.querySelectorAll('[data-i18n]').forEach(el => { const v = dict[el.dataset.i18n]; if (v) el.innerHTML = v; });
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
@@ -685,6 +871,23 @@ if (vid){
 }
 let deep = false;
 addEventListener('scroll', () => { if (!deep && scrollY + innerHeight > document.body.scrollHeight*0.75){ deep = true; ev('Scroll75', {}, 'rolou_75', true); } }, {passive:true});
+
+/* case filters + expand */
+document.querySelectorAll('.filters .chip').forEach(ch => ch.addEventListener('click', () => {
+  document.querySelectorAll('.filters .chip').forEach(c => c.setAttribute('aria-pressed', c === ch));
+  const f = ch.dataset.f;
+  document.querySelectorAll('.cases .case').forEach(c => c.classList.toggle('gone', f !== 'all' && !c.dataset.cat.split(' ').includes(f)));
+}));
+document.querySelectorAll('.case-top').forEach(b => b.addEventListener('click', () => {
+  const art = b.closest('.case'), open = b.getAttribute('aria-expanded') !== 'true';
+  document.querySelectorAll('.case-top[aria-expanded="true"]').forEach(o => { if (o !== b){ o.setAttribute('aria-expanded','false'); o.closest('.case').classList.remove('open'); o.nextElementSibling.hidden = true; } });
+  b.setAttribute('aria-expanded', open); art.classList.toggle('open', open); b.nextElementSibling.hidden = !open;
+  if (open) { art.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'nearest'}); try { window.clarity && clarity('event','abriu_case'); } catch(e){} }
+}));
+/* project explorer tabs */
+const tabs = [...document.querySelectorAll('.xlist [role=tab]')];
+function selectTab(t){ tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); }
+tabs.forEach((t,i) => { t.addEventListener('click', () => selectTab(t)); t.addEventListener('keydown', e => { const k = {ArrowDown:1, ArrowRight:1, ArrowUp:-1, ArrowLeft:-1}[e.key]; if (k){ e.preventDefault(); const n = tabs[(i + k + tabs.length) % tabs.length]; selectTab(n); n.focus(); } }); });
 </script>
 </body>
 </html>
