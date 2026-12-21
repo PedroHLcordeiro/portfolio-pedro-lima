@@ -85,6 +85,9 @@ section.block{padding:104px 0}
 /* video slot */
 .video-band{background:var(--ink);color:var(--white)}
 .video-band .head p{color:#B9C3D3}
+.video-band{padding:48px 0 !important}
+.video-band .head{margin-bottom:24px}
+.video-band .screen{width:min(100%, calc((100svh - 220px) * 16 / 9));margin:0 auto}
 .screen{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0E1B30;border:1px solid #2A3B57}
 .screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#050A18}
 .screen .empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
@@ -204,6 +207,15 @@ dialog button{position:fixed;top:18px;right:22px;background:var(--white);border:
   .reveal{opacity:1;transform:none}
 }
 </style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zw9dc4lizg");
+</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '29353461717657229');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=29353461717657229&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
@@ -595,7 +607,7 @@ const form = document.getElementById('lead');
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const st = form.querySelector('.status'), btn = form.querySelector('button[type=submit]');
-  const d = Object.fromEntries(new FormData(form));
+  const d = Object.fromEntries(new FormData(form)); const bi = form.querySelector('[name=orcamento]').selectedIndex - 1;
   st.className = 'status';
   if (!d.nome.trim() || !/^\S+@\S+\.\S+$/.test(d.email) || !d.servico || !d.orcamento){ st.textContent = MSG[lang].miss; st.classList.add('err'); return; }
   if (d._honey) return;
@@ -605,9 +617,41 @@ form.addEventListener('submit', async e => {
       body: JSON.stringify({...d, idioma: lang, _subject: 'Novo pedido pelo site: ' + d.servico, _template:'table', _captcha:'false'})});
     if (!res.ok) throw new Error(res.status);
     form.reset(); st.textContent = MSG[lang].ok; st.classList.add('ok');
+    try { trackLead(d, bi); } catch(e){}
   } catch(err){ st.textContent = MSG[lang].err; st.classList.add('err'); }
   btn.disabled = false;
 });
+
+/* ---- conversion tracking (Meta Pixel + Clarity) ---- */
+const BUDGET = { // estimated value of each budget band, used to weight lead quality
+  pt: {cur:'BRL', vals:[500, 2000, 4500, 8000], names:['ate_1k','1k_3k','3k_6k','acima_6k']},
+  en: {cur:'USD', vals:[150, 650, 1750, 3500], names:['ate_300usd','300_1k_usd','1k_2500_usd','acima_2500_usd']}
+};
+function ev(fbName, params, clarityName, custom){
+  try { if (window.fbq) custom ? fbq('trackCustom', fbName, params||{}) : fbq('track', fbName, params||{}); } catch(e){}
+  try { if (window.clarity) clarity('event', clarityName); } catch(e){}
+}
+function trackLead(d, i){
+  const b = BUDGET[lang]; const band = b.names[i] || 'nao_informado';
+  const params = {value: b.vals[i] || 0, currency: b.cur, content_name: d.servico, content_category: band};
+  ev('Lead', params, 'formulario_enviado');
+  try { if (window.clarity){ clarity('set', 'orcamento', band); clarity('set', 'servico', d.servico); } } catch(e){}
+  if (i >= 2) ev('LeadQualificado', params, 'lead_qualificado', true);
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a'); if (!a) return;
+  if (a.href.includes('wa.me')) ev('Contact', {content_name: 'whatsapp'}, 'clique_whatsapp');
+  else if (a.href.includes('calendly.com')) ev('Schedule', {content_name: 'calendly'}, 'clique_agendar');
+  else if (a.getAttribute('href') === '#contato') ev('ClickOrcamento', {}, 'clique_pedir_orcamento', true);
+});
+const vid = document.querySelector('.screen video');
+if (vid){
+  let sent = false, half = false;
+  vid.addEventListener('volumechange', () => { if (!vid.muted && !sent){ sent = true; ev('ViewContent', {content_name: 'video_apresentacao'}, 'video_com_som'); } });
+  vid.addEventListener('timeupdate', () => { if (!half && vid.currentTime > 40){ half = true; ev('VideoMetade', {}, 'video_metade', true); } });
+}
+let deep = false;
+addEventListener('scroll', () => { if (!deep && scrollY + innerHeight > document.body.scrollHeight*0.75){ deep = true; ev('Scroll75', {}, 'rolou_75', true); } }, {passive:true});
 </script>
 </body>
 </html>
