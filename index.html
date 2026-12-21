@@ -615,7 +615,8 @@ form.addEventListener('submit', async e => {
   try {
     const res = await fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
       body: JSON.stringify({...d, idioma: lang, _subject: 'Novo pedido pelo site: ' + d.servico, _template:'table', _captcha:'false'})});
-    if (!res.ok) throw new Error(res.status);
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok || String(j.success) !== 'true') throw new Error(j.message || res.status);
     form.reset(); st.textContent = MSG[lang].ok; st.classList.add('ok');
     try { trackLead(d, bi); } catch(e){}
   } catch(err){ st.textContent = MSG[lang].err; st.classList.add('err'); }
@@ -646,6 +647,7 @@ document.addEventListener('click', e => {
 });
 const vid = document.querySelector('.screen video');
 if (vid){
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) vid.play().catch(()=>{}); else vid.pause(); }), {threshold:.4}).observe(vid);
   let sent = false, half = false;
   vid.addEventListener('volumechange', () => { if (!vid.muted && !sent){ sent = true; ev('ViewContent', {content_name: 'video_apresentacao'}, 'video_com_som'); } });
   vid.addEventListener('timeupdate', () => { if (!half && vid.currentTime > 40){ half = true; ev('VideoMetade', {}, 'video_metade', true); } });
