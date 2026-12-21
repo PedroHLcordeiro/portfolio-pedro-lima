@@ -306,6 +306,14 @@ fbq('init', '29353461717657229');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=29353461717657229&ev=PageView&noscript=1"></noscript>
+<!-- Google tag (Google Ads) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18039279277"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18039279277');
+</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Quanto custa contratar um copywriter freelancer?","acceptedAnswer":{"@type":"Answer","text":"Os valores de entrada são R$ 690 para estratégia e posicionamento, R$ 1.200 por página de vendas ou landing page, R$ 1.200 por mês para gestão de tráfego pago (fora a verba dos anúncios) e R$ 350 por roteiro de vídeo longo. O preço final depende do escopo."}},
@@ -840,7 +848,12 @@ form.addEventListener('submit', async e => {
   btn.disabled = false;
 });
 
-/* ---- conversion tracking (Meta Pixel + Clarity) ---- */
+/* ---- conversion tracking (Meta Pixel + Clarity + Google Ads) ---- */
+const GADS = 'AW-18039279277';
+const GADS_LABEL = {lead:'kh4fCPbh2tEdEK2d5plD', whatsapp:'n3T8CPnh2tEdEK2d5plD', agendar:'Zn1nCK_I49EdEK2d5plD'};
+function gads(key, value, currency){
+  try { if (window.gtag){ const p = {send_to: GADS + '/' + GADS_LABEL[key]}; if (value != null){ p.value = value; p.currency = currency; } gtag('event', 'conversion', p); } } catch(e){}
+}
 const BUDGET = { // estimated value of each budget band, used to weight lead quality
   pt: {cur:'BRL', vals:[500, 2000, 4500, 8000], names:['ate_1k','1k_3k','3k_6k','acima_6k']},
   en: {cur:'USD', vals:[150, 650, 1750, 3500], names:['ate_300usd','300_1k_usd','1k_2500_usd','acima_2500_usd']}
@@ -853,13 +866,14 @@ function trackLead(d, i){
   const b = BUDGET[lang]; const band = b.names[i] || 'nao_informado';
   const params = {value: b.vals[i] || 0, currency: b.cur, content_name: d.servico, content_category: band};
   ev('Lead', params, 'formulario_enviado');
+  gads('lead', b.vals[i] || 0, b.cur);
   try { if (window.clarity){ clarity('set', 'orcamento', band); clarity('set', 'servico', d.servico); } } catch(e){}
   if (i >= 2) ev('LeadQualificado', params, 'lead_qualificado', true);
 }
 document.addEventListener('click', e => {
   const a = e.target.closest('a'); if (!a) return;
-  if (a.href.includes('wa.me')) ev('Contact', {content_name: 'whatsapp'}, 'clique_whatsapp');
-  else if (a.href.includes('calendly.com')) ev('Schedule', {content_name: 'calendly'}, 'clique_agendar');
+  if (a.href.includes('wa.me')) { ev('Contact', {content_name: 'whatsapp'}, 'clique_whatsapp'); gads('whatsapp'); }
+  else if (a.href.includes('calendly.com')) { ev('Schedule', {content_name: 'calendly'}, 'clique_agendar'); gads('agendar'); }
   else if (a.getAttribute('href') === '#contato') ev('ClickOrcamento', {}, 'clique_pedir_orcamento', true);
 });
 const vid = document.querySelector('.screen video');
