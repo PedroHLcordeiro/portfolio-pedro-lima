@@ -258,6 +258,14 @@ footer{padding:30px 0 40px;font-size:14px;color:var(--slate)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
 
 /* lightbox */
+/* chamada do blog */
+html[lang="en"] #blog{display:none}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.post{text-decoration:none}.post img{width:100%;height:auto;aspect-ratio:7/5;object-fit:cover;border-radius:10px;transition:box-shadow .2s}
+.post:hover img{box-shadow:8px 8px 0 var(--marker)}
+.post b{display:inline-block;margin:18px 0 10px;font-size:13px;background:var(--marker);padding:3px 10px;border-radius:4px}
+.post h3{margin:0;font-size:22px;line-height:1.18;letter-spacing:-.02em}
+@media (max-width:760px){.posts{grid-template-columns:1fr}}
 dialog{border:0;padding:0;background:transparent;max-width:min(1200px,94vw)}
 dialog::backdrop{background:rgba(18,35,61,.86)}
 dialog img{border-radius:8px;max-height:82vh;width:auto;margin:0 auto}
@@ -268,7 +276,7 @@ dialog button{position:fixed;top:18px;right:22px;background:var(--white);border:
 .reveal.on{opacity:1;transform:none}
 
 @media (max-width:960px){
-  .nav{display:none}
+  .nav a:not(.nb){display:none}
   .hero .wrap,.head,.case,.about,.reviews,.contact .wrap{grid-template-columns:1fr;gap:28px}
   .story{grid-template-columns:1fr 1fr}
   .portrait{max-width:260px}
@@ -332,6 +340,7 @@ gtag('config', 'AW-18039279277');
       <a href="#servicos" data-i18n="nav2">Serviços</a>
       <a href="#avaliacoes" data-i18n="nav3">Avaliações</a>
       <a href="#sobre" data-i18n="nav4">Sobre</a>
+      <a class="nb" href="/blog">Blog</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma">
       <button type="button" data-lang="pt" aria-pressed="true">PT</button>
@@ -660,6 +669,13 @@ gtag('config', 'AW-18039279277');
     </div>
   </section>
 
+  <section class="block" id="blog">
+    <div class="wrap">
+      <div class="head reveal"><h2>Do blog</h2><p>Histórias reais, guias e nichos: o que faz alguém comprar. <a href="/blog">Ver todos os artigos</a></p></div>
+      <div class="posts"><a class="post" href="/blog/a-cerveja-que-vendeu-o-obvio"><img src="/blog/blatz.jpg" width="1200" height="860" loading="lazy" alt="Anúncio de cerveja de 1911 com a frase Is the Finest Beer Ever Brewed"><b>Histórias</b><h3>A cerveja que saiu do quinto lugar contando o óbvio</h3></a><a class="post" href="/blog/como-fazer-o-marketing-da-sua-empresa"><img src="/blog/loja.jpg" width="1200" height="860" loading="lazy" alt="Fachada de uma loja de plantas em Paris, com letreiro e vasos etiquetados na calçada"><b>Guias</b><h3>Como fazer o marketing da sua empresa, passo a passo</h3></a><a class="post" href="/blog/marketing-em-2027"><img src="/blog/jornal.jpg" width="1200" height="860" loading="lazy" alt="Banca de jornais em Paris no começo do século 20, coberta de revistas"><b>IA e futuro</b><h3>Marketing em 2027: o que muda para quem vende</h3></a></div>
+    </div>
+  </section>
+
   <section class="contact" id="contato">
     <div class="wrap">
       <div>
@@ -704,6 +720,7 @@ gtag('config', 'AW-18039279277');
   <div class="wrap">
     <span>Pedro Lima</span>
     <span data-i18n="ft">Copy, estratégia, tráfego e vídeo. Rio de Janeiro, Brasil.</span>
+    <a href="/blog">Blog</a>
   </div>
 </footer>
 
