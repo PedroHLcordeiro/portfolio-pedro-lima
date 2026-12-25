@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pedro Lima | Copywriter freelancer e estrategista de marketing digital no RJ</title>
-<meta name="description" content="Copywriter freelancer e estrategista de marketing digital no Rio de Janeiro. Copy de conversão, páginas de venda, gestão de tráfego pago (Meta e Google Ads) e roteiros para YouTube.">
+<title>Pedro Lima | Copywriter e estrategista de marketing no RJ</title>
+<meta name="description" content="Copywriter freelancer e estrategista de marketing no Rio de Janeiro. Páginas de venda, gestão de tráfego pago e roteiros para YouTube.">
 <meta name="author" content="Pedro Lima">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#12233D">
 <meta name="google-site-verification" content="V0hLq2YazyCBvyN2GVTK9dZy1eLT1c_MikM9HvBi4KE">
 <link rel="canonical" href="https://portfolio-pedro-lima.vercel.app/">
+<link rel="alternate" hreflang="pt-BR" href="https://portfolio-pedro-lima.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://portfolio-pedro-lima.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://portfolio-pedro-lima.vercel.app/en">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -69,8 +72,8 @@ a{color:inherit}
 .nav a{text-decoration:none;font-size:15px;color:var(--slate)}
 .nav a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{border:0;background:transparent;font:600 13px var(--display);padding:6px 11px;cursor:pointer;color:var(--slate)}
-.lang button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.lang a{text-decoration:none;font:600 13px/1.6 var(--display);padding:6px 11px;color:var(--slate)}
+.lang a[aria-current]{background:var(--ink);color:var(--white)}
 .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px;padding:14px 22px;border-radius:6px;border:2px solid var(--ink);transition:transform .15s,background .15s}
 .btn.solid{background:var(--ink);color:var(--white)}
 .btn.solid:hover{background:var(--signal);border-color:var(--signal)}
@@ -260,7 +263,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
 
 /* lightbox */
 /* chamada do blog */
-html[lang="en"] #blog{display:none}
 .posts{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
 .post{text-decoration:none}.post img{width:100%;height:auto;aspect-ratio:7/5;object-fit:cover;border-radius:10px;transition:box-shadow .2s}
 .post:hover img{box-shadow:8px 8px 0 var(--marker)}
@@ -343,10 +345,7 @@ gtag('config', 'AW-18039279277');
       <a href="#sobre" data-i18n="nav4">Sobre</a>
       <a class="nb" href="/blog">Blog</a>
     </nav>
-    <div class="lang" role="group" aria-label="Idioma">
-      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-    </div>
+    <nav class="lang" aria-label="Idioma"><a href="/" lang="pt-BR" hreflang="pt-BR" title="Português" aria-current="true">PT</a><a href="/en" lang="en" hreflang="en" title="English">EN</a></nav>
     <a class="btn solid" href="#contato" data-i18n="topcta">Pedir orçamento</a>
   </div>
 </header>
@@ -672,8 +671,8 @@ gtag('config', 'AW-18039279277');
 
   <section class="block" id="blog">
     <div class="wrap">
-      <div class="head reveal"><h2>Do blog</h2><p>Histórias reais, guias e nichos: o que faz alguém comprar. <a href="/blog">Ver todos os artigos</a></p></div>
-      <div class="posts"><a class="post" href="/blog/a-cerveja-que-vendeu-o-obvio"><img src="/blog/blatz.jpg" width="1200" height="860" loading="lazy" alt="Anúncio de cerveja de 1911 com a frase Is the Finest Beer Ever Brewed"><b>Histórias</b><h3>A cerveja que saiu do quinto lugar contando o óbvio</h3></a><a class="post" href="/blog/como-fazer-o-marketing-da-sua-empresa"><img src="/blog/loja.jpg" width="1200" height="860" loading="lazy" alt="Fachada de uma loja de plantas em Paris, com letreiro e vasos etiquetados na calçada"><b>Guias</b><h3>Como fazer o marketing da sua empresa, passo a passo</h3></a><a class="post" href="/blog/marketing-em-2027"><img src="/blog/jornal.jpg" width="1200" height="860" loading="lazy" alt="Banca de jornais em Paris no começo do século 20, coberta de revistas"><b>IA e futuro</b><h3>Marketing em 2027: o que muda para quem vende</h3></a></div>
+      <div class="head reveal"><h2 data-i18n="blh">Do blog</h2><p data-i18n="blp">Histórias reais, guias e nichos: o que faz alguém comprar. <a href="/blog">Ver todos os artigos</a></p></div>
+      <div class="posts"><a class="post" href="/blog/quanto-custa-uma-pagina-de-vendas"><img src="/blog/preco.jpg" width="1200" height="860" loading="lazy" alt="Vitrine antiga com manequins de terno e etiquetas de preço"><b>Guias</b><h3>Quanto custa uma página de vendas?</h3></a><a class="post" href="/blog/a-cerveja-que-vendeu-o-obvio"><img src="/blog/blatz.jpg" width="1200" height="860" loading="lazy" alt="Anúncio de cerveja de 1911 com a frase Is the Finest Beer Ever Brewed"><b>Histórias</b><h3>A cerveja que saiu do quinto lugar contando o óbvio</h3></a><a class="post" href="/blog/a-rena-que-nasceu-em-um-departamento-de-marketing"><img src="/blog/natal.jpg" width="1200" height="860" loading="lazy" alt="Crianças de costas olhando uma vitrine de brinquedos no Natal, em foto do início do século 20"><b>Histórias</b><h3>A rena do Natal que nasceu em um departamento de marketing</h3></a></div>
     </div>
   </section>
 
@@ -742,87 +741,9 @@ const PRINTS = {
   yt: {src: "yt_titulo.jpg", pt: "O Monstro EF5 que Apagou uma Cidade Inteira em Minutos: 303.652 visualizações em 20/12/2026.", en: "Natureza Sinistra documentary: 303,652 views on Dec 20, 2026."}
 };
 
-const EN = {
-  fa:"All", fc:"Copy", fe2:"Strategy", fpt:"Paid traffic", fr:"Scripts",
-  p1s:"B2B and SaaS", x9s:"Services", x11s:"Real estate", x10s:"Healthcare", p2s:"Manufacturing", p3s:"B2B", p4s:"Agriculture", p5s:"Retail", p7s:"Health and aesthetics", p6s:"Education", p8s:"Content",
-  x9h:"Social media agency", x9p:"I did the market research, defined the positioning and built the full sales funnel: pre-sale pages, landing page and VSL, focused on qualifying leads and raising the average ticket. The funnel increased inbound contacts and closed high-ticket contracts.",
-  x11h:"Real estate agency in Rio de Janeiro", x11p:"I optimized sales scripts and service copy for a high volume of cold leads, adjusting the approach in real time to build interest and get leads to in-person meetings. Reply rates went up and meetings beat the historical average.",
-  x10h:"Dialysis medical practice", x10p:"I wrote the institutional copy and handled the site's SEO, presenting technical information clearly and reliably for patients and families, with an educational focus and no aggressive sales pitch.",
-  qh:"Frequently asked questions", qp:"What people usually ask before hiring.",
-  q1:"How much does it cost to hire a freelance copywriter?", a1:"My starting prices are US$250 for strategy and positioning, US$400 per sales page or landing page, US$450 per month for paid traffic management (ad spend not included) and US$250 per long-form video script. The final quote depends on scope.",
-  q2:"Do you work with companies outside Rio de Janeiro?", a2:"Yes. I work remotely with companies across Brazil and abroad, in Portuguese and English.",
-  q3:"Do you manage paid traffic on Meta Ads and Google Ads?", a3:"Yes. I plan and run campaigns on Meta and Google, with funnels to WhatsApp, forms or landing pages, and I track the numbers to adjust what isn't performing.",
-  q4:"How does payment work?", a4:"It depends on the project and is set in the contract. Smaller projects are 50% upfront and 50% on delivery. Larger projects and ongoing services, such as paid traffic management, can be paid monthly or in another format that works for both sides.",
-  q5:"Where do I start?", a5:"Fill in the form below with what you sell and the problem you want to solve. I study the case and reply by email within one business day.",
 
-  nav1:"Results", nav2:"Services", nav3:"Reviews", nav4:"About", topcta:"Get a quote", cta0:"Get a quote",
-  h1:'Copy and strategy that <span class="mark on">turn into revenue</span>.',
-  lede:"I'm a freelance copywriter and digital marketing strategist based in Rio de Janeiro. I write sales pages, ads and scripts, build the funnel and manage paid traffic, always looking at the business problem behind the words.",
-  cta1:"Message on WhatsApp", cta2:"Book 30 minutes", cap:"Rio de Janeiro. Working with companies in Brazil and abroad.",
-  l1:"HERO level on Workana: among the best sales and marketing freelancers in Brazil", l2:"rating across 40 client reviews, with 6 clients who hired me again",
-  l3:"projects across my career, on and off freelance platforms", l4:"views on the documentary built on my script", seeprint:"See the screenshot",
-  rh:"Results", rp:"Real copywriting, strategy and paid traffic cases I led. Click a case to see what was done. Company names are left out when I don't have permission to share them.",
-  c1s:"at a 16% conversion rate", c1h:"Sales page for lawyers", c1p:"I wrote the sales page for an offer aimed at lawyers. It brought in over R$260K in revenue, converting 16% of visitors.", c1t:"Legal. Sales page, conversion copy.",
-  c2s:"R$22K in sales from 3 test copies", c2h:"Premium natural cosmetics e-commerce", c2p:"The brand had traffic, a team and influencers, but sales were stuck. I redid the audience research, mapped pains, objections and perceived value, found the exclusivity angle and wrote three test copies. They unlocked sales and drove about 80% of sales from the active ads.", c2t:"E-commerce. Audience research, positioning, ads.",
-  c3s:"revenue and R$50K profit from a single test", c3h:"Online psychology college", c3p:"I designed the copy strategy for ads, VSL and sales pages for courses and an e-book, focused on authority and technical clarity for a demanding audience. The copy and consulting test brought in R$70K.", c3t:"Education. Sales funnel, VSL, ads.",
-  c4s:"qualified leads for a tech website", c4h:"Lead generation in a hard niche", c4p:"In a tech niche where the usual channels didn't work, I used an unconventional strategy to generate one thousand qualified leads.", c4t:"Technology. Acquisition strategy.",
-  c5s:"views on a 42-minute documentary", c5h:"Documentary scripts for Natureza Sinistra", c5p:"I write long-form documentary scripts for the channel from multiple reference sources, fact-checking every claim before recording. The video on the Parkersburg EF5 tornado, built on my script, passed 303K views. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.", c5t:"YouTube. Scriptwriting, research and fact-checking.",
-  c6s:"on the team I led at a medical education SaaS", c6h:"Growing an AI medical platform", c6p:"I led marketing with a developer, a designer and a media buyer. I handled strategy, copy and branding, ran Meta and Google campaigns and built a prospecting operation with a base of one thousand physicians and personalized messaging.", c6t:"Health and SaaS. Paid traffic, outreach, leadership.",
-  vh:"In 79 seconds", vp:"A short motion video on the problem I solve, how I work and what I deliver.", vsoon:"Intro video in production.",
-  sh:"What I do", sp:"Copywriting for businesses, marketing strategy, paid traffic management and scripts. One front or all of them; the starting point is always understanding where the sale gets stuck.",
-  s1h:"Strategy and positioning", s1p:"A diagnosis of messaging, audience, competitors and offer. What your brand needs to say to be chosen.",
-  s2h:"Conversion copy", s2p:"Sales pages, landing pages, ads, VSLs, emails, websites and sales decks.",
-  s3h:"Paid traffic", s3p:"Meta and Google campaigns with funnels to WhatsApp, lead forms or landing pages, with the numbers tracked.",
-  s4h:"Scripts and video", s4p:"Scripts for YouTube, documentaries and ads, plus video editing and motion for campaigns.",
-  s1v:"<small>from</small><b>US$250</b>", s2v:"<small>from</small><b>US$400</b><small>per page</small>", s3v:"<small>from</small><b>US$450</b><small>per month, ad spend not included</small>", s4v:"<small>from</small><b>US$250</b><small>per long-form video script</small>",
-  snote:"Starting prices. The final quote depends on scope. Smaller projects are paid 50% upfront and 50% on delivery. Larger projects and ongoing services can be paid monthly or in another format agreed in the contract.",
-  ph:"More projects", pp:"A sample of the industries where I've worked on copywriting, strategy and paid traffic, on and off freelance platforms. Pick a project to see what I did.",
-  p1h:"Tech for insurance brokers", p1p:"B2B positioning in data and AI, website and LinkedIn copy, launch campaigns and a paid traffic funnel.",
-  p2h:"Corporate gifts factory", p2p:"UX writing, SEO and CRO for the website, a copy manual, pages per buyer persona and mystery shopper research.",
-  p3h:"Condo financial management", p3p:"Sales decks for prospects and lead campaigns on Meta.",
-  p4h:"Organic fertilizer agtech", p4p:"Brand and go-to-market strategy, editorial calendar, traffic plan and scripts.",
-  p5h:"Smartphone store chain", p5p:"Marketing consulting, persona, campaigns, editorial calendar and a landing page for cold traffic.",
-  p6h:"Financial education", p6p:"Strategic diagnosis of products, audience and funnel.",
-  p7h:"Orofacial aesthetics clinic", p7p:"Consulting to recover revenue and structure expansion.",
-  p8h:"My own cybersecurity channel", p8p:"Documentaries on real attacks, from script to edit, narrated in six languages.",
-  wh:"How I work", wp:"Four steps, in this order. Execution starts only once the strategy is clear.",
-  w1h:"Diagnosis", w1p:"I learn the business, the audience, the competition and where the sale gets stuck.",
-  w2h:"Strategy", w2p:"I define positioning, message, funnel and priorities.",
-  w3h:"Copy and execution", w3p:"I write, produce and launch: pages, ads, scripts and campaigns.",
-  w4h:"Measurement", w4p:"I track the numbers and adjust what isn't performing.",
-  ah:"What clients say", ap:"Public reviews from my Workana profile, quoted as written, with an English translation.",
-  r1:"Branding for an emotional health brand", r2:"B2B brand repositioning in AI and data", r3:"Medical education SaaS platform", r4:"Documentary channel on YouTube", r5:"Monthly content for musicians and audio engineers", r6:"Creatives for a finance expert", r7:"Three complete e-books",
-  pr1:"Branding and scriptwriting reviews", pr2:"HERO level, 5.0 across 40 reviews", pr3:"Sales & Marketing ranking", pr4:"B2B brand repositioning", pr5:"Medical education SaaS", pr6:"Monthly social media copy", pr7:"Featured projects on my profile, in my own words", pr8:"Natureza Sinistra documentary, built on my script", pr9:"303,652 views, checked on Dec 20, 2026",
-  bh:"About me",
-  b1:"I started in sales, and that's where I learned what makes someone buy. For about four years I've worked as a copywriting and communication specialist, at an agency and directly with companies and experts, leading teams when the project calls for it.",
-  b2:"I hold a degree in Cyber Defense from FIAP. It makes me comfortable with technology, data and privacy, which matters in niches like SaaS and health.",
-  b3:"One rule guides my work: I don't make up data, numbers or testimonials. Everything on this page happened.",
-  kh:"Shall we find where your sale is getting stuck?", kp:"It takes under a minute. I'll read it, study your case and reply by email within one business day.",
-  kalt:'Rather talk? <a href="https://wa.me/5521974515911" target="_blank" rel="noopener">WhatsApp</a> or <a href="https://calendly.com/pedrolimacordeirocg/30min" target="_blank" rel="noopener">book 30 minutes</a>.',
-  fn:"Your name", fe:"Email", fs:"What you need", fb:"Budget", fp:"What problem do you want to solve?", fpph:"E.g. I have traffic, but sales aren't coming in.", fsend:"Send request",
-  o0:"Choose", o1:"Strategy and positioning", o2:"Conversion copy", o3:"Paid traffic", o4:"Scripts and video", o5:"Not sure yet",
-  b1o:"Up to US$300", b2o:"US$300 to US$1,000", b3o:"US$1,000 to US$2,500", b4o:"Over US$2,500",
-  f1:"Before copy, sales. I also worked in real estate.", f2:"Blue belt in jiu-jitsu. The same training routine I bring to my projects.", f3:"Rio de Janeiro. I work remotely with companies in Brazil and abroad.",
-  wk:"Workana profile", ft:"Copy, strategy, paid traffic and video. Rio de Janeiro, Brazil."
-};
-
-const PT = {}; const PH = {};
-document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.dataset.i18n; if (!(k in PT)) PT[k] = el.innerHTML; });
-
-let lang = 'pt';
-function setLang(l){
-  lang = l;
-  document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
-  document.title = l === 'en' ? 'Pedro Lima | Freelance copywriter and digital marketing strategist (Brazil)' : 'Pedro Lima | Copywriter freelancer e estrategista de marketing digital no RJ';
-  const dict = l === 'en' ? EN : PT;
-  document.querySelectorAll('[data-i18n]').forEach(el => { const v = dict[el.dataset.i18n]; if (v) el.innerHTML = v; });
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
-  document.querySelectorAll('.mark').forEach(m => m.classList.add('on'));
-  document.querySelectorAll('[data-i18n-ph]').forEach(el => { const k = el.dataset.i18nPh; if (!PH[k]) PH[k] = el.placeholder; el.placeholder = l === 'en' ? EN[k] : PH[k]; });
-  try { localStorage.setItem('pl-lang', l); } catch(e){}
-}
-document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-try { const saved = localStorage.getItem('pl-lang'); if (saved === 'en') setLang('en'); } catch(e){}
+// cada idioma tem a sua página: / em português e /en em inglês (gerada por _blog/build.py)
+const lang = document.documentElement.lang === 'en' ? 'en' : 'pt';
 
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold:.25});
 document.querySelectorAll('.reveal, .mark').forEach(el => io.observe(el));
@@ -921,5 +842,16 @@ const tabs = [...document.querySelectorAll('.xlist [role=tab]')];
 function selectTab(t){ tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); }
 tabs.forEach((t,i) => { t.addEventListener('click', () => selectTab(t)); t.addEventListener('keydown', e => { const k = {ArrowDown:1, ArrowRight:1, ArrowUp:-1, ArrowLeft:-1}[e.key]; if (k){ e.preventDefault(); const n = tabs[(i + k + tabs.length) % tabs.length]; selectTab(n); n.focus(); } }); });
 </script>
+<!--aviso-idioma--><script>
+(function(){var en=document.documentElement.lang==='en',pt=/^pt/i.test(navigator.language||'');if(en!==pt)return;
+var l=document.querySelector('link[rel=alternate][hreflang="'+(en?'pt-BR':'en')+'"]');if(!l)return;
+try{if(localStorage.getItem('pl-aviso'))return}catch(e){}
+var d=document.createElement('div');d.setAttribute('data-nosnippet','');d.lang=en?'pt-BR':'en';
+d.style.cssText='background:#12233D;color:#fff;font-size:15px;line-height:1.4;padding:10px 20px;display:flex;gap:16px;justify-content:center;align-items:center';
+var a=document.createElement('a');a.href=new URL(l.href).pathname;a.textContent=en?'Ver esta página em português':'Read this page in English';a.style.cssText='color:#fff;font-weight:600;padding:6px 0';
+var b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label',en?'Fechar aviso':'Dismiss');b.style.cssText='background:none;border:0;color:#fff;font-size:22px;line-height:1;padding:6px 10px;cursor:pointer';
+b.onclick=function(){d.remove();try{localStorage.setItem('pl-aviso','1')}catch(e){}};
+d.append(a,b);document.body.prepend(d)})();
+</script><!--/aviso-idioma-->
 </body>
 </html>
