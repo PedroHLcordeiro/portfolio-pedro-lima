@@ -37,6 +37,13 @@ Falar do que pode dar errado parece ruim para a venda. Mas é uma dúvida que o 
 - **Mostre o lugar e a equipe.** Foto real vence banco de imagens.
 - **Peça autorização por escrito** antes de usar qualquer imagem de paciente.
 Se você cuida de mais de um profissional, comece pelo [passo a passo de marketing](como-fazer-o-marketing-da-sua-empresa) e aplique estas regras em cada peça.
+## Perguntas frequentes
+? Médico pode divulgar o preço da consulta?
+Pode. A Resolução CFM 2.336/2023, em vigor desde 11 de março de 2024, permite divulgar o preço da consulta e fazer campanhas promocionais.
+? Médico pode postar antes e depois?
+Pode, com finalidade educativa e regras: explicar as indicações, mostrar também resultados insatisfatórios e complicações, não editar as imagens e não identificar o paciente, que precisa autorizar.
+? O que continua proibido na publicidade médica?
+Garantir, prometer ou insinuar bons resultados, anunciar-se como especialista sem o registro exigido e ensinar técnica médica para quem não é médico.
 fontes:
 [CFM: Resolução 2.336/2023 (texto oficial)](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf)
 [CFM: o que muda na publicidade médica](https://portal.cfm.org.br/noticias/resolucao-libera-fotos-como-antes-e-depois)

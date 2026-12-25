@@ -30,9 +30,15 @@ Sua empresa não tem o tráfego de uma campanha presidencial. A lógica é a mes
 ## Como saber se a página se paga
 Faça a conta ao contrário. Divida o valor do projeto pelo lucro que você tem em cada venda. O resultado é quantas vendas a mais a página precisa trazer.
 > Se o investimento é de R$ 1.200 e você lucra R$ 200 por venda, são 6 vendas.
-Uma página que escrevi para o público de advogados passou de R$ 260 mil em faturamento, com 16% de conversão. É um caso real, e não uma promessa: oferta, público e tráfego também pesam no resultado.
 Se você ainda não tem visitas chegando, a página sozinha não resolve. Nesse caso, comece pelo [guia de marketing para a sua empresa](como-fazer-o-marketing-da-sua-empresa).
 ## Antes de pedir orçamento
 Separe três informações: o que você vende e por quanto, quem compra hoje e o que as pessoas perguntam antes de comprar. Com isso em mãos, qualquer profissional consegue te dar um preço mais justo.
+## Perguntas frequentes
+? Quanto custa uma página de vendas?
+No meu trabalho, a copy começa em R$ 1.200 por página. O valor final depende da pesquisa, do tamanho e do que vem junto, como anúncios e e-mails.
+? O design está incluído no preço da copy?
+Nem sempre. Texto, design e montagem são três trabalhos diferentes, então pergunte o que cada proposta inclui.
+? Quantas vendas a página precisa trazer para se pagar?
+Divida o valor do projeto pelo lucro por venda. Um projeto de R$ 1.200, com lucro de R$ 200 por venda, precisa de 6 vendas a mais.
 fontes:
 [Optimizely: How Obama Raised $60 Million by Running a Simple Experiment](https://www.optimizely.com/insights/blog/how-obama-raised-60-million-by-running-a-simple-experiment/)

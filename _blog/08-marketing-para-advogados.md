@@ -33,6 +33,13 @@ O segundo texto não promete nada, ajuda quem está com o problema e mostra que 
 4. Transforme cada resposta em um vídeo curto e um post.
 5. Deixe um canal de contato visível, sem apelo de venda.
 O Conselho Federal mantém uma cartilha com as principais dúvidas sobre o Provimento. Vale salvar nos favoritos, porque as regras podem ser atualizadas.
+## Perguntas frequentes
+? Advogado pode fazer anúncio no Google?
+Pode, quando o anúncio responde a uma pesquisa feita pela própria pessoa e as palavras-chave respeitam as regras éticas do Provimento 205/2021.
+? Advogado pode divulgar o valor dos honorários?
+Não para captar clientes. Falar de honorários, desconto ou gratuidade com esse fim é proibido.
+? Advogado pode impulsionar posts nas redes sociais?
+Pode, desde que o conteúdo não seja oferta de serviço jurídico.
 fontes:
 [OAB: Provimento 205/2021](https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021)
 [OAB: cartilha sobre publicidade na advocacia](https://www.oab.org.br/noticia/62451/)

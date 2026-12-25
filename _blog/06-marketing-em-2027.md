@@ -25,6 +25,13 @@ Daqui em diante é a minha leitura.
 3. Coloque nelas algo que só você tem: um caso, um número, uma foto real.
 4. Crie um jeito de falar com as pessoas sem depender de plataforma, como uma lista de e-mails.
 > Em 2027, a pergunta deixa de ser quantas pessoas visitaram e passa a ser quantas lembraram.
+## Perguntas frequentes
+? Quantas buscas no Google terminam sem clique?
+Nos Estados Unidos, 68% das buscas feitas entre janeiro e abril de 2026 terminaram sem clique, segundo estudo da SparkToro com dados da Similarweb.
+? O Google pune conteúdo feito com IA?
+O Google não proíbe conteúdo com IA. A orientação diz que gerar muitas páginas sem acrescentar valor para o leitor pode ser tratado como spam.
+? O que uma empresa pequena deve fazer primeiro em 2027?
+Responder às cinco perguntas que todo cliente faz, uma por página, com algo que só ela tem: um caso, um número ou uma foto real.
 fontes:
 [SparkToro: In 2026, Less than One Third of Google Searches Still Send a Click](https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/)
 [Agência Sebrae: IA no marketing dos pequenos negócios (Pulso, 13ª edição)](https://agenciasebrae.com.br/?p=43963)

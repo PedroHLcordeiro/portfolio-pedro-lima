@@ -1,5 +1,5 @@
 titulo: Glossário de marketing: 20 termos em português claro
-desc: CAC, ROAS, funil, lead, GEO e outros termos de marketing explicados com exemplos simples e contas prontas.
+desc: CAC, ROAS, funil, lead, GEO e outros termos de marketing explicados com exemplos simples e contas prontas para usar.
 data: 2026-12-25
 cat: Guias
 img: fichario
@@ -34,5 +34,12 @@ Todo setor cria palavras que afastam quem está de fora. O marketing exagera. Gu
 **GEO.** Trabalho para a sua empresa ser citada nas respostas de IA, como ChatGPT e Gemini.
 **Busca sem clique.** Quando a pessoa encontra a resposta na própria página de busca e não visita nenhum site. É um dos temas do texto sobre [marketing em 2027](marketing-em-2027).
 Faltou algum? Me escreva pelo formulário do site e eu acrescento.
+## Perguntas frequentes
+? Qual é a diferença entre ROAS e ROI?
+O ROAS divide o faturamento pelo gasto em anúncio. O ROI divide o lucro pelo investimento e leva em conta todos os custos.
+? Como calcular o CAC?
+Some tudo o que gastou em marketing e vendas e divida pelo número de clientes novos. R$ 1.000 para 5 clientes dão um CAC de R$ 200.
+? O que é GEO no marketing?
+GEO é o trabalho para a sua empresa ser citada nas respostas de IA, como ChatGPT e Gemini.
 fontes:
 [Digiday: How the Banner Ad Was Born](https://digiday.com/agencies/how-the-banner-ad-was-born)

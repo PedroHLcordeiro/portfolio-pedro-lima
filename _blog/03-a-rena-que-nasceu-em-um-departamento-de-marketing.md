@@ -25,6 +25,13 @@ Dez anos depois do livrinho, o cunhado dele, o compositor Johnny Marks, transfor
 2. **Conte uma história em que ele se reconheça.** O seu produto pode aparecer pouco.
 3. **Comece cedo.** Em dezembro, a sua mensagem disputa com todas as outras.
 4. **Guarde os direitos e o arquivo.** Se der certo, você repete no ano que vem.
+## Perguntas frequentes
+? Quem criou a rena Rudolph?
+Robert L. May, redator da rede de lojas Montgomery Ward, escreveu a história em 1939 como um livrinho gratuito de Natal.
+? Quantas cópias do livrinho foram distribuídas?
+A Montgomery Ward distribuiu 2,4 milhões de cópias em 1939 e mais 3,6 milhões quando a campanha voltou, em 1946.
+? Quem fez a música do Rudolph?
+O compositor Johnny Marks, cunhado de Robert L. May, transformou a história em música dez anos depois do livrinho.
 fontes:
 [Smithsonian: Where Did Rudolph Get His Shiny Nose?](https://si.edu/stories/where-did-rudolph-get-his-shiny-nose)
 [U.S. Census Bureau: Rudolph the Red-Nosed Reindeer](https://www.census.gov/about/history/stories/monthly/2019/december-2019.html)

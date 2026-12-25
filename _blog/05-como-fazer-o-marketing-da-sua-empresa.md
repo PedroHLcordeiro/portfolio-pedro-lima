@@ -1,5 +1,5 @@
 titulo: Como fazer o marketing da sua empresa, passo a passo
-desc: Um caminho em seis passos para começar o marketing da sua empresa sem gastar com o que ainda não precisa.
+desc: Seis passos para começar o marketing da sua empresa na ordem certa, sem gastar dinheiro com o que ainda não precisa.
 data: 2026-12-25
 cat: Guias
 img: loja
@@ -33,6 +33,13 @@ Curtida não paga boleto. Para começar, acompanhe três números: quantas pesso
 > Descubra em qual dos três números a venda trava. É ali que está o próximo trabalho.
 ## Quando vale contratar ajuda
 Quando você já sabe quem compra e por quê, mas não consegue transformar isso em texto, página ou campanha. Antes disso, o melhor investimento é a conversa do passo 1, e ela é de graça.
+## Perguntas frequentes
+? Por onde começar o marketing da minha empresa?
+Converse com cinco clientes que já compraram. Os motivos e as palavras deles orientam a sua mensagem, a sua página e os seus anúncios.
+? Devo pagar por anúncio logo no começo?
+Não. Primeiro confira se a sua página ou perfil explica o que você vende, mostra uma prova e tem um próximo passo claro. O anúncio só acelera o que já existe.
+? Quais números acompanhar primeiro?
+Quantas pessoas chegaram, quantas pediram contato e quantas compraram. O mais fraco dos três mostra onde trabalhar.
 fontes:
 [First Round Review: How Design Thinking Transformed Airbnb](https://review.firstround.com/how-design-thinking-transformed-airbnb-from-failing-startup-to-billion-dollar-business)
 [Paul Graham: The Airbnbs](https://paulgraham.com/airbnbs.html)

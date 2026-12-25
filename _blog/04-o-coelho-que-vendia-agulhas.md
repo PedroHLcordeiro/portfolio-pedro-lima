@@ -27,6 +27,13 @@ O coelho resolvia isso. Ele não explicava a agulha. Ele fazia a pessoa voltar �
 3. **Diga onde ele aparece.** O anúncio mandava procurar o coelho na porta. O seu símbolo precisa estar no perfil, no site, na embalagem e na nota.
 4. **Não troque cedo demais.** Você enjoa da sua marca muito antes do cliente decorar.
 Se você está começando do zero, junte isso com o [passo a passo de marketing para a sua empresa](como-fazer-o-marketing-da-sua-empresa).
+## Perguntas frequentes
+? Qual é o anúncio impresso mais antigo que se conhece?
+A placa de bronze da loja de agulhas da família Liu, em Jinan, na China, feita entre os anos 960 e 1127, é considerada a origem do anúncio impresso mais antigo que se conhece.
+? Por que a loja usava um coelho?
+As agulhas eram parecidas, e o coelho ajudava o cliente a achar a mesma loja de novo, até quem não sabia ler.
+? O que isso ensina sobre marca?
+Escolha um elemento fácil de reconhecer, repita em todo lugar e diga ao cliente como encontrar você de novo.
 fontes:
 [University of Washington: Commercial Advertisement in Song China](https://depts.washington.edu/chinaciv/graph/9commain.htm)
 [The World of Chinese: How Did the Ancient Chinese Advertise?](https://www.theworldofchinese.com/2023/10/how-did-ancient-chinese-advertise/)

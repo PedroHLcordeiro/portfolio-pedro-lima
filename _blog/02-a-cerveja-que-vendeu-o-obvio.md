@@ -25,6 +25,13 @@ Troque “cerveja” pelo que você vende. “Atendimento de excelência”, “
 3. **Troque o adjetivo pelo detalhe.** Em vez de “entrega cuidadosa”, conte quantas pessoas conferem o pedido antes de sair.
 4. **Só conte o que for verdade.** O método funciona porque a visita à fábrica confirmaria o anúncio.
 Faça essa lista antes de escrever qualquer anúncio. O melhor argumento pode já estar dentro da empresa, sem que ninguém tenha achado que valia a pena falar dele.
+## Perguntas frequentes
+? O que Claude Hopkins fez pela Schlitz?
+Ele visitou a cervejaria e descreveu nos anúncios, com detalhe, como a cerveja era feita. Os concorrentes faziam parecido, mas nenhum tinha contado.
+? A Schlitz chegou mesmo ao primeiro lugar?
+Hopkins conta que a marca foi do quinto lugar para quase a liderança em poucos meses. O Advertising Hall of Fame registra um empate em primeiro com a Budweiser.
+? Como aplicar essa ideia na minha empresa?
+Liste o que você faz antes, durante e depois da venda, marque o que o cliente não vê e troque adjetivos por detalhes verdadeiros.
 fontes:
 [Claude C. Hopkins, My Life in Advertising (texto completo no Internet Archive)](https://archive.org/stream/mylifeinadverti00unkngoog/mylifeinadverti00unkngoog_djvu.txt)
 [Advertising Hall of Fame: Claude Clarence Hopkins](https://advertisinghalloffame.org/inductee/claude-clarence-hopkins/)

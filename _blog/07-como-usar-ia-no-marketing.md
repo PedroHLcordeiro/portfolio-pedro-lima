@@ -1,5 +1,5 @@
 titulo: Como usar IA no marketing sem soar igual a todo mundo
-desc: Onde a IA ajuda, onde ela atrapalha e três comandos prontos para usar hoje no marketing da sua empresa.
+desc: Onde a IA ajuda, onde ela atrapalha e três comandos prontos para copiar e usar hoje no marketing da sua empresa.
 data: 2026-12-25
 cat: IA e futuro
 img: manequins
@@ -44,6 +44,13 @@ Antes de publicar, confira se o texto tem pelo menos um destes:
 ## E o Google?
 A orientação oficial é clara: a IA pode ajudar na pesquisa e na estrutura, mas produzir muitas páginas sem valor para quem lê pode violar a política de spam. Publique menos e melhor.
 Eu uso IA todos os dias, inclusive neste blog, para pesquisar, organizar e redigir. As fontes ficam no fim de cada texto, para você conferir.
+## Perguntas frequentes
+? Posso usar IA para escrever conteúdo de marketing?
+Pode. Use para pesquisar, organizar, variar e criticar. Deixe os fatos, a opinião e a última leitura com uma pessoa e confira todo número na fonte.
+? A empresa responde pelo que o robô de atendimento diz?
+No caso da Air Canada, um tribunal canadense entendeu que sim e, em fevereiro de 2024, mandou a companhia pagar 812 dólares canadenses a um passageiro.
+? Como evitar que o texto de IA fique genérico?
+Coloque pelo menos uma destas três coisas: algo que você viu acontecer, um número seu ou uma opinião que alguém poderia discordar.
 fontes:
 [Google Search Central: uso de conteúdo de IA generativa](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
 [Google Search Central: conteúdo útil, confiável e feito para pessoas](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
