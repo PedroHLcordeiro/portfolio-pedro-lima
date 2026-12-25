@@ -44,6 +44,11 @@ for p in pags:
         if f'id="{i}"' not in h: bad.append(f'{p}: ancora {i}')
     for x in re.findall(r'ld\+json">\n(.*?)\n</script>',h,re.S): json.loads(x)
     if not(h.count('"zw9dc4lizg"')==1 and h.count("'init', '29353461717657229'")==1 and h.count("gtag('config'")==1): bad.append(p+': medicao')
+    # paginas em ingles: valores em dolar e sem agendamento de conversa ao vivo
+    if '/en/' in p:
+        corpo=re.sub(r'<script(?! type="application/ld).*?</script>','',h,flags=re.S)
+        if 'R$' in corpo or 'BRL' in corpo: bad.append(p+': valor em reais na pagina em ingles (use US$)')
+        if 'calendly' in corpo.lower(): bad.append(p+': link de agendamento na pagina em ingles')
     can=re.findall(r'rel="canonical" href="([^"]+)"',h)
     if len(can)!=1 or os.path.realpath(arq(can[0][len(B):] or '/'))!=os.path.realpath(p): bad.append(p+': canonical')
     # hreflang: ida e volta
