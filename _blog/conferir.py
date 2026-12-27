@@ -10,8 +10,15 @@ for l in ('pt','en'):
         if a['cat'] not in b.T[l]['cats']: e('categoria fora da lista')
         if a['img'] in vistos: e('foto repetida de '+vistos[a['img']])
         vistos[a['img']]=n
-        f=f'{S}/blog/{a["img"]}.jpg'
-        if not os.path.exists(f): e('foto nao existe'); continue
+        # foto em tres versoes (python3 foto.py ORIGINAL nome): WebP 1200, WebP 2200 e JPG so para a previa do link
+        ok=True
+        for x,tam,lim in (('.webp',(1200,860),320_000),('-2200.webp',(2200,1577),650_000),('.jpg',(1200,860),320_000)):
+            f=f'{S}/blog/{a["img"]}{x}'
+            if not os.path.exists(f): e(f'falta a foto {a["img"]}{x}: rode foto.py'); ok=False; continue
+            im=Image.open(f)
+            if im.size!=tam or im.format!=('WEBP' if 'webp' in x else 'JPEG'): e(f'{a["img"]}{x}: {im.format} {im.size}, precisa {tam}')
+            if os.path.getsize(f)>lim: e(f'{a["img"]}{x} acima de {lim//1000} KB')
+        if not ok: continue
         # regras que valem para todos
         if len(a['titulo'])>60: e(f'titulo com {len(a["titulo"])} letras, maximo 60')
         if not 105<=len(a['desc'])<=155: e(f'descricao com {len(a["desc"])} letras, precisa de 105 a 155')
@@ -23,9 +30,6 @@ for l in ('pt','en'):
             if x in src: e(f'contem "{x}"')
         if a['data']<='2026-12-25': continue
         # regras dos artigos novos
-        im=Image.open(f)
-        if im.size!=(1200,860): e(f'foto com {im.size}, precisa 1200x860')
-        if os.path.getsize(f)>320_000: e('foto acima de 320 KB')
         c=len(re.sub(r'<[^>]+>',' ',a['html']).split())
         if not 650<=c<=1500: e(f'{c} palavras, precisa de 650 a 1500')
         if not 25<=len(a['curta'].split())<=65: e('resumo precisa de 25 a 65 palavras')
@@ -46,6 +50,12 @@ for p in pags:
     h=open(p,encoding='utf8').read()
     for u in re.findall(r'(?:href|src|poster)="(/[^"#/][^"#]*|/)(?:#[^"]*)?"',h):
         if not os.path.exists(arq(u)): bad.append(f'{p}: link quebrado {u}')
+    # imagem de pagina e sempre WebP (JPG so em og:image, para a previa do link)
+    for t in re.findall(r'<(?:img|video)[^>]*>',h):
+        for u in re.findall(r'(?:src|poster)="([^"]+)"',t):
+            if re.search(r'\.(jpe?g|png)$',u): bad.append(f'{p}: imagem fora de WebP {u}')
+        for u in re.findall(r'(/\S+\.webp) \d+w',t):
+            if not os.path.exists(S+u): bad.append(f'{p}: imagem quebrada {u}')
     for i in re.findall(r'href="#([^"]+)"',h):
         if f'id="{i}"' not in h: bad.append(f'{p}: ancora {i}')
     for x in re.findall(r'ld\+json">\n(.*?)\n</script>',h,re.S): json.loads(x)

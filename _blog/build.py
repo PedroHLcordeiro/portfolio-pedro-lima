@@ -1,5 +1,5 @@
 # Gera as paginas de /blog a partir dos arquivos NN-slug.md desta pasta.
-# Artigo novo = novo .md (proximo numero, com data: AAAA-MM-DD) + foto 1200x860 em ../blog/<img>.jpg
+# Artigo novo = novo .md (proximo numero, com data: AAAA-MM-DD) + foto: python3 foto.py ORIGINAL_GRANDE nome-curto (WebP em 1200 e 2200 px + JPG so para previa de link)
 # Versao em ingles = en/NN-slug-em-ingles.md com a linha "pt: slug-em-portugues" (mesma foto, mesma data).
 # A inicial em ingles (/en) sai de ../index.html + home-en.json. Nao edite ../en/ na mao.
 # Rodar dentro de _blog: python3 build.py && python3 conferir.py
@@ -81,8 +81,10 @@ def cta(l):
     t=T[l]; return f'<section class="cta"><div class="wrap"><h2>{t["ch"]}</h2><div><p>{t["cp"]}</p><a class="btn" href="{"/" if l=="pt" else "/en"}#contato" data-cta="fim">{t["cta"]}</a></div></div></section>'
 def foot(l): t=T[l]; return f'<footer><div class="wrap"><span>{t["foot"]}</span><span><a href="{t["home"]}">{t["back"]}</a></span></div></footer>'
 def meta(a): return f'<span class="meta"><b>{a["cat"]}</b> {a["min"]} {T[a["lang"]]["min"]}</span>'
-def pic(a,lazy=True): return f'<img src="/blog/{a["img"]}.jpg" width="1200" height="860" alt="{html.escape(a["alt"])}"{" loading=lazy" if lazy else ""}>'
-def card(a): return f'<a class="card" data-cat="{a["cat"]}" href="{url(a)}">{pic(a)}{meta(a)}<h3>{a["titulo"]}</h3><p>{a["desc"]}</p></a>'
+# Imagem das paginas: sempre WebP, com a versao de 2200 px para telas de alta definicao
+SZ={'art':'(max-width:1180px) calc(100vw - 40px), 1124px','lead':'(max-width:760px) calc(100vw - 40px), 612px','card':'(max-width:560px) calc(100vw - 40px), (max-width:960px) 50vw, 355px','post':'(max-width:760px) calc(100vw - 40px), 355px'}
+def img(a,tipo,lazy=True): i=a['img']; return f'<img src="/blog/{i}.webp" srcset="/blog/{i}.webp 1200w, /blog/{i}-2200.webp 2200w" sizes="{SZ[tipo]}" width="1200" height="860" alt="{html.escape(a["alt"])}"{" loading=lazy" if lazy else ""}>'
+def card(a): return f'<a class="card" data-cat="{a["cat"]}" href="{url(a)}">{img(a,"card")}{meta(a)}<h3>{a["titulo"]}</h3><p>{a["desc"]}</p></a>'
 FILT='''<script>
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -93,7 +95,7 @@ def lista(l):
     t=T[l]; S=SETS[l]; d=S[0]; cats=[c for c in t['cats'] if any(a['cat']==c for a in S)]
     return f"""<main><div class="wrap">
 <div class="intro"><h1>{t["h1"]}</h1></div>
-<a class="lead" data-cat="{d["cat"]}" href="{url(d)}">{pic(d,False)}<div>{meta(d)}<h2>{d["titulo"]}</h2><p>{d["desc"]}</p></div></a>
+<a class="lead" data-cat="{d["cat"]}" href="{url(d)}">{img(d,"lead",False)}<div>{meta(d)}<h2>{d["titulo"]}</h2><p>{d["desc"]}</p></div></a>
 <div class="tabs" role="group" aria-label="{t["filt"]}"><button type="button" data-f="" aria-pressed="true">{t["all"]}</button>{''.join(f'<button type="button" data-f="{c}" aria-pressed="false">{c}</button>' for c in cats)}</div>
 <div class="grid" id="lista-artigos">
 {chr(10).join(card(a) for a in S[1:])}
@@ -109,12 +111,12 @@ def art(a):
     src=f'<div class="src"><b>{t["src"]}</b><ul>{"".join("<li>"+inl(x)+"</li>" for x in a["fontes"])}</ul></div>' if a['fontes'] else ''
     return f"""<main><article><div class="wrap">
 <header class="ahead"><span class="meta"><a href="{t["blog"]}">Blog</a> <b>{a["cat"]}</b> {a["min"]} {t["min"]}{dt(a)}</span><h1>{a["titulo"]}</h1><p>{a["desc"]}</p></header>
-<figure>{pic(a,False)}<figcaption>{a["credito"]}</figcaption></figure>
+<figure>{img(a,"art",False)}<figcaption>{a["credito"]}</figcaption></figure>
 <div class="agrid"><nav class="toc" aria-label="{t["toc"]}"><b>{t["toc"]}</b>{"".join(f'<a href="#{i}">{html.escape(x)}</a>' for i,x in a["toc"])}</nav>
 <div class="body"><div class="short"><b class="k">{t["short"]}</b><p>{inl(a["curta"])}</p></div>
 {a["html"]}
 {src}
-<div class="who"><img src="/pedro.jpg" width="76" height="76" alt="Pedro Lima" loading="lazy"><div><b>Pedro Lima</b><span>{t["who"]}</span></div></div>
+<div class="who"><img src="/pedro.webp" width="76" height="76" alt="Pedro Lima" loading="lazy"><div><b>Pedro Lima</b><span>{t["who"]}</span></div></div>
 </div><i></i></div>
 <section class="more"><h2>{t["more"]}</h2><div class="grid">{"".join(card(x) for x in rel(a))}</div></section>
 </div></article></main>{cta(a["lang"])}"""
@@ -150,7 +152,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('[data-cta]
 </script>
 '''
 def tag(t): return t+' | Pedro Lima' if len(t)<=47 else t   # o Google corta perto de 60 letras
-def page(l,t,desc,path,body,img,ld,vc='',pt='/blog',en='/en/blog',par=True):
+def page(l,t,desc,path,body,foto,ld,vc='',pt='/blog',en='/en/blog',par=True):
     e=html.escape
     return f"""<!DOCTYPE html>
 <html lang="{T[l]["html"]}">
@@ -166,7 +168,7 @@ def page(l,t,desc,path,body,img,ld,vc='',pt='/blog',en='/en/blog',par=True):
 <meta property="og:url" content="{B}{path}">
 <meta property="og:title" content="{e(t)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{B}/blog/{img}.jpg">
+<meta property="og:image" content="{B}/blog/{foto}.jpg">
 <meta property="og:locale" content="{T[l]["og"]}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -189,7 +191,7 @@ AU={"@type":"Person","@id":B+"/#pedro","name":"Pedro Lima","url":B+"/"}
 def w(f,t):
     os.makedirs(os.path.dirname(f),exist_ok=True); open(f,'w',encoding='utf8',newline='').write(t)
 def rd(f): return open(f,encoding='utf8',newline='').read()
-def posts(l): return ''.join(f'<a class="post" href="{url(x)}"><img src="/blog/{x["img"]}.jpg" width="1200" height="860" loading="lazy" alt="{html.escape(x["alt"])}"><b>{x["cat"]}</b><h3>{x["titulo"]}</h3></a>' for x in SETS[l][:3])
+def posts(l): return ''.join(f'<a class="post" href="{url(x)}">{img(x,"post")}<b>{x["cat"]}</b><h3>{x["titulo"]}</h3></a>' for x in SETS[l][:3])
 def um(p,r,t,flags=re.S):
     n,k=re.subn(p,r,t,flags=flags); assert k==1,(p,k); return n
 def trad(t,d):
@@ -226,7 +228,7 @@ def build():
         w(f'{OUT}{t["blog"]}/index.html',page(l,t['bt'],t['bd'],t['blog'],lista(l),SETS[l][0]['img'],{"@context":"https://schema.org","@type":"Blog","name":t['bn'],"url":B+t['blog'],"inLanguage":t['html'],"author":AU}))
         for a in SETS[l]:
             p=url(a); par=a.get('par'); pt=p if l=='pt' else url(par); en=(url(par) if par else '/en/blog') if l=='pt' else p
-            bp={"@type":"BlogPosting","headline":a['titulo'],"description":a['desc'],"image":f'{B}/blog/{a["img"]}.jpg',"mainEntityOfPage":B+p,"inLanguage":t['html'],"articleSection":a['cat'],"author":AU,"datePublished":a['data'],"dateModified":a.get('atualizado',a['data'])}
+            bp={"@type":"BlogPosting","headline":a['titulo'],"description":a['desc'],"image":f'{B}/blog/{a["img"]}.webp',"mainEntityOfPage":B+p,"inLanguage":t['html'],"articleSection":a['cat'],"author":AU,"datePublished":a['data'],"dateModified":a.get('atualizado',a['data'])}
             ld={"@context":"https://schema.org","@graph":[bp,{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":n+1,"name":x,"item":B+y} for n,(x,y) in enumerate([(t['inicio'],t['home']),("Blog",t['blog']),(a['titulo'],p)])]}]}
             if a['faq']: ld['@graph'].append({"@type":"FAQPage","inLanguage":t['html'],"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":x}} for q,x in a['faq']]})
             vc="fbq('track','ViewContent',%s);\n"%json.dumps({"content_name":a['titulo'],"content_category":a['cat']},ensure_ascii=False)

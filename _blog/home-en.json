@@ -194,8 +194,8 @@
     "aria-label=\"Pedro Lima intro video\""
    ],
    [
-    "src=\"motion-pt.mp4\" poster=\"motion-pt.jpg\"",
-    "src=\"motion-en.mp4\" poster=\"motion-en.jpg\""
+    "src=\"motion-pt.mp4\" poster=\"motion-pt.webp\"",
+    "src=\"motion-en.mp4\" poster=\"motion-en.webp\""
    ],
    [
     "aria-label=\"Projetos\"",
