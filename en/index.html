@@ -222,7 +222,7 @@ html[lang="en"] .quote .en{display:block}
 .xlist button[aria-selected="true"]{background:var(--ink);color:var(--white)}
 .xlist button[aria-selected="true"] .sec{color:var(--marker)}
 .xlist button:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
-.xpanels{padding:44px 48px;display:flex;align-items:center}
+.xpanels{padding:44px 48px;display:flex;align-items:flex-start}
 .xpanel .sec{display:inline-block;font-size:13px;font-weight:700;background:var(--marker);padding:4px 10px;border-radius:4px}
 .xpanel h3{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.02em;margin:16px 0 14px}
 .xpanel p{margin:0;font-family:var(--serif);font-size:21px;line-height:1.55;max-width:56ch}
@@ -520,6 +520,7 @@ gtag('config', 'AW-18039279277');
           <button type="button" role="tab" id="tab-p1" aria-selected="true" aria-controls="pan-p1" tabindex="0"><span class="sec" data-i18n="p1s">B2B and SaaS</span><span data-i18n="p1h">Tech for insurance brokers</span></button>
           <button type="button" role="tab" id="tab-p9" aria-selected="false" aria-controls="pan-p9" tabindex="-1"><span class="sec" data-i18n="p9s">YouTube</span><span data-i18n="p9h">Natureza Sinistra channel</span></button>
           <button type="button" role="tab" id="tab-p10" aria-selected="false" aria-controls="pan-p10" tabindex="-1"><span class="sec" data-i18n="p10s">Short-form video</span><span data-i18n="p10h">Reels for a veterinary student</span></button>
+          <button type="button" role="tab" id="tab-p11" aria-selected="false" aria-controls="pan-p11" tabindex="-1"><span class="sec" data-i18n="p11s">Blog</span><span data-i18n="p11h">Manual do Fim</span></button>
           <button type="button" role="tab" id="tab-x9" aria-selected="false" aria-controls="pan-x9" tabindex="-1"><span class="sec" data-i18n="x9s">Services</span><span data-i18n="x9h">Social media agency</span></button>
           <button type="button" role="tab" id="tab-x11" aria-selected="false" aria-controls="pan-x11" tabindex="-1"><span class="sec" data-i18n="x11s">Real estate</span><span data-i18n="x11h">Real estate agency in Rio de Janeiro</span></button>
           <button type="button" role="tab" id="tab-x10" aria-selected="false" aria-controls="pan-x10" tabindex="-1"><span class="sec" data-i18n="x10s">Healthcare</span><span data-i18n="x10h">Dialysis medical practice</span></button>
@@ -548,6 +549,12 @@ gtag('config', 'AW-18039279277');
           <h3 data-i18n="p10h">Reels for a veterinary student</h3>
           <p data-i18n="p10p">Scripts, copy and editing for short videos that tell true stories and animal curiosities in under a minute.</p>
           <div class="xshots reels"><button class="print" type="button" data-print="reel1"><img loading="lazy" decoding="async" src="/reel-passarinho.webp" alt="Cover of the Reel about the tailorbird"><span data-i18n="pr13">The tailorbird</span></button><button class="print" type="button" data-print="reel2"><img loading="lazy" decoding="async" src="/reel-natal.webp" alt="Cover of the Reel about the dog that saved a grandmother at Christmas"><span data-i18n="pr14">The dog and Christmas Eve</span></button></div>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p11" aria-labelledby="tab-p11" hidden>
+          <span class="sec" data-i18n="p11s">Blog</span>
+          <h3 data-i18n="p11h">Manual do Fim</h3>
+          <p data-i18n="p11p">I'm a writer for this Brazilian blog, with a range of published articles on climate, alerts and emergency preparedness. Each piece starts from news and official data and cites its sources.</p>
+          <div class="xshots"><button class="print" type="button" data-print="mf1"><img loading="lazy" decoding="async" src="/manual-do-fim-blog.webp" alt="Screenshot of the Manual do Fim blog page with the latest articles"><span data-i18n="pr15">Latest blog articles</span></button><button class="print" type="button" data-print="mf2"><img loading="lazy" decoding="async" src="/manual-do-fim-artigo.webp" alt="Screenshot of the Manual do Fim article on hailstorms"><span data-i18n="pr18">Article with 12 cited sources</span></button></div>
         </div>
         <div class="xpanel" role="tabpanel" id="pan-x9" aria-labelledby="tab-x9" hidden>
           <span class="sec" data-i18n="x9s">Services</span>
@@ -757,6 +764,8 @@ const PRINTS = {
   chat2: {src: "/conversa-parkersburg-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Parkersburg.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Parkersburg script. Messages in Portuguese."},
   reel1: {src: "/reel-passarinho.webp", pt: "Reel sobre o pássaro-alfaiate, que costura folhas para fazer o ninho. Roteiro e edição.", en: "Reel about the tailorbird, which sews leaves to build its nest. Script and editing."},
   reel2: {src: "/reel-natal.webp", pt: "Reel sobre o cão que salvou a avó de um incêndio na véspera de Natal. Roteiro e edição.", en: "Reel about the dog that saved a grandmother from a fire on Christmas Eve. Script and editing."},
+  mf1: {src: "/manual-do-fim-blog.webp", pt: "Blog Manual do Fim, com os artigos mais recentes em 27/12/2026.", en: "Manual do Fim blog, with the latest articles on Dec 27, 2026. In Portuguese."},
+  mf2: {src: "/manual-do-fim-artigo.webp", pt: "Chuva de granizo: como se proteger. Artigo com 9 minutos de leitura e 12 fontes citadas.", en: "Hailstorms: how to protect yourself. A 9-minute article with 12 cited sources. In Portuguese."},
   eq: {src: "/canal-equifax.webp", pt: "Capa do vídeo sobre o vazamento de dados da Equifax em 2017.", en: "Thumbnail of the video on the 2017 Equifax data breach."},
   ap: {src: "/canal-apagao.webp", pt: "Capa do vídeo sobre a possibilidade de um apagão cibernético global.", en: "Thumbnail of the video on whether a global cyber blackout is possible."}
 };
