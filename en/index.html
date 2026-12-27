@@ -171,6 +171,11 @@ html[lang="en"] .quote .en{display:block}
 .shots .print.wide{grid-column:1/-1}
 .print.chat img{width:100%;aspect-ratio:12/7;height:auto;object-fit:cover;object-position:top}
 .proofs{display:flex;flex-wrap:wrap;gap:4px 22px}
+.xshots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px;max-width:660px}
+.xshots.reels{grid-template-columns:repeat(2,minmax(0,190px))}
+.xshots .print{padding:7px}
+.xshots .print span{font-size:13px;margin:8px 3px 1px}
+.xshots .print.chat img{aspect-ratio:3/2}
 /* story photos */
 .story{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
 .story figure{margin:0}
@@ -210,7 +215,7 @@ html[lang="en"] .quote .en{display:block}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* project explorer */
 .explorer{display:grid;grid-template-columns:340px 1fr;border:1px solid var(--line);border-radius:12px;background:var(--white);overflow:hidden}
-.xlist{display:flex;flex-direction:column;border-right:1px solid var(--line);max-height:520px;overflow:auto}
+.xlist{display:flex;flex-direction:column;border-right:1px solid var(--line);overflow:auto}
 .xlist button{all:unset;box-sizing:border-box;cursor:pointer;padding:16px 22px;border-bottom:1px solid var(--line);display:grid;gap:2px;font-weight:600;font-size:16px;line-height:1.3;transition:background .15s}
 .xlist button .sec{font-size:12px;font-weight:600;color:var(--slate)}
 .xlist button:hover{background:var(--paper)}
@@ -453,7 +458,7 @@ gtag('config', 'AW-18039279277');
           </button>
           <div class="case-body" id="cd5" hidden>
             <p data-i18n="c5p">I write long-form documentary scripts for the channel, which has hired me four times. For the Rochelle-Fairdale tornado, I translated the base script from English, merged in two others and adapted it to the channel's style: it passed 363K views. For Parkersburg, I built the script from several reference sources and the channel owner adapted it for recording: it passed 323K. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.</p>
-            <div class="proofs"><button class="proof" type="button" data-print="rochelle" data-i18n="pb1">Rochelle-Fairdale video</button><button class="proof" type="button" data-print="chat1" data-i18n="pb2">Chat with the client</button><button class="proof" type="button" data-print="video" data-i18n="pb3">Parkersburg video</button><button class="proof" type="button" data-print="chat2" data-i18n="pb4">Briefing and delivery</button><button class="proof" type="button" data-print="aval" data-i18n="pb5">Client reviews</button></div>
+            <div class="proofs"><button class="proof" type="button" data-print="rochelle" data-i18n="pb1">Rochelle-Fairdale video</button><button class="proof" type="button" data-print="video" data-i18n="pb3">Parkersburg video</button></div>
           </div>
         </article>
         <article class="case reveal" data-cat="trafego estrategia">
@@ -513,6 +518,8 @@ gtag('config', 'AW-18039279277');
       <div class="explorer reveal">
         <div class="xlist" role="tablist" aria-label="Projects">
           <button type="button" role="tab" id="tab-p1" aria-selected="true" aria-controls="pan-p1" tabindex="0"><span class="sec" data-i18n="p1s">B2B and SaaS</span><span data-i18n="p1h">Tech for insurance brokers</span></button>
+          <button type="button" role="tab" id="tab-p9" aria-selected="false" aria-controls="pan-p9" tabindex="-1"><span class="sec" data-i18n="p9s">YouTube</span><span data-i18n="p9h">Natureza Sinistra channel</span></button>
+          <button type="button" role="tab" id="tab-p10" aria-selected="false" aria-controls="pan-p10" tabindex="-1"><span class="sec" data-i18n="p10s">Short-form video</span><span data-i18n="p10h">Reels for a veterinary student</span></button>
           <button type="button" role="tab" id="tab-x9" aria-selected="false" aria-controls="pan-x9" tabindex="-1"><span class="sec" data-i18n="x9s">Services</span><span data-i18n="x9h">Social media agency</span></button>
           <button type="button" role="tab" id="tab-x11" aria-selected="false" aria-controls="pan-x11" tabindex="-1"><span class="sec" data-i18n="x11s">Real estate</span><span data-i18n="x11h">Real estate agency in Rio de Janeiro</span></button>
           <button type="button" role="tab" id="tab-x10" aria-selected="false" aria-controls="pan-x10" tabindex="-1"><span class="sec" data-i18n="x10s">Healthcare</span><span data-i18n="x10h">Dialysis medical practice</span></button>
@@ -529,6 +536,18 @@ gtag('config', 'AW-18039279277');
           <span class="sec" data-i18n="p1s">B2B and SaaS</span>
           <h3 data-i18n="p1h">Tech for insurance brokers</h3>
           <p data-i18n="p1p">B2B positioning in data and AI, website and LinkedIn copy, launch campaigns and a paid traffic funnel.</p>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p9" aria-labelledby="tab-p9" hidden>
+          <span class="sec" data-i18n="p9s">YouTube</span>
+          <h3 data-i18n="p9h">Natureza Sinistra channel</h3>
+          <p data-i18n="p9p">Documentary scripts on natural disasters. Here are the two published videos and the chats with the channel owner, from the request to the approval.</p>
+          <div class="xshots"><button class="print" type="button" data-print="rochelle"><img loading="lazy" decoding="async" src="/documentario-rochelle-fairdale.webp" alt="Screenshot of the Rochelle-Fairdale documentary on YouTube, with 363,419 views"><span data-i18n="pr8">Rochelle-Fairdale: 363,419 views</span></button><button class="print" type="button" data-print="video"><img loading="lazy" decoding="async" src="/documentario-parkersburg-ef5.webp" alt="Screenshot of the Parkersburg documentary on YouTube, with 323,568 views"><span data-i18n="pr9">Parkersburg: 323,568 views</span></button><button class="print chat" type="button" data-print="chat1"><img loading="lazy" decoding="async" src="/conversa-rochelle-en.webp" alt="Screenshot of the client chat about the Rochelle-Fairdale script"><span data-i18n="pr10">Chat about the Rochelle-Fairdale script</span></button><button class="print chat" type="button" data-print="chat2"><img loading="lazy" decoding="async" src="/conversa-parkersburg-en.webp" alt="Screenshot of the briefing and delivery of the Parkersburg script"><span data-i18n="pr11">Parkersburg briefing and delivery</span></button></div>
+        </div>
+        <div class="xpanel" role="tabpanel" id="pan-p10" aria-labelledby="tab-p10" hidden>
+          <span class="sec" data-i18n="p10s">Short-form video</span>
+          <h3 data-i18n="p10h">Reels for a veterinary student</h3>
+          <p data-i18n="p10p">Scripts, copy and editing for short videos that tell true stories and animal curiosities in under a minute.</p>
+          <div class="xshots reels"><button class="print" type="button" data-print="reel1"><img loading="lazy" decoding="async" src="/reel-passarinho.webp" alt="Cover of the Reel about the tailorbird"><span data-i18n="pr13">The tailorbird</span></button><button class="print" type="button" data-print="reel2"><img loading="lazy" decoding="async" src="/reel-natal.webp" alt="Cover of the Reel about the dog that saved a grandmother at Christmas"><span data-i18n="pr14">The dog and Christmas Eve</span></button></div>
         </div>
         <div class="xpanel" role="tabpanel" id="pan-x9" aria-labelledby="tab-x9" hidden>
           <span class="sec" data-i18n="x9s">Services</span>
@@ -579,14 +598,9 @@ gtag('config', 'AW-18039279277');
           <span class="sec" data-i18n="p8s">Content</span>
           <h3 data-i18n="p8h">My own cybersecurity channel</h3>
           <p data-i18n="p8p">Documentaries on real attacks, from script to edit, narrated in six languages.</p>
+          <div class="xshots"><button class="print" type="button" data-print="eq"><img loading="lazy" decoding="async" src="/canal-equifax.webp" alt="Thumbnail of the video on the Equifax breach"><span data-i18n="pr16">The Equifax case</span></button><button class="print" type="button" data-print="ap"><img loading="lazy" decoding="async" src="/canal-apagao.webp" alt="Thumbnail of the video on a global cyber blackout"><span data-i18n="pr17">Global cyber blackout</span></button></div>
         </div>
         </div>
-      </div>
-      <div class="shots">
-        <button class="print reveal" type="button" data-print="rochelle"><img loading="lazy" decoding="async" src="/documentario-rochelle.webp" alt="Screenshot of the Rochelle-Fairdale documentary on YouTube, with 363,367 views"><span data-i18n="pr8">Rochelle-Fairdale: 363,367 views on Dec 27, 2026</span></button>
-        <button class="print reveal" type="button" data-print="video"><img loading="lazy" decoding="async" src="/documentario-parkersburg.webp" alt="Screenshot of the Parkersburg documentary on YouTube, with 323,344 views"><span data-i18n="pr9">Parkersburg: 323,344 views on Dec 27, 2026</span></button>
-        <button class="print reveal chat" type="button" data-print="chat1"><img loading="lazy" decoding="async" src="/prova-rochelle-en.webp" alt="Screenshot of the client chat about the Rochelle-Fairdale script"><span data-i18n="pr10">Rochelle-Fairdale: the client's request and approval</span></button>
-        <button class="print reveal chat" type="button" data-print="chat2"><img loading="lazy" decoding="async" src="/prova-parkersburg-en.webp" alt="Screenshot of the briefing and delivery of the Parkersburg script"><span data-i18n="pr11">Parkersburg: briefing, delivery and acceptance</span></button>
       </div>
     </div>
   </section>
@@ -623,15 +637,14 @@ gtag('config', 'AW-18039279277');
           <figure class="quote reveal"><blockquote>“O trabalho ficou ótimo, completo, conforme eu precisava e foi entregue em prazo menor do que tínhamos acordado.”</blockquote><div class="en">“The work was great and complete, exactly what I needed, and delivered faster than we agreed.”</div><figcaption><b>Ana</b> <span data-i18n="r7">Three complete e-books</span></figcaption></figure>
         </div>
         <div class="prints">
-          <button class="print" type="button" data-print="rv1"><img loading="lazy" decoding="async" src="/rv_cristiane_marcelo.webp" alt="Screenshot of 5-star reviews: branding for an emotional health brand, and scripts"><span data-i18n="pr1">Branding and scriptwriting reviews</span></button>
+          <button class="print" type="button" data-print="rv1"><img loading="lazy" decoding="async" src="/rv_cristiane.webp" alt="Screenshot of a 5-star review: branding for an emotional health brand"><span data-i18n="pr1">Emotional health brand</span></button>
           <button class="print" type="button" data-print="rv2"><img loading="lazy" decoding="async" src="/rv_eduardo.webp" alt="Screenshot of a 5-star review: B2B brand repositioning"><span data-i18n="pr4">B2B brand repositioning</span></button>
           <button class="print" type="button" data-print="rv4"><img loading="lazy" decoding="async" src="/rv_marcelop.webp" alt="Screenshot of 5-star reviews: medical education SaaS"><span data-i18n="pr5">Medical education SaaS</span></button>
           <button class="print" type="button" data-print="rv3"><img loading="lazy" decoding="async" src="/rv_lore.webp" alt="Screenshot of a 5-star review: monthly social media copy"><span data-i18n="pr6">Monthly social media copy</span></button>
         </div>
       </div>
-      <div class="shots">
+      <div class="shots one">
         <button class="print reveal" type="button" data-print="perfil"><img loading="lazy" decoding="async" src="/workana_perfil.webp" alt="Screenshot of the HERO profile on Workana, rated 5 across 40 reviews"><span data-i18n="pr2">HERO level, 5.0 across 40 reviews</span></button>
-        <button class="print reveal" type="button" data-print="aval"><img loading="lazy" decoding="async" src="/avaliacoes-natureza-sinistra-en.webp" alt="Screenshot of 5-star reviews by Marcelo D., owner of the Natureza Sinistra channel"><span data-i18n="pr12">Marcelo D., owner of the Natureza Sinistra channel</span></button>
       </div>
     </div>
   </section>
@@ -734,15 +747,18 @@ gtag('config', 'AW-18039279277');
 <script>
 const PRINTS = {
   perfil: {src: "/workana_perfil.webp", pt: "Perfil na Workana: nível HERO, nota 5,0 em 40 avaliações, 39 projetos concluídos na plataforma.", en: "Workana profile: HERO level, 5.0 rating across 40 reviews, 39 projects completed on the platform."},
-  rv1: {src: "/rv_cristiane_marcelo.webp", pt: "Avaliações 5 estrelas: branding para uma marca de saúde emocional e roteiros para um canal de documentários.", en: "5-star reviews: branding for an emotional health brand and scripts for a documentary channel."},
+  rv1: {src: "/rv_cristiane.webp", pt: "Avaliação 5 estrelas: branding para uma marca de saúde emocional.", en: "5-star review: branding for an emotional health brand."},
   rv2: {src: "/rv_eduardo.webp", pt: "Avaliação 5 estrelas: estratégia de marketing e reposicionamento de marca B2B em IA e dados.", en: "5-star review: marketing strategy and B2B brand repositioning in AI and data."},
   rv3: {src: "/rv_lore.webp", pt: "Avaliação 5 estrelas: copy mensal para redes sociais de músicos e técnicos de áudio.", en: "5-star review: monthly social media copy for musicians and audio engineers."},
   rv4: {src: "/rv_marcelop.webp", pt: "Avaliações 5 estrelas: estratégia de marketing digital para um SaaS de educação médica.", en: "5-star reviews: digital marketing strategy for a medical education SaaS."},
-  rochelle: {src: "/documentario-rochelle.webp", pt: "O Monstruoso Tornado de Rochelle-Fairdale, canal Natureza Sinistra: 363.367 visualizações em 27/12/2026.", en: "Rochelle-Fairdale tornado documentary, Natureza Sinistra channel: 363,367 views on Dec 27, 2026."},
-  video: {src: "/documentario-parkersburg.webp", pt: "O Monstro EF5 que Apagou uma Cidade Inteira em Minutos, canal Natureza Sinistra: 323.344 visualizações em 27/12/2026.", en: "Parkersburg EF5 tornado documentary, Natureza Sinistra channel: 323,344 views on Dec 27, 2026."},
-  chat1: {src: "/prova-rochelle-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Rochelle-Fairdale.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Rochelle-Fairdale script. Messages in Portuguese."},
-  chat2: {src: "/prova-parkersburg-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Parkersburg.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Parkersburg script. Messages in Portuguese."},
-  aval: {src: "/avaliacoes-natureza-sinistra-en.webp", pt: "Avaliações 5 estrelas de Marcelo D., dono do canal Natureza Sinistra.", en: "5-star reviews by Marcelo D., owner of the Natureza Sinistra channel. Reviews in Portuguese."}
+  rochelle: {src: "/documentario-rochelle-fairdale.webp", pt: "O Monstruoso Tornado de Rochelle-Fairdale, canal Natureza Sinistra: 363.419 visualizações em 27/12/2026.", en: "Rochelle-Fairdale tornado documentary, Natureza Sinistra channel: 363,419 views on Dec 27, 2026."},
+  video: {src: "/documentario-parkersburg-ef5.webp", pt: "O Monstro EF5 que Apagou uma Cidade Inteira em Minutos, canal Natureza Sinistra: 323.568 visualizações em 27/12/2026.", en: "Parkersburg EF5 tornado documentary, Natureza Sinistra channel: 323,568 views on Dec 27, 2026."},
+  chat1: {src: "/conversa-rochelle-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Rochelle-Fairdale.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Rochelle-Fairdale script. Messages in Portuguese."},
+  chat2: {src: "/conversa-parkersburg-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Parkersburg.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Parkersburg script. Messages in Portuguese."},
+  reel1: {src: "/reel-passarinho.webp", pt: "Reel sobre o pássaro-alfaiate, que costura folhas para fazer o ninho. Roteiro e edição.", en: "Reel about the tailorbird, which sews leaves to build its nest. Script and editing."},
+  reel2: {src: "/reel-natal.webp", pt: "Reel sobre o cão que salvou a avó de um incêndio na véspera de Natal. Roteiro e edição.", en: "Reel about the dog that saved a grandmother from a fire on Christmas Eve. Script and editing."},
+  eq: {src: "/canal-equifax.webp", pt: "Capa do vídeo sobre o vazamento de dados da Equifax em 2017.", en: "Thumbnail of the video on the 2017 Equifax data breach."},
+  ap: {src: "/canal-apagao.webp", pt: "Capa do vídeo sobre a possibilidade de um apagão cibernético global.", en: "Thumbnail of the video on whether a global cyber blackout is possible."}
 };
 
 
