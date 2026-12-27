@@ -169,6 +169,8 @@ html[lang="en"] .quote .en{display:block}
 
 .shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px;align-items:start}
 .shots .print.wide{grid-column:1/-1}
+.print.chat img{width:100%;aspect-ratio:12/7;height:auto;object-fit:cover;object-position:top}
+.proofs{display:flex;flex-wrap:wrap;gap:4px 22px}
 /* story photos */
 .story{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
 .story figure{margin:0}
@@ -369,7 +371,7 @@ gtag('config', 'AW-18039279277');
         <li><b>Top 1%</b><span data-i18n="l1">HERO level on Workana: among the best sales and marketing freelancers in Brazil</span><button class="proof" type="button" data-print="perfil" data-i18n="seeprint">See the screenshot</button></li>
         <li><b>5.0</b><span data-i18n="l2">rating across 40 client reviews, with 6 clients who hired me again</span><button class="proof" type="button" data-print="perfil" data-i18n="seeprint">See the screenshot</button></li>
         <li><b>95+</b><span data-i18n="l3">projects across my career, on and off freelance platforms</span></li>
-        <li><b>303K</b><span data-i18n="l4">views on the documentary built on my script</span><button class="proof" type="button" data-print="video" data-i18n="seeprint">See the screenshot</button></li>
+        <li><b>686K</b><span data-i18n="l4">views on two documentaries built on my scripts</span><button class="proof" type="button" data-print="rochelle" data-i18n="seeprint">See the screenshot</button></li>
       </ul>
     </div>
   </div>
@@ -443,15 +445,15 @@ gtag('config', 'AW-18039279277');
         </article>
         <article class="case reveal" data-cat="roteiro">
           <button class="case-top" type="button" aria-expanded="false" aria-controls="cd5">
-            <span class="num">303K</span>
-            <small data-i18n="c5s">views on a 42-minute documentary</small>
+            <span class="num">686K</span>
+            <small data-i18n="c5s">views on two 42-minute documentaries</small>
             <span class="ct" data-i18n="c5h">Documentary scripts for Natureza Sinistra</span>
-            <span class="tags" data-i18n="c5t">YouTube. Scriptwriting, research and fact-checking.</span>
+            <span class="tags" data-i18n="c5t">YouTube. Scriptwriting, translation and fact-checking.</span>
             <span class="plus" aria-hidden="true"></span>
           </button>
           <div class="case-body" id="cd5" hidden>
-            <p data-i18n="c5p">I write long-form documentary scripts for the channel from multiple reference sources, fact-checking every claim before recording. The video on the Parkersburg EF5 tornado, built on my script, passed 303K views. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.</p>
-            <button class="proof" type="button" data-print="video" data-i18n="seeprint">See the screenshot</button>
+            <p data-i18n="c5p">I write long-form documentary scripts for the channel, which has hired me four times. For the Rochelle-Fairdale tornado, I translated the base script from English, merged in two others and adapted it to the channel's style: it passed 363K views. For Parkersburg, I built the script from several reference sources and the channel owner adapted it for recording: it passed 323K. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.</p>
+            <div class="proofs"><button class="proof" type="button" data-print="rochelle" data-i18n="pb1">Rochelle-Fairdale video</button><button class="proof" type="button" data-print="chat1" data-i18n="pb2">Chat with the client</button><button class="proof" type="button" data-print="video" data-i18n="pb3">Parkersburg video</button><button class="proof" type="button" data-print="chat2" data-i18n="pb4">Briefing and delivery</button><button class="proof" type="button" data-print="aval" data-i18n="pb5">Client reviews</button></div>
           </div>
         </article>
         <article class="case reveal" data-cat="trafego estrategia">
@@ -581,8 +583,10 @@ gtag('config', 'AW-18039279277');
         </div>
       </div>
       <div class="shots">
-        <button class="print reveal" type="button" data-print="video"><img loading="lazy" decoding="async" src="/video_parkersburg.webp" alt="Screenshot of the Natureza Sinistra documentary with 303K views"><span data-i18n="pr8">Natureza Sinistra documentary, built on my script</span></button>
-        <button class="print reveal" type="button" data-print="yt"><img loading="lazy" decoding="async" src="/yt_titulo.webp" alt="Screenshot of the video title and views on YouTube"><span data-i18n="pr9">303,652 views, checked on Dec 20, 2026</span></button>
+        <button class="print reveal" type="button" data-print="rochelle"><img loading="lazy" decoding="async" src="/documentario-rochelle.webp" alt="Screenshot of the Rochelle-Fairdale documentary on YouTube, with 363,367 views"><span data-i18n="pr8">Rochelle-Fairdale: 363,367 views on Dec 27, 2026</span></button>
+        <button class="print reveal" type="button" data-print="video"><img loading="lazy" decoding="async" src="/documentario-parkersburg.webp" alt="Screenshot of the Parkersburg documentary on YouTube, with 323,344 views"><span data-i18n="pr9">Parkersburg: 323,344 views on Dec 27, 2026</span></button>
+        <button class="print reveal chat" type="button" data-print="chat1"><img loading="lazy" decoding="async" src="/prova-rochelle-en.webp" alt="Screenshot of the client chat about the Rochelle-Fairdale script"><span data-i18n="pr10">Rochelle-Fairdale: the client's request and approval</span></button>
+        <button class="print reveal chat" type="button" data-print="chat2"><img loading="lazy" decoding="async" src="/prova-parkersburg-en.webp" alt="Screenshot of the briefing and delivery of the Parkersburg script"><span data-i18n="pr11">Parkersburg: briefing, delivery and acceptance</span></button>
       </div>
     </div>
   </section>
@@ -613,7 +617,7 @@ gtag('config', 'AW-18039279277');
           <figure class="quote reveal"><blockquote>“Excelente profissional. O Pedro conduziu todo o processo com muita dedicação, escuta e profissionalismo. Demonstrou cuidado em compreender o projeto, trouxe análises e direcionamentos bem fundamentados e esteve sempre aberto ao diálogo e aos ajustes necessários.”</blockquote><div class="en">“Excellent professional. Pedro led the whole process with dedication, attentive listening and professionalism, brought well-founded analysis and direction, and was always open to dialogue and adjustments.”</div><figcaption><b>Cristiane N.</b> <span data-i18n="r1">Branding for an emotional health brand</span></figcaption></figure>
           <figure class="quote reveal"><blockquote>“O Pedro nos ajudou muito na construção da estratégia de marketing e copy [da empresa], contribuindo com uma visão estratégica e uma comunicação mais alinhada ao nosso posicionamento e objetivos de negócio.”</blockquote><div class="en">“Pedro helped us a lot in building our marketing strategy and copy, bringing a strategic view and communication better aligned with our positioning and business goals.”</div><figcaption><b>Eduardo A.</b> <span data-i18n="r2">B2B brand repositioning in AI and data</span></figcaption></figure>
           <figure class="quote reveal"><blockquote>“Excelente profissional, bastante experiência para compartilhar, cumpre com os prazos e somente benefícios para acrescentar ao projeto. Com certeza continuaremos trabalhando com ele.”</blockquote><div class="en">“Excellent professional with a lot of experience to share. Meets deadlines and only adds to the project. We will definitely keep working with him.”</div><figcaption><b>Marcelo P.</b> <span data-i18n="r3">Medical education SaaS platform</span></figcaption></figure>
-          <figure class="quote reveal"><blockquote>“Excelente! Mais um trabalho (de vários) que estamos realizando em relação a roteiros e continuarei contratando para mais vídeos que planejo fazer.”</blockquote><div class="en">“Excellent! One more project (of several) we are doing on scripts, and I will keep hiring him for more videos I plan to make.”</div><figcaption><b>Marcelo D.</b> <span data-i18n="r4">Documentary channel on YouTube</span></figcaption></figure>
+          <figure class="quote reveal"><blockquote>“Excelente! Mais um trabalho (de vários) que estamos realizando em relação a roteiros e continuarei contratando para mais vídeos que planejo fazer.”</blockquote><div class="en">“Excellent! One more project (of several) we are doing on scripts, and I will keep hiring him for more videos I plan to make.”</div><figcaption><b>Marcelo D.</b> <span data-i18n="r4">Owner of the Natureza Sinistra channel, on YouTube</span></figcaption></figure>
           <figure class="quote reveal"><blockquote>“O Pedro é um excelente copywriter, muito comprometido com a qualidade dos textos e com os prazos acordados. Está sempre disponível para alinhamentos, entende bem os direcionamentos e é ágil nas entregas.”</blockquote><div class="en">“Pedro is an excellent copywriter, highly committed to quality and agreed deadlines. Always available, understands direction well and delivers fast.”</div><figcaption><b>Lore</b> <span data-i18n="r5">Monthly content for musicians and audio engineers</span></figcaption></figure>
           <figure class="quote reveal"><blockquote>“Profissional atencioso e disposto a entender o que o cliente precisa. Cumpriu os prazos e entregou um trabalho de bastante qualidade. Recomendo e voltaria a trabalhar com certeza.”</blockquote><div class="en">“Attentive and eager to understand what the client needs. Met deadlines and delivered high-quality work. I recommend him and would work with him again.”</div><figcaption><b>Romino J.</b> <span data-i18n="r6">Creatives for a finance expert</span></figcaption></figure>
           <figure class="quote reveal"><blockquote>“O trabalho ficou ótimo, completo, conforme eu precisava e foi entregue em prazo menor do que tínhamos acordado.”</blockquote><div class="en">“The work was great and complete, exactly what I needed, and delivered faster than we agreed.”</div><figcaption><b>Ana</b> <span data-i18n="r7">Three complete e-books</span></figcaption></figure>
@@ -625,8 +629,9 @@ gtag('config', 'AW-18039279277');
           <button class="print" type="button" data-print="rv3"><img loading="lazy" decoding="async" src="/rv_lore.webp" alt="Screenshot of a 5-star review: monthly social media copy"><span data-i18n="pr6">Monthly social media copy</span></button>
         </div>
       </div>
-      <div class="shots one">
+      <div class="shots">
         <button class="print reveal" type="button" data-print="perfil"><img loading="lazy" decoding="async" src="/workana_perfil.webp" alt="Screenshot of the HERO profile on Workana, rated 5 across 40 reviews"><span data-i18n="pr2">HERO level, 5.0 across 40 reviews</span></button>
+        <button class="print reveal" type="button" data-print="aval"><img loading="lazy" decoding="async" src="/avaliacoes-natureza-sinistra-en.webp" alt="Screenshot of 5-star reviews by Marcelo D., owner of the Natureza Sinistra channel"><span data-i18n="pr12">Marcelo D., owner of the Natureza Sinistra channel</span></button>
       </div>
     </div>
   </section>
@@ -733,8 +738,11 @@ const PRINTS = {
   rv2: {src: "/rv_eduardo.webp", pt: "Avaliação 5 estrelas: estratégia de marketing e reposicionamento de marca B2B em IA e dados.", en: "5-star review: marketing strategy and B2B brand repositioning in AI and data."},
   rv3: {src: "/rv_lore.webp", pt: "Avaliação 5 estrelas: copy mensal para redes sociais de músicos e técnicos de áudio.", en: "5-star review: monthly social media copy for musicians and audio engineers."},
   rv4: {src: "/rv_marcelop.webp", pt: "Avaliações 5 estrelas: estratégia de marketing digital para um SaaS de educação médica.", en: "5-star reviews: digital marketing strategy for a medical education SaaS."},
-  video: {src: "/video_parkersburg.webp", pt: "Documentário do canal Natureza Sinistra feito a partir do meu roteiro.", en: "Natureza Sinistra documentary built on my script."},
-  yt: {src: "/yt_titulo.webp", pt: "O Monstro EF5 que Apagou uma Cidade Inteira em Minutos: 303.652 visualizações em 20/12/2026.", en: "Natureza Sinistra documentary: 303,652 views on Dec 20, 2026."}
+  rochelle: {src: "/documentario-rochelle.webp", pt: "O Monstruoso Tornado de Rochelle-Fairdale, canal Natureza Sinistra: 363.367 visualizações em 27/12/2026.", en: "Rochelle-Fairdale tornado documentary, Natureza Sinistra channel: 363,367 views on Dec 27, 2026."},
+  video: {src: "/documentario-parkersburg.webp", pt: "O Monstro EF5 que Apagou uma Cidade Inteira em Minutos, canal Natureza Sinistra: 323.344 visualizações em 27/12/2026.", en: "Parkersburg EF5 tornado documentary, Natureza Sinistra channel: 323,344 views on Dec 27, 2026."},
+  chat1: {src: "/prova-rochelle-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Rochelle-Fairdale.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Rochelle-Fairdale script. Messages in Portuguese."},
+  chat2: {src: "/prova-parkersburg-en.webp", pt: "Trechos da conversa com Marcelo D., dono do canal Natureza Sinistra, sobre o roteiro de Parkersburg.", en: "Excerpts of the chat with Marcelo D., owner of the Natureza Sinistra channel, about the Parkersburg script. Messages in Portuguese."},
+  aval: {src: "/avaliacoes-natureza-sinistra-en.webp", pt: "Avaliações 5 estrelas de Marcelo D., dono do canal Natureza Sinistra.", en: "5-star reviews by Marcelo D., owner of the Natureza Sinistra channel. Reviews in Portuguese."}
 };
 
 
