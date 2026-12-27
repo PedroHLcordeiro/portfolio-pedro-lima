@@ -47,7 +47,7 @@
  "l1": "HERO level on Workana: among the best sales and marketing freelancers in Brazil",
  "l2": "rating across 40 client reviews, with 6 clients who hired me again",
  "l3": "projects across my career, on and off freelance platforms",
- "l4": "views on the documentary built on my script",
+ "l4": "views on two documentaries built on my scripts",
  "seeprint": "See the screenshot",
  "rh": "Results",
  "rp": "Real copywriting, strategy and paid traffic cases I led. Click a case to see what was done. Company names are left out when I don't have permission to share them. Amounts were earned in Brazilian reais and converted to US dollars at the December 24, 2026 rate.",
@@ -67,10 +67,10 @@
  "c4h": "Lead generation in a hard niche",
  "c4p": "In a tech niche where the usual channels didn't work, I used an unconventional strategy to generate one thousand qualified leads.",
  "c4t": "Technology. Acquisition strategy.",
- "c5s": "views on a 42-minute documentary",
+ "c5s": "views on two 42-minute documentaries",
  "c5h": "Documentary scripts for Natureza Sinistra",
- "c5p": "I write long-form documentary scripts for the channel from multiple reference sources, fact-checking every claim before recording. The video on the Parkersburg EF5 tornado, built on my script, passed 303K views. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.",
- "c5t": "YouTube. Scriptwriting, research and fact-checking.",
+ "c5p": "I write long-form documentary scripts for the channel, which has hired me four times. For the Rochelle-Fairdale tornado, I translated the base script from English, merged in two others and adapted it to the channel's style: it passed 363K views. For Parkersburg, I built the script from several reference sources and the channel owner adapted it for recording: it passed 323K. I've also reviewed and refined scripts for Ciência Todo Dia, a science channel with nearly 8M subscribers.",
+ "c5t": "YouTube. Scriptwriting, translation and fact-checking.",
  "c6s": "on the team I led at a medical education SaaS",
  "c6h": "Growing an AI medical platform",
  "c6p": "I led marketing with a developer, a designer and a media buyer. I handled strategy, copy and branding, ran Meta and Google campaigns and built a prospecting operation with a base of one thousand physicians and personalized messaging.",
@@ -127,7 +127,7 @@
  "r1": "Branding for an emotional health brand",
  "r2": "B2B brand repositioning in AI and data",
  "r3": "Medical education SaaS platform",
- "r4": "Documentary channel on YouTube",
+ "r4": "Owner of the Natureza Sinistra channel, on YouTube",
  "r5": "Monthly content for musicians and audio engineers",
  "r6": "Creatives for a finance expert",
  "r7": "Three complete e-books",
@@ -138,8 +138,8 @@
  "pr5": "Medical education SaaS",
  "pr6": "Monthly social media copy",
  "pr7": "Featured projects on my profile, in my own words",
- "pr8": "Natureza Sinistra documentary, built on my script",
- "pr9": "303,652 views, checked on Dec 20, 2026",
+ "pr8": "Rochelle-Fairdale: 363,367 views on Dec 27, 2026",
+ "pr9": "Parkersburg: 323,344 views on Dec 27, 2026",
  "bh": "About me",
  "b1": "I started in sales, and that's where I learned what makes someone buy. For about four years I've worked as a copywriting and communication specialist, at an agency and directly with companies and experts, leading teams when the project calls for it.",
  "b2": "I hold a degree in Cyber Defense from FIAP. It makes me comfortable with technology, data and privacy, which matters in niches like SaaS and health.",
@@ -171,6 +171,14 @@
  "ft": "Copy, strategy, paid traffic and video. Rio de Janeiro, Brazil.",
  "blh": "From the blog",
  "blp": "Real stories, guides and trends: what makes someone buy. <a href=\"/en/blog\">See all articles</a>",
+ "pr10": "Rochelle-Fairdale: the client's request and approval",
+ "pr11": "Parkersburg: briefing, delivery and acceptance",
+ "pr12": "Marcelo D., owner of the Natureza Sinistra channel",
+ "pb1": "Rochelle-Fairdale video",
+ "pb2": "Chat with the client",
+ "pb3": "Parkersburg video",
+ "pb4": "Briefing and delivery",
+ "pb5": "Client reviews",
  "_pagina": {
   "title": "Pedro Lima | Freelance copywriter and marketing strategist",
   "ogt": "Pedro Lima | Copy and strategy that turn into revenue",
@@ -202,12 +210,36 @@
     "aria-label=\"Projects\""
    ],
    [
-    "alt=\"Print do documentário do Natureza Sinistra com 303 mil visualizações\"",
-    "alt=\"Screenshot of the Natureza Sinistra documentary with 303K views\""
+    "alt=\"Print do documentário de Rochelle-Fairdale no YouTube, com 363.367 visualizações\"",
+    "alt=\"Screenshot of the Rochelle-Fairdale documentary on YouTube, with 363,367 views\""
    ],
    [
-    "alt=\"Print do título e das visualizações do vídeo no YouTube\"",
-    "alt=\"Screenshot of the video title and views on YouTube\""
+    "alt=\"Print do documentário de Parkersburg no YouTube, com 323.344 visualizações\"",
+    "alt=\"Screenshot of the Parkersburg documentary on YouTube, with 323,344 views\""
+   ],
+   [
+    "alt=\"Print da conversa com o cliente sobre o roteiro de Rochelle-Fairdale\"",
+    "alt=\"Screenshot of the client chat about the Rochelle-Fairdale script\""
+   ],
+   [
+    "alt=\"Print do briefing e da entrega do roteiro de Parkersburg\"",
+    "alt=\"Screenshot of the briefing and delivery of the Parkersburg script\""
+   ],
+   [
+    "alt=\"Print das avaliações 5 estrelas de Marcelo D., dono do canal Natureza Sinistra\"",
+    "alt=\"Screenshot of 5-star reviews by Marcelo D., owner of the Natureza Sinistra channel\""
+   ],
+   [
+    "prova-rochelle-pt.webp",
+    "prova-rochelle-en.webp"
+   ],
+   [
+    "prova-parkersburg-pt.webp",
+    "prova-parkersburg-en.webp"
+   ],
+   [
+    "avaliacoes-natureza-sinistra-pt.webp",
+    "avaliacoes-natureza-sinistra-en.webp"
    ],
    [
     "alt=\"Print de avaliação 5 estrelas: branding para marca de saúde emocional, e roteiros\"",
@@ -254,8 +286,8 @@
     "placeholder=\"E.g. I have traffic, but sales aren't coming in.\""
    ],
    [
-    ">303 mil<",
-    ">303K<"
+    ">686 mil<",
+    ">686K<"
    ],
    [
     ">R$ 260 mil+<",
