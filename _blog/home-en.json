@@ -185,6 +185,11 @@
  "pr14": "The dog and Christmas Eve",
  "pr16": "The Equifax case",
  "pr17": "Global cyber blackout",
+ "p11s": "Blog",
+ "p11h": "Manual do Fim",
+ "p11p": "I'm a writer for this Brazilian blog, with a range of published articles on climate, alerts and emergency preparedness. Each piece starts from news and official data and cites its sources.",
+ "pr15": "Latest blog articles",
+ "pr18": "Article with 12 cited sources",
  "_pagina": {
   "title": "Pedro Lima | Freelance copywriter and marketing strategist",
   "ogt": "Pedro Lima | Copy and strategy that turn into revenue",
@@ -326,6 +331,14 @@
    [
     "conversa-parkersburg-pt.webp",
     "conversa-parkersburg-en.webp"
+   ],
+   [
+    "alt=\"Print da página do blog Manual do Fim com os artigos mais recentes\"",
+    "alt=\"Screenshot of the Manual do Fim blog page with the latest articles\""
+   ],
+   [
+    "alt=\"Print do artigo do Manual do Fim sobre chuva de granizo\"",
+    "alt=\"Screenshot of the Manual do Fim article on hailstorms\""
    ]
   ],
   "negocio": {
