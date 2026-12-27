@@ -131,15 +131,15 @@
  "r5": "Monthly content for musicians and audio engineers",
  "r6": "Creatives for a finance expert",
  "r7": "Three complete e-books",
- "pr1": "Branding and scriptwriting reviews",
+ "pr1": "Emotional health brand",
  "pr2": "HERO level, 5.0 across 40 reviews",
  "pr3": "Sales & Marketing ranking",
  "pr4": "B2B brand repositioning",
  "pr5": "Medical education SaaS",
  "pr6": "Monthly social media copy",
  "pr7": "Featured projects on my profile, in my own words",
- "pr8": "Rochelle-Fairdale: 363,367 views on Dec 27, 2026",
- "pr9": "Parkersburg: 323,344 views on Dec 27, 2026",
+ "pr8": "Rochelle-Fairdale: 363,419 views",
+ "pr9": "Parkersburg: 323,568 views",
  "bh": "About me",
  "b1": "I started in sales, and that's where I learned what makes someone buy. For about four years I've worked as a copywriting and communication specialist, at an agency and directly with companies and experts, leading teams when the project calls for it.",
  "b2": "I hold a degree in Cyber Defense from FIAP. It makes me comfortable with technology, data and privacy, which matters in niches like SaaS and health.",
@@ -171,14 +171,20 @@
  "ft": "Copy, strategy, paid traffic and video. Rio de Janeiro, Brazil.",
  "blh": "From the blog",
  "blp": "Real stories, guides and trends: what makes someone buy. <a href=\"/en/blog\">See all articles</a>",
- "pr10": "Rochelle-Fairdale: the client's request and approval",
- "pr11": "Parkersburg: briefing, delivery and acceptance",
- "pr12": "Marcelo D., owner of the Natureza Sinistra channel",
+ "pr10": "Chat about the Rochelle-Fairdale script",
+ "pr11": "Parkersburg briefing and delivery",
  "pb1": "Rochelle-Fairdale video",
- "pb2": "Chat with the client",
  "pb3": "Parkersburg video",
- "pb4": "Briefing and delivery",
- "pb5": "Client reviews",
+ "p9s": "YouTube",
+ "p9h": "Natureza Sinistra channel",
+ "p9p": "Documentary scripts on natural disasters. Here are the two published videos and the chats with the channel owner, from the request to the approval.",
+ "p10s": "Short-form video",
+ "p10h": "Reels for a veterinary student",
+ "p10p": "Scripts, copy and editing for short videos that tell true stories and animal curiosities in under a minute.",
+ "pr13": "The tailorbird",
+ "pr14": "The dog and Christmas Eve",
+ "pr16": "The Equifax case",
+ "pr17": "Global cyber blackout",
  "_pagina": {
   "title": "Pedro Lima | Freelance copywriter and marketing strategist",
   "ogt": "Pedro Lima | Copy and strategy that turn into revenue",
@@ -210,40 +216,8 @@
     "aria-label=\"Projects\""
    ],
    [
-    "alt=\"Print do documentário de Rochelle-Fairdale no YouTube, com 363.367 visualizações\"",
-    "alt=\"Screenshot of the Rochelle-Fairdale documentary on YouTube, with 363,367 views\""
-   ],
-   [
-    "alt=\"Print do documentário de Parkersburg no YouTube, com 323.344 visualizações\"",
-    "alt=\"Screenshot of the Parkersburg documentary on YouTube, with 323,344 views\""
-   ],
-   [
-    "alt=\"Print da conversa com o cliente sobre o roteiro de Rochelle-Fairdale\"",
-    "alt=\"Screenshot of the client chat about the Rochelle-Fairdale script\""
-   ],
-   [
-    "alt=\"Print do briefing e da entrega do roteiro de Parkersburg\"",
-    "alt=\"Screenshot of the briefing and delivery of the Parkersburg script\""
-   ],
-   [
-    "alt=\"Print das avaliações 5 estrelas de Marcelo D., dono do canal Natureza Sinistra\"",
-    "alt=\"Screenshot of 5-star reviews by Marcelo D., owner of the Natureza Sinistra channel\""
-   ],
-   [
-    "prova-rochelle-pt.webp",
-    "prova-rochelle-en.webp"
-   ],
-   [
-    "prova-parkersburg-pt.webp",
-    "prova-parkersburg-en.webp"
-   ],
-   [
-    "avaliacoes-natureza-sinistra-pt.webp",
-    "avaliacoes-natureza-sinistra-en.webp"
-   ],
-   [
-    "alt=\"Print de avaliação 5 estrelas: branding para marca de saúde emocional, e roteiros\"",
-    "alt=\"Screenshot of 5-star reviews: branding for an emotional health brand, and scripts\""
+    "alt=\"Print de avaliação 5 estrelas: branding para marca de saúde emocional\"",
+    "alt=\"Screenshot of a 5-star review: branding for an emotional health brand\""
    ],
    [
     "alt=\"Print de avaliação 5 estrelas: reposicionamento de marca B2B\"",
@@ -312,6 +286,46 @@
    [
     ">5,0<",
     ">5.0<"
+   ],
+   [
+    "alt=\"Print do documentário de Rochelle-Fairdale no YouTube, com 363.419 visualizações\"",
+    "alt=\"Screenshot of the Rochelle-Fairdale documentary on YouTube, with 363,419 views\""
+   ],
+   [
+    "alt=\"Print do documentário de Parkersburg no YouTube, com 323.568 visualizações\"",
+    "alt=\"Screenshot of the Parkersburg documentary on YouTube, with 323,568 views\""
+   ],
+   [
+    "alt=\"Print da conversa com o cliente sobre o roteiro de Rochelle-Fairdale\"",
+    "alt=\"Screenshot of the client chat about the Rochelle-Fairdale script\""
+   ],
+   [
+    "alt=\"Print do briefing e da entrega do roteiro de Parkersburg\"",
+    "alt=\"Screenshot of the briefing and delivery of the Parkersburg script\""
+   ],
+   [
+    "alt=\"Capa do Reel sobre o pássaro-alfaiate\"",
+    "alt=\"Cover of the Reel about the tailorbird\""
+   ],
+   [
+    "alt=\"Capa do Reel sobre o cão que salvou a avó no Natal\"",
+    "alt=\"Cover of the Reel about the dog that saved a grandmother at Christmas\""
+   ],
+   [
+    "alt=\"Capa do vídeo sobre o vazamento da Equifax\"",
+    "alt=\"Thumbnail of the video on the Equifax breach\""
+   ],
+   [
+    "alt=\"Capa do vídeo sobre o apagão cibernético global\"",
+    "alt=\"Thumbnail of the video on a global cyber blackout\""
+   ],
+   [
+    "conversa-rochelle-pt.webp",
+    "conversa-rochelle-en.webp"
+   ],
+   [
+    "conversa-parkersburg-pt.webp",
+    "conversa-parkersburg-en.webp"
    ]
   ],
   "negocio": {
