@@ -75,8 +75,9 @@
  "c6h": "Growing an AI medical platform",
  "c6p": "I led marketing with a developer, a designer and a media buyer. I handled strategy, copy and branding, ran Meta and Google campaigns and built a prospecting operation with a base of one thousand physicians and personalized messaging.",
  "c6t": "Health and SaaS. Paid traffic, outreach, leadership.",
- "vh": "In 79 seconds",
- "vp": "A short motion video, in Portuguese, on the problem I solve, how I work and what I deliver.",
+ "snd": "Turn on sound",
+ "vh": "In 30 seconds",
+ "vp": "A short motion video on the problem I solve, how I work and what I deliver.",
  "vsoon": "Intro video in production.",
  "sh": "What I do",
  "sp": "Copywriting for businesses, marketing strategy, paid traffic management and scripts. One front or all of them; the starting point is always understanding where the sale gets stuck.",
@@ -190,7 +191,11 @@
    ],
    [
     "aria-label=\"Vídeo de apresentação de Pedro Lima\"",
-    "aria-label=\"Pedro Lima intro video (in Portuguese)\""
+    "aria-label=\"Pedro Lima intro video\""
+   ],
+   [
+    "src=\"motion-pt.mp4\" poster=\"motion-pt.jpg\"",
+    "src=\"motion-en.mp4\" poster=\"motion-en.jpg\""
    ],
    [
     "aria-label=\"Projetos\"",
