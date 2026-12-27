@@ -61,8 +61,10 @@ T={'pt':dict(html='pt-BR',og='pt_BR',home='/',blog='/blog',cats=['Histórias','G
  bt='Copywriting and marketing blog',bd='True stories and practical guides on copywriting, branding and marketing with AI, always with sources you can check yourself.',bn="Pedro Lima's blog")}
 def load(p,lang):
     A=[parse(f,lang) for f in sorted(glob.glob(p))]
-    for a in A: a['lang']=lang
-    A.sort(key=lambda a:a['data'],reverse=True)  # mais novo primeiro; no mesmo dia vale a ordem do numero
+    for a,f in zip(A,sorted(glob.glob(p))): a['lang']=lang; a['num']=int(re.match(r'\d+',os.path.basename(f))[0])
+    # O ultimo artigo postado vem sempre primeiro (e em destaque). No mesmo dia, ganha o maior numero.
+    # Os dez primeiros (25/12/2026) entraram juntos e ficam na ordem original.
+    A.sort(key=lambda a:(a['data'],a['num'] if a['data']>'2026-12-25' else -a['num']),reverse=True)
     return A
 A=load('[0-9]*.md','pt'); E=load('en/[0-9]*.md','en'); SETS={'pt':A,'en':E}
 by={a['slug']:a for a in A}

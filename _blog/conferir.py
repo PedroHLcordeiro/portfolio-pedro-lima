@@ -34,6 +34,12 @@ for l in ('pt','en'):
         if a['html'].count(f'href="{b.T[l]["blog"]}/')<2: e('precisa de 2 links para outros artigos')
         if len(a['toc'])<4: e('precisa de 4 subtitulos ou mais')
         if not a['credito'].strip() or not a['alt'].strip(): e('falta credito ou texto alternativo da foto')
+# o ultimo artigo postado precisa estar em destaque no blog e em primeiro na pagina inicial
+for l,blog,ini in (('pt','/blog/index.html','/index.html'),('en','/en/blog/index.html','/en/index.html')):
+    u=b.url(max(b.SETS[l],key=lambda a:(a['data'],a['num'])))
+    for p,c in ((blog,'lead'),(ini,'post')):
+        m=re.search(rf'<a class="{c}"[^>]*href="([^"]+)"',open(S+p,encoding='utf8').read())
+        if not m or m[1]!=u: bad.append(f'{p}: o ultimo artigo ({u}) nao esta em destaque')
 pags=[S+'/index.html',S+'/en/index.html']+glob.glob(S+'/blog/*.html')+glob.glob(S+'/en/blog/*.html')
 B=b.B; arq=lambda u: S+(u+'index.html' if u=='/' else u if '.' in u.split('/')[-1] else u+'.html' if os.path.exists(S+u+'.html') else u+'/index.html')
 for p in pags:
