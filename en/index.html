@@ -117,6 +117,12 @@ section.block{padding:104px 0}
 .video-band .screen{width:min(100%, calc((100svh - 220px) * 16 / 9));margin:0 auto}
 .screen{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0E1B30;border:1px solid #2A3B57}
 .screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#050A18}
+.snd{position:absolute;top:16px;right:16px;z-index:2;display:inline-flex;align-items:center;gap:9px;padding:11px 18px 11px 14px;border:0;border-radius:99px;background:var(--signal);color:#fff;font:600 16px/1 var(--display);cursor:pointer;box-shadow:0 8px 24px rgba(8,20,70,.35);transition:transform .2s,background .2s}
+.snd:hover{background:var(--deep);transform:translateY(-1px)}
+.snd:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.snd[hidden]{display:none}
+.snd svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:560px){.snd{top:8px;right:8px;padding:8px 12px 8px 10px;font-size:14px}.snd svg{width:18px;height:18px}}
 .screen .empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
 .screen .empty svg{width:72px;height:72px;margin:0 auto 18px}
 .screen .empty p{margin:0;color:#B9C3D3;font-size:17px}
@@ -468,13 +474,14 @@ gtag('config', 'AW-18039279277');
   <section class="block video-band" id="video">
     <div class="wrap">
       <div class="head reveal">
-        <h2 data-i18n="vh">In 79 seconds</h2>
-        <p data-i18n="vp">A short motion video, in Portuguese, on the problem I solve, how I work and what I deliver.</p>
+        <h2 data-i18n="vh">In 30 seconds</h2>
+        <p data-i18n="vp">A short motion video on the problem I solve, how I work and what I deliver.</p>
       </div>
       <!-- VÍDEO: para publicar, troque a div .empty por um iframe do YouTube, por exemplo:
            <iframe src="https://www.youtube-nocookie.com/embed/ID_DO_VIDEO" title="Apresentação" allowfullscreen></iframe> -->
       <div class="screen reveal">
-        <video src="/apresentacao.mp4" poster="/apresentacao.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Pedro Lima intro video (in Portuguese)"></video>
+        <video src="/motion-en.mp4" poster="/motion-en.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Pedro Lima intro video"></video>
+        <button class="snd" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9l5 6M20.500 9l-5 6"/></svg><span data-i18n="snd">Turn on sound</span></button>
       </div>
     </div>
   </section>
@@ -808,8 +815,11 @@ const vid = document.querySelector('.screen video');
 if (vid){
   new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) vid.play().catch(()=>{}); else vid.pause(); }), {threshold:.4}).observe(vid);
   let sent = false, half = false;
+  const snd = document.querySelector('.snd');
+  snd.addEventListener('click', () => { vid.muted = false; if (!vid.volume) vid.volume = 1; vid.currentTime = 0; vid.play().catch(()=>{}); });
+  vid.addEventListener('volumechange', () => { snd.hidden = !vid.muted && vid.volume > 0; });
   vid.addEventListener('volumechange', () => { if (!vid.muted && !sent){ sent = true; ev('ViewContent', {content_name: 'video_apresentacao'}, 'video_com_som'); } });
-  vid.addEventListener('timeupdate', () => { if (!half && vid.currentTime > 40){ half = true; ev('VideoMetade', {}, 'video_metade', true); } });
+  vid.addEventListener('timeupdate', () => { if (!half && vid.currentTime > 15){ half = true; ev('VideoMetade', {}, 'video_metade', true); } });
 }
 let deep = false;
 addEventListener('scroll', () => { if (!deep && scrollY + innerHeight > document.body.scrollHeight*0.75){ deep = true; ev('Scroll75', {}, 'rolou_75', true); } }, {passive:true});
