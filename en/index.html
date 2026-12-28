@@ -139,8 +139,10 @@ section.block{padding:104px 0}
 .price{margin-top:18px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .price small{font-size:14px;color:var(--slate)}
 .price b{font-size:30px;font-weight:800;letter-spacing:-.02em;background:linear-gradient(transparent 55%,var(--marker) 55%)}
-.service.premium{grid-column:1/-1;border-right:0;padding-right:0;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.service.premium{grid-column:1/-1;border:0;padding:38px 36px;background:var(--ink);color:var(--white);border-radius:0 0 12px 12px;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.service.premium p,.service.premium .price small{color:#D5DEEC}
 .service.premium .price{margin:0;padding-left:36px}
+.service.premium .price b{font-size:38px;background:none}
 .pricenote{margin:22px 0 0;font-size:15px;color:var(--slate)}
 
 /* sectors */
@@ -300,7 +302,7 @@ dialog button{position:fixed;top:18px;right:22px;background:var(--white);border:
   .ledger li{border-bottom:1px solid var(--line)}
   .services{grid-template-columns:1fr}
   .service,.service:nth-child(even){padding:28px 0;border-right:0}
-  .service.premium{grid-template-columns:1fr}
+  .service.premium{grid-template-columns:1fr;padding:28px 22px}
   .service.premium .price{margin-top:18px;padding-left:0}
   .sectors{columns:1}
   .steps{grid-template-columns:1fr 1fr;row-gap:24px}
