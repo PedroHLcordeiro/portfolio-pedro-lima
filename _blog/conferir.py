@@ -44,7 +44,7 @@ for l,blog,ini in (('pt','/blog/index.html','/index.html'),('en','/en/blog/index
     for p,c in ((blog,'lead'),(ini,'post')):
         m=re.search(rf'<a class="{c}"[^>]*href="([^"]+)"',open(S+p,encoding='utf8').read())
         if not m or m[1]!=u: bad.append(f'{p}: o ultimo artigo ({u}) nao esta em destaque')
-pags=[S+'/index.html',S+'/en/index.html']+glob.glob(S+'/blog/*.html')+glob.glob(S+'/en/blog/*.html')
+pags=[S+'/index.html',S+'/en/index.html']+glob.glob(S+'/blog/*.html')+glob.glob(S+'/en/blog/*.html')+glob.glob(S+'/ferramentas/*.html')+glob.glob(S+'/en/tools/*.html')
 B=b.B; arq=lambda u: S+(u+'index.html' if u=='/' else u if '.' in u.split('/')[-1] else u+'.html' if os.path.exists(S+u+'.html') else u+'/index.html')
 for p in pags:
     h=open(p,encoding='utf8').read()
