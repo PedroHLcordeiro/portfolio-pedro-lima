@@ -26,12 +26,12 @@ function confere(texto) {
   if (net.isIP(h) ? !publico(h) : !h.includes('.')) throw new Erro('endereco');
   u.hash = ''; return u;
 }
-function pede(u, fim) {
+function pede(u, fim, livre) {
   return new Promise((ok, ruim) => {
     const falta = fim - Date.now(); if (falta <= 0) return ruim(new Erro('demorou'));
     const r = (u.protocol === 'https:' ? https : http).request(u, { lookup: procura, agent: false, headers: {
       'user-agent': 'Mozilla/5.0 (compatible; FerramentasPedroLima/1.0; +https://portfolio-pedro-lima.vercel.app/ferramentas)',
-      accept: 'text/html,application/xhtml+xml', 'accept-language': 'pt-BR,pt;q=0.9,en;q=0.5', 'accept-encoding': 'gzip, br, deflate' } });
+      accept: livre ? '*/*' : 'text/html,application/xhtml+xml', 'accept-language': 'pt-BR,pt;q=0.9,en;q=0.5', 'accept-encoding': 'gzip, br, deflate' } });
     const t = setTimeout(() => r.destroy(new Erro('demorou')), falta);
     r.on('close', () => clearTimeout(t));
     r.on('error', e => ruim(e instanceof Erro ? e : new Erro(/CERT|SSL|TLS|certificate/i.test(e.code + e.message) ? 'certificado' : 'conexao')));
@@ -39,14 +39,14 @@ function pede(u, fim) {
       const c = s.statusCode, h = s.headers;
       if (c >= 300 && c < 400 && h.location) { r.destroy(); return ok({ vai: h.location }); }
       if (c >= 400) { r.destroy(); return ruim(new Erro([401, 403, 429, 503].includes(c) ? 'bloqueou' : c === 404 || c === 410 ? 'nao_achou' : 'resposta', c)); }
-      if (h['content-type'] && !/html/i.test(h['content-type'])) { r.destroy(); return ruim(new Erro('nao_html')); }
+      if (!livre && h['content-type'] && !/html/i.test(h['content-type'])) { r.destroy(); return ruim(new Erro('nao_html')); }
       const cod = (h['content-encoding'] || '').toLowerCase();
       const d = cod === 'br' ? zlib.createBrotliDecompress() : cod === 'gzip' || cod === 'x-gzip' ? zlib.createGunzip() : cod === 'deflate' ? zlib.createInflate() : null;
       const f = d ? s.pipe(d) : s, p = []; let n = 0;
       s.on('error', () => ruim(new Erro('conexao')));
       f.on('error', () => ruim(new Erro('conexao')));
       f.on('data', b => { n += b.length; if (n > MAX) { r.destroy(); ruim(new Erro('grande')); } else p.push(b); });
-      f.on('end', () => ok({ corpo: Buffer.concat(p), h, c }));
+      f.on('end', () => ok({ corpo: Buffer.concat(p), h, c, cod }));
     });
     r.end();
   });
@@ -55,21 +55,43 @@ function texto(b, tipo) {
   const c = (/charset=["']?([\w-]+)/i.exec(tipo || '') || /<meta[^>]+charset=["']?\s*([\w-]+)/i.exec(b.subarray(0, 4096).toString('latin1')) || [])[1] || 'utf-8';
   try { return new TextDecoder(c).decode(b); } catch { return new TextDecoder('utf-8').decode(b); }
 }
-async function ler(endereco) {
-  const fim = Date.now() + PRAZO; let u = confere(endereco);
+async function segue(endereco, fim, livre) {
+  let u = confere(endereco);
   for (let i = 0; i <= SALTOS; i++) {
-    const r = await pede(u, fim);
-    if (!r.vai) return { url: u.href, status: r.c, robots: String(r.h['x-robots-tag'] || ''), html: texto(r.corpo, r.h['content-type']) };
+    const r = await pede(u, fim, livre);
+    if (!r.vai) return { ...r, u, saltos: i };
     let v; try { v = new URL(r.vai, u).href; } catch { throw new Erro('endereco'); }
     u = confere(v);
   }
   throw new Erro('voltas');
 }
+// robots.txt, mapa do site e troca de http por https: so para a auditoria de SEO
+async function entorno(u, fim) {
+  const tenta = p => p.then(x => x, e => ({ erro: e.tipo || 'conexao', status: e.extra }));
+  const [rb, hp] = await Promise.all([tenta(segue(u.origin + '/robots.txt', fim, true)), u.protocol === 'https:' ? tenta(pede(confere('http://' + u.host + '/'), fim, true)) : null]);
+  const html = x => /^\s*(<!doctype|<html)/i.test(x);
+  let robots = rb.erro ? null : texto(rb.corpo, rb.h['content-type']).slice(0, 500000); if (robots !== null && html(robots)) robots = null;
+  const citado = robots && (/^\s*sitemap:\s*(\S+)/im.exec(robots) || [])[1];
+  let mapa = { url: citado || u.origin + '/sitemap.xml', citado: !!citado };
+  const m = await tenta((async () => segue(mapa.url, fim, true))());
+  if (m.erro) mapa.erro = m.erro; else {
+    let b = m.corpo; if (b[0] === 0x1f && b[1] === 0x8b) try { b = zlib.gunzipSync(b, { maxOutputLength: MAX }); } catch {}
+    const x = texto(b, m.h['content-type']), l = [...x.matchAll(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\]\s]+)/gi)].map(y => y[1].replace(/&amp;/g, '&')), n = y => y.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+    if (!/<(urlset|sitemapindex)/i.test(x)) mapa.erro = 'formato'; else { mapa.indice = /<sitemapindex/i.test(x); mapa.total = l.length; mapa.tem = l.some(y => n(y) === n(u.href)); if (!mapa.indice) mapa.lista = l.slice(0, 200); }
+  }
+  return { robotsTxt: robots, robotsStatus: rb.status || (rb.c || 0), robotsErro: rb.erro || '', mapa, httpVai: hp && (hp.erro ? 'erro' : hp.vai ? (/^https:/i.test(hp.vai) ? 'https' : 'outro') : 'fica') };
+}
+async function ler(endereco, seo) {
+  const ini = Date.now(), fim = ini + PRAZO, r = await segue(endereco, fim), ms = Date.now() - ini;
+  const o = { url: r.u.href, status: r.c, robots: String(r.h['x-robots-tag'] || ''), saltos: r.saltos, ms, bytes: r.corpo.length, comprime: !!r.cod, html: texto(r.corpo, r.h['content-type']) };
+  if (seo) try { o.entorno = await entorno(r.u, fim); } catch { o.entorno = null; }
+  return o;
+}
 
 const usos = new Map();
 function demais(ip) {
   const a = Date.now(); if (usos.size > 5000) usos.clear();
-  const l = (usos.get(ip) || []).filter(t => a - t < 600000); l.push(a); usos.set(ip, l); return l.length > 40;
+  const l = (usos.get(ip) || []).filter(t => a - t < 600000); l.push(a); usos.set(ip, l); return l.length > 160;
 }
 module.exports = async (req, res) => {
   const manda = (c, o) => { res.statusCode = c; res.setHeader('content-type', 'application/json; charset=utf-8'); res.setHeader('cache-control', 'no-store'); res.setHeader('x-content-type-options', 'nosniff'); res.setHeader('x-robots-tag', 'noindex'); res.end(JSON.stringify(o)); };
@@ -80,9 +102,9 @@ module.exports = async (req, res) => {
   if (!daqui) return manda(403, { erro: 'origem' });
   if (demais(String(req.headers['x-forwarded-for'] || '').split(',')[0].trim())) return manda(429, { erro: 'muitas' });
   try {
-    const q = new URL(req.url, 'http://x').searchParams.get('url') || '';
+    const v = new URL(req.url, 'http://x').searchParams, q = v.get('url') || '';
     if (!q || q.length > 2000) throw new Erro('endereco');
-    manda(200, await ler(q));
+    manda(200, await ler(q, v.get('seo') === '1'));
   } catch (e) { manda(e instanceof Erro ? 422 : 500, { erro: e.tipo || 'conexao', status: e.extra }); }
 };
 module.exports.ler = ler; module.exports.publico = publico;
