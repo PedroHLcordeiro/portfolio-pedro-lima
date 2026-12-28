@@ -190,6 +190,8 @@
  "p11p": "I'm a writer for this Brazilian blog, with a range of published articles on climate, alerts and emergency preparedness. Each piece starts from news and official data and cites its sources.",
  "pr15": "Latest blog articles",
  "pr18": "Article with 12 cited sources",
+ "xi2": "2 images",
+ "xi4": "4 images",
  "_pagina": {
   "title": "Pedro Lima | Freelance copywriter and marketing strategist",
   "ogt": "Pedro Lima | Copy and strategy that turn into revenue",
@@ -215,10 +217,6 @@
    [
     "src=\"motion-pt.mp4\" poster=\"motion-pt.webp\"",
     "src=\"motion-en.mp4\" poster=\"motion-en.webp\""
-   ],
-   [
-    "aria-label=\"Projetos\"",
-    "aria-label=\"Projects\""
    ],
    [
     "alt=\"Print de avaliação 5 estrelas: branding para marca de saúde emocional\"",
