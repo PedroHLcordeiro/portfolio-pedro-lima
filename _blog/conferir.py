@@ -28,6 +28,11 @@ for l in ('pt','en'):
         src=open(glob.glob(('en/' if l=='en' else '')+f'[0-9]*-{n}.md')[0],encoding='utf8').read()
         for x in ('—','copies de','R$ 260 mil','[COLE','TODO','lorem'):
             if x in src: e(f'contem "{x}"')
+        # links para as ferramentas: no maximo 2, no idioma certo e em pagina que existe
+        fer=re.findall(r'href="(/[^"]*)"',a['html']); fer=[u for u in fer if not u.startswith(b.T[l]['blog']+'/')]
+        if len(fer)>2 or len(set(fer))!=len(fer): e('no maximo 2 links para ferramentas, sem repetir')
+        for u in fer:
+            if not re.match(r'/ferramentas(/|$)' if l=='pt' else r'/en/tools(/|$)',u): e(f'link interno fora do padrao: {u}')
         if a['data']<='2026-12-25': continue
         # regras dos artigos novos
         c=len(re.sub(r'<[^>]+>',' ',a['html']).split())

@@ -32,6 +32,7 @@ O segundo texto não promete nada, ajuda quem está com o problema e mostra que 
 3. Assine com nome e número da OAB.
 4. Transforme cada resposta em um vídeo curto e um post.
 5. Deixe um canal de contato visível, sem apelo de venda.
+Para revisar o que já está no ar, a [análise da página](/ferramentas) tem regras próprias para advocacia. Ela procura, por exemplo, o número da OAB, a explicação dos prazos e frases com promessa de ganho. É uma conferência de texto e não substitui a leitura da norma.
 O Conselho Federal mantém uma cartilha com as principais dúvidas sobre o Provimento. Vale salvar nos favoritos, porque as regras podem ser atualizadas.
 ## Perguntas frequentes
 ? Advogado pode fazer anúncio no Google?

@@ -23,11 +23,12 @@ A pessoa vai chegar em algum lugar: site, perfil ou WhatsApp. Confira se ela enc
 - quanto custa, ou como saber o preço;
 - uma prova de que funciona;
 - um único próximo passo.
+Se você já tem site, a [análise da página de vendas](/ferramentas) confere esses quatro pontos e outros mais, de graça, a partir do link.
 ## 4. Escolha um canal, não cinco
 Se as pessoas já procuram o que você vende, comece pela busca: Google e o seu perfil de empresa. Se elas ainda não sabem que precisam, comece por onde passam o tempo, como o Instagram.
 Um canal bem feito por três meses ensina mais do que cinco pela metade.
 ## 5. Só então pague por tráfego
-O anúncio acelera o que já existe. Se a página não convence, você só descobre isso mais rápido e mais caro. Comece com um valor que você aceita perder enquanto aprende.
+O anúncio acelera o que já existe. Se a página não convence, você só descobre isso mais rápido e mais caro. Comece com um valor que você aceita perder enquanto aprende. Antes, coloque os seus números na [calculadora de funil e ROAS](/ferramentas/calculadora-de-roas) para saber até quanto pode pagar por clique.
 ## 6. Meça o que muda decisão
 Curtida não paga boleto. Para começar, acompanhe três números: quantas pessoas chegaram, quantas pediram contato e quantas compraram. Se algum termo soar estranho, consulte o [glossário](glossario-de-marketing).
 > Descubra em qual dos três números a venda trava. É ali que está o próximo trabalho.

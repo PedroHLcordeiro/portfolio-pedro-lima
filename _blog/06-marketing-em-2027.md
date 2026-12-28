@@ -24,6 +24,7 @@ Daqui em diante é a minha leitura.
 2. Escolha as cinco perguntas que todo cliente faz e responda cada uma em uma página.
 3. Coloque nelas algo que só você tem: um caso, um número, uma foto real.
 4. Crie um jeito de falar com as pessoas sem depender de plataforma, como uma lista de e-mails.
+Para o primeiro passo dar certo, os robôs de busca precisam conseguir ler o seu site. A [auditoria de SEO](/ferramentas/auditoria-de-seo) mostra se o robots.txt bloqueia algum deles, inclusive os de IA, e se as suas perguntas têm resposta direta.
 > Em 2027, a pergunta deixa de ser quantas pessoas visitaram e passa a ser quantas lembraram.
 ## Perguntas frequentes
 ? Quantas buscas no Google terminam sem clique?

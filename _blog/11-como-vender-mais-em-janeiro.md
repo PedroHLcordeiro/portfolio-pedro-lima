@@ -38,7 +38,7 @@ Escreva o motivo antes do desconto. Compare:
 - **Fraco:** “Super promoção de janeiro! Até 50% off!”
 - **Melhor:** “Sobraram 38 jogos de cama do Natal. Precisamos do espaço até sábado, por isso saem pela metade do preço.”
 O segundo exemplo é inventado, só para mostrar a forma. No seu anúncio, a quantidade, o prazo e o motivo precisam ser reais. Se você disser que acaba no sábado, acabe no sábado.
-Antes de colocar dinheiro em anúncio, confira se a sua página ou perfil está pronto para receber a visita. O [passo a passo de marketing para a sua empresa](como-fazer-o-marketing-da-sua-empresa) mostra essa ordem.
+Antes de colocar dinheiro em anúncio, confira se a sua página ou perfil está pronto para receber a visita. O [passo a passo de marketing para a sua empresa](como-fazer-o-marketing-da-sua-empresa) mostra essa ordem, e a [análise da página de vendas](/ferramentas) aponta o que falta na sua.
 ## Perguntas frequentes
 ? Qual é o mês mais fraco para vendas no Brasil?
 No varejo brasileiro, fevereiro teve o menor volume de vendas do ano em 2023, 2024 e 2025, segundo o índice sem ajuste sazonal do IBGE. Em 2026, também era o menor até outubro.

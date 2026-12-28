@@ -2,6 +2,7 @@
 # Artigo novo = novo .md (proximo numero, com data: AAAA-MM-DD) + foto: python3 foto.py ORIGINAL_GRANDE nome-curto (WebP em 1200 e 2200 px + JPG so para previa de link)
 # Versao em ingles = en/NN-slug-em-ingles.md com a linha "pt: slug-em-portugues" (mesma foto, mesma data).
 # A inicial em ingles (/en) sai de ../index.html + home-en.json. Nao edite ../en/ na mao.
+# Link para ferramenta do site = caminho inteiro: [texto](/ferramentas/calculadora-de-roas) em portugues, [texto](/en/tools/roas-calculator) em ingles.
 # Rodar dentro de _blog: python3 build.py && python3 conferir.py
 import re,glob,os,json,html,sys,shutil
 B="https://portfolio-pedro-lima.vercel.app"; 
@@ -12,7 +13,7 @@ def inl(t):
     t=html.escape(t,quote=False)
     t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
     def l(m):
-        u=m[2]; return f'<a href="{u}" rel="noopener" target="_blank">{m[1]}</a>' if u.startswith('http') else f'<a href="{BASE}/{u}">{m[1]}</a>'
+        u=m[2]; return f'<a href="{u}" rel="noopener" target="_blank">{m[1]}</a>' if u.startswith('http') else f'<a href="{u}">{m[1]}</a>' if u.startswith('/') else f'<a href="{BASE}/{u}">{m[1]}</a>'
     return re.sub(r'\[([^\]]+)\]\(((?:[^()\s]|\([^()]*\))+)\)',l,t)
 def slugf(f): return re.sub(r'^\d+-','',os.path.basename(f)[:-3])
 def sid(t):

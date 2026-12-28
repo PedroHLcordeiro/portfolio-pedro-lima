@@ -29,8 +29,9 @@ Todo setor cria palavras que afastam quem está de fora. O marketing exagera. Gu
 **ROAS.** Faturamento dividido pelo gasto em anúncio. R$ 4.000 vendidos com R$ 1.000 de anúncio dão ROAS 4.
 **ROI.** Lucro dividido pelo investimento. Leva em conta todos os custos, e não só o anúncio.
 > ROAS alto com margem baixa ainda pode dar prejuízo. Olhe o lucro antes de comemorar.
+Para fazer essas contas com os seus números, use a [calculadora de funil e ROAS](/ferramentas/calculadora-de-roas).
 ## Os nomes mais novos
-**SEO.** Trabalho para a sua página aparecer bem na busca.
+**SEO.** Trabalho para a sua página aparecer bem na busca. A [auditoria de SEO](/ferramentas/auditoria-de-seo) mostra como está a sua.
 **GEO.** Trabalho para a sua empresa ser citada nas respostas de IA, como ChatGPT e Gemini.
 **Busca sem clique.** Quando a pessoa encontra a resposta na própria página de busca e não visita nenhum site. É um dos temas do texto sobre [marketing em 2027](marketing-em-2027).
 Faltou algum? Me escreva pelo formulário do site e eu acrescento.

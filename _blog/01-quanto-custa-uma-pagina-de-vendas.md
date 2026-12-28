@@ -30,9 +30,11 @@ Sua empresa não tem o tráfego de uma campanha presidencial. A lógica é a mes
 ## Como saber se a página se paga
 Faça a conta ao contrário. Divida o valor do projeto pelo lucro que você tem em cada venda. O resultado é quantas vendas a mais a página precisa trazer.
 > Se o investimento é de R$ 1.200 e você lucra R$ 200 por venda, são 6 vendas.
+Se as visitas vêm de anúncio, inclua o custo do clique. A [calculadora de funil e ROAS](/ferramentas/calculadora-de-roas) mostra quantas vendas você precisa para empatar e quanto muda se a página converter mais.
 Se você ainda não tem visitas chegando, a página sozinha não resolve. Nesse caso, comece pelo [guia de marketing para a sua empresa](como-fazer-o-marketing-da-sua-empresa).
 ## Antes de pedir orçamento
 Separe três informações: o que você vende e por quanto, quem compra hoje e o que as pessoas perguntam antes de comprar. Com isso em mãos, qualquer profissional consegue te dar um preço mais justo.
+Já tem uma página no ar? Passe o link pela [análise da página de vendas](/ferramentas), que é gratuita. Ela mostra o que falta, e às vezes um ajuste resolve antes de um projeto novo.
 ## Perguntas frequentes
 ? Quanto custa uma página de vendas?
 No meu trabalho, a copy começa em R$ 1.200 por página. O valor final depende da pesquisa, do tamanho e do que vem junto, como anúncios e e-mails.

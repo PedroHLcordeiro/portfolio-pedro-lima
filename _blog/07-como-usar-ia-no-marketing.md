@@ -31,6 +31,7 @@ Leia estas conversas com clientes. Liste as 5 dúvidas ou medos que mais se repe
 ```
 Você é um cliente desconfiado que nunca ouviu falar da minha empresa. Leia o texto abaixo e aponte: frases que serviriam para qualquer concorrente, promessas sem prova e o que você ainda não entendeu.
 ```
+Para uma leitura sem IA, use a [análise da página de vendas](/ferramentas): ela segue regras fixas e mostra como chegou a cada resultado. Comparar as duas ajuda a ver onde a IA exagerou.
 **Para variar sem perder a sua voz:**
 ```
 Aqui estão 3 textos que eu escrevi. Descreva o meu jeito de escrever em 5 regras. Depois, reescreva o rascunho abaixo seguindo essas regras, sem acrescentar informação nova.

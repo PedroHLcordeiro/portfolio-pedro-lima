@@ -36,6 +36,7 @@ Falar do que pode dar errado parece ruim para a venda. Mas é uma dúvida que o 
 - **Responda no site as perguntas da recepção.** Preparo, convênio, estacionamento, tempo de espera.
 - **Mostre o lugar e a equipe.** Foto real vence banco de imagens.
 - **Peça autorização por escrito** antes de usar qualquer imagem de paciente.
+Para saber o que falta no seu site, a [análise da página](/ferramentas) tem regras próprias para clínicas: registro no conselho, primeira consulta, convênio, horários e promessa de resultado. É uma conferência de texto e não substitui a leitura da resolução.
 Se você cuida de mais de um profissional, comece pelo [passo a passo de marketing](como-fazer-o-marketing-da-sua-empresa) e aplique estas regras em cada peça.
 ## Perguntas frequentes
 ? Médico pode divulgar o preço da consulta?

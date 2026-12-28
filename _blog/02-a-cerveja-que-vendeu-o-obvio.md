@@ -19,6 +19,7 @@ Hopkins descreveu o processo nos anúncios, com detalhe. A palavra “pura” de
 ## O erro do anúncio desta página
 Olhe de novo a imagem lá em cima. É de uma concorrente da mesma cidade, em 1911: “a melhor cerveja já feita”. Pode até ser verdade. Mas a frase serve para qualquer cerveja, e por isso não prova nada.
 Troque “cerveja” pelo que você vende. “Atendimento de excelência”, “qualidade garantida” e “soluções completas” têm o mesmo problema.
+Quer saber se o seu site faz isso? A [análise da página de vendas](/ferramentas) procura frases prontas como essas e mostra o trecho em que aparecem.
 ## Como usar isso na sua empresa
 1. **Liste o que você faz antes, durante e depois da venda.** Inclua o que parece banal.
 2. **Marque o que o cliente não vê.** Uma conferência extra, um teste, um prazo que você nunca estoura.
