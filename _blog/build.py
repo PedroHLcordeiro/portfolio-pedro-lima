@@ -210,6 +210,7 @@ def home():
     t=um(r'(<!--aviso-idioma-->).*?(<!--/aviso-idioma-->)',lambda m:m[1]+AVISO+m[2],t); w(f,t)
     d=json.load(open('home-en.json',encoding='utf8')); X=d['_pagina']
     t=trad(t,d); t=um(r'(<div class="posts">).*?(</div>)',lambda m:m[1]+posts('en')+m[2],t)
+    t=um(r'\n *<a class="nb" href="/ferramentas">Ferramentas</a>','',t)   # as ferramentas so existem em portugues
     t=t.replace('<html lang="pt-BR">','<html lang="en">').replace('href="/blog"','href="/en/blog"')
     t=um(r'<title>.*?</title>',lambda m:f'<title>{X["title"]}</title>',t)
     for n,v in (('name="description"',X['desc']),('property="og:title"',X['ogt']),('property="og:description"',X['desc']),('name="twitter:title"',X['ogt']),('name="twitter:description"',X['desc']),('property="og:url"',B+'/en'),('property="og:locale"','en_US'),('property="og:locale:alternate"','pt_BR'),('property="og:image:alt"',X['imgalt'])):
@@ -239,5 +240,6 @@ def build():
     for a in A+E:
         q=a.get('par'); pt,en=(a,q) if a['lang']=='pt' else (q,a)
         ul.append(u(url(a),a.get('atualizado',a['data']),*((url(pt),url(en)) if q else ())))
+    ul+=[u(p,'2026-12-28') for p in ('/ferramentas','/ferramentas/auditoria-de-seo','/ferramentas/comparar-paginas','/ferramentas/calculadora-de-roas')]
     w(OUT+'/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+''.join(ul)+'</urlset>\n')
 if __name__=='__main__': build(); print(len(A),'artigos em português,',len(E),'em inglês')
