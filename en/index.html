@@ -318,6 +318,15 @@ dialog button{position:fixed;top:18px;right:22px;background:var(--white);border:
   .form{padding:22px}
   .story{grid-template-columns:1fr}
 }
+/* topo com o item Ferramentas em telas pequenas */
+@media (max-width:430px){
+  .top:has([href="/en/tools"]) .wrap{gap:12px;padding:0 18px}
+  .top:has([href="/en/tools"]) .nav{gap:12px}
+  .top:has([href="/en/tools"]) .brand{white-space:nowrap;font-size:18px}
+  .top:has([href="/en/tools"]) .lang{flex:none}
+  .top:has([href="/en/tools"]) .lang a{padding:6px 8px}
+}
+@media (max-width:350px){.top:has([href="/en/tools"]) .brand{font-size:16px}.top:has([href="/en/tools"]) .wrap{gap:9px;padding:0 12px}.top:has([href="/en/tools"]) .nav{gap:9px}.top:has([href="/en/tools"]) .nav a{font-size:14px}}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   .mark{background-size:100% 100%}
@@ -356,6 +365,7 @@ gtag('config', 'AW-18039279277');
       <a href="#avaliacoes" data-i18n="nav3">Reviews</a>
       <a href="#sobre" data-i18n="nav4">About</a>
       <a class="nb" href="/en/blog">Blog</a>
+      <a class="nb" href="/en/tools">Tools</a>
     </nav>
     <nav class="lang" aria-label="Language"><a href="/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a><a href="/en" lang="en" hreflang="en" title="English" aria-current="true">EN</a></nav>
     <a class="btn solid" href="#contato" data-i18n="topcta">Get a quote</a>
