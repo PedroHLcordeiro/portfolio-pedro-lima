@@ -46,14 +46,14 @@ def parse(f,lang='pt'):
         elif l.startswith('> '): out.append(f'<blockquote><span>{inl(l[2:])}</span></blockquote>')
         else: out.append(f'<p{" class=first" if first else ""}>{inl(l)}</p>'); first=False
     close(); a['html']='\n'.join(out); a['toc']=toc; a['min']=max(2,round(len(b.split())/200)); return a
-T={'pt':dict(html='pt-BR',og='pt_BR',home='/',blog='/blog',cats=['Histórias','Guias','Nichos','IA e futuro'],
+T={'pt':dict(html='pt-BR',og='pt_BR',home='/',blog='/blog',fer=('/ferramentas','Ferramentas'),cats=['Histórias','Guias','Nichos','IA e futuro'],
  nav=[('resultados','Resultados'),('servicos','Serviços'),('avaliacoes','Avaliações'),('sobre','Sobre')],cta='Pedir orçamento',min='min de leitura',
  h1='O que faz alguém <span class="mark">comprar</span>.',filt='Filtrar por assunto',all='Todos',toc='Neste artigo',short='Em resumo',src='Fontes',more='Continue lendo',inicio='Início',
  who='Copywriter e estrategista de marketing no Rio de Janeiro. Escreve páginas de venda, anúncios e roteiros.',
  ch='Vamos ver onde a sua venda está travando?',cp='Conte o que você vende. Eu estudo o caso e respondo por e-mail em até um dia útil.',
  foot='Pedro Lima. Copy, estratégia, tráfego e vídeo.',back='Voltar ao portfólio',idioma='Idioma',
  bt='Blog de copywriting e marketing',bd='Histórias reais e guias práticos de copywriting, marca, marketing com IA e marketing para nichos, com fontes para você conferir.',bn='Blog de Pedro Lima'),
-'en':dict(html='en',og='en_US',home='/en',blog='/en/blog',cats=['Stories','Guides','Niches','AI and future'],
+'en':dict(html='en',og='en_US',home='/en',blog='/en/blog',fer=('/en/tools','Tools'),cats=['Stories','Guides','Niches','AI and future'],
  nav=[('resultados','Results'),('servicos','Services'),('avaliacoes','Reviews'),('sobre','About')],cta='Get a quote',min='min read',
  h1='What makes someone <span class="mark">buy</span>.',filt='Filter by topic',all='All',toc='In this article',short='In short',src='Sources',more='Keep reading',inicio='Home',
  who='Copywriter and marketing strategist in Rio de Janeiro. Writes sales pages, ads and scripts.',
@@ -77,7 +77,7 @@ def langs(l,pt,en):
 def alt(pt,en): return ''.join(f'<link rel="alternate" hreflang="{h}" href="{B}{u}">\n' for h,u in (('pt-BR',pt),('en',en),('x-default',en)))
 def top(l,pt,en):
     t=T[l]; h=t['home'].rstrip('/')
-    return f'<header class="top"><div class="wrap"><a class="brand" href="{t["home"]}">Pedro Lima</a>'+''.join(f'<a class="opt" href="{h}/#{i}">{n}</a>' if l=='pt' else f'<a class="opt" href="{h}#{i}">{n}</a>' for i,n in t['nav'])+f'<a href="{t["blog"]}" aria-current="page">Blog</a>{langs(l,pt,en)}<a class="btn" href="{h}{"/" if l=="pt" else ""}#contato" data-cta="topo">{t["cta"]}</a></div></header>'
+    return f'<header class="top"><div class="wrap"><a class="brand" href="{t["home"]}">Pedro Lima</a>'+''.join(f'<a class="opt" href="{h}/#{i}">{n}</a>' if l=='pt' else f'<a class="opt" href="{h}#{i}">{n}</a>' for i,n in t['nav'])+f'<a href="{t["blog"]}" aria-current="page">Blog</a><a href="{t["fer"][0]}">{t["fer"][1]}</a>{langs(l,pt,en)}<a class="btn" href="{h}{"/" if l=="pt" else ""}#contato" data-cta="topo">{t["cta"]}</a></div></header>'
 def cta(l):
     t=T[l]; return f'<section class="cta"><div class="wrap"><h2>{t["ch"]}</h2><div><p>{t["cp"]}</p><a class="btn" href="{"/" if l=="pt" else "/en"}#contato" data-cta="fim">{t["cta"]}</a></div></div></section>'
 def foot(l): t=T[l]; return f'<footer><div class="wrap"><span>{t["foot"]}</span><span><a href="{t["home"]}">{t["back"]}</a></span></div></footer>'
