@@ -221,18 +221,25 @@ html[lang="en"] .quote .en{display:block}
 @media (max-width:760px){.cases .case.open{display:block}.case.open .case-body{padding:0 28px 28px}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 /* project explorer */
-.explorer{display:grid;grid-template-columns:340px 1fr;border:1px solid var(--line);border-radius:12px;background:var(--white);overflow:hidden}
-.xlist{display:flex;flex-direction:column;border-right:1px solid var(--line);overflow:auto}
-.xlist button{all:unset;box-sizing:border-box;cursor:pointer;padding:16px 22px;border-bottom:1px solid var(--line);display:grid;gap:2px;font-weight:600;font-size:16px;line-height:1.3;transition:background .15s}
-.xlist button .sec{font-size:12px;font-weight:600;color:var(--slate)}
-.xlist button:hover{background:var(--paper)}
-.xlist button[aria-selected="true"]{background:var(--ink);color:var(--white)}
-.xlist button[aria-selected="true"] .sec{color:var(--marker)}
-.xlist button:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
-.xpanels{padding:44px 48px;display:flex;align-items:flex-start}
-.xpanel .sec{display:inline-block;font-size:13px;font-weight:700;background:var(--marker);padding:4px 10px;border-radius:4px}
-.xpanel h3{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.02em;margin:16px 0 14px}
-.xpanel p{margin:0;font-family:var(--serif);font-size:21px;line-height:1.55;max-width:56ch}
+.explorer{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.xitem+.xitem{border-top:1px solid var(--line)}
+.xitem h3{margin:0;font-size:inherit;font-weight:inherit;letter-spacing:0}
+.xitem h3 button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:190px 1fr auto 16px;gap:18px;align-items:center;padding:20px 28px;transition:background .15s}
+.xitem h3 button:hover,.xitem.open h3 button{background:var(--paper)}
+.xitem h3 button:focus-visible{outline:3px solid var(--signal);outline-offset:-3px}
+.xitem .sec{font-size:14px;font-weight:600;color:var(--slate);line-height:1.3}
+.xitem .xt{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.xitem .xn{font-size:14px;font-weight:600;color:var(--signal)}
+.xitem i{grid-column:4;width:14px;height:14px;background:linear-gradient(var(--ink) 0 0) center/100% 2px no-repeat,linear-gradient(var(--ink) 0 0) center/2px 100% no-repeat;transition:transform .25s}
+.xitem.open i{transform:rotate(135deg)}
+.xbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.xbody>div{overflow:hidden;visibility:hidden;transition:visibility .3s}
+.xitem.open .xbody{grid-template-rows:1fr}
+.xitem.open .xbody>div{visibility:visible}
+.xin{padding:18px 28px 32px 236px}
+.xin p{margin:0;font-family:var(--serif);font-size:21px;line-height:1.55;max-width:60ch}
+@media (max-width:820px){.xitem h3 button{grid-template-columns:1fr 16px;gap:2px 14px;padding:16px 20px}.xitem .sec,.xitem .xt,.xitem .xn{grid-column:1}.xitem i{grid-column:2;grid-row:1/4}.xin{padding:14px 20px 26px}}
+@media (prefers-reduced-motion:reduce){.xbody,.xbody>div,.xitem i{transition:none}}
 
 .shots.one{grid-template-columns:minmax(0,560px)}
 /* faq */
@@ -245,10 +252,6 @@ html[lang="en"] .quote .en{display:block}
 .faq details p{margin:0 0 22px;color:var(--slate);font-size:17px;max-width:70ch}
 @media (max-width:960px){
   .cases{grid-template-columns:1fr 1fr}
-  .explorer{grid-template-columns:1fr}
-  .xlist{flex-direction:row;max-height:none;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
-  .xlist button{flex:0 0 auto;border-bottom:0;border-right:1px solid var(--line);max-width:240px}
-  .xpanels{padding:28px 24px}
 }
 @media (max-width:560px){ .cases{grid-template-columns:1fr} .filters{margin-top:-8px} }
 
@@ -527,97 +530,93 @@ gtag('config', 'AW-18039279277');
         <p data-i18n="pp">Uma amostra dos setores em que já trabalhei com copywriting, estratégia e tráfego pago, dentro e fora de plataformas de freelancer. Escolha um projeto para ver o que eu fiz.</p>
       </div>
       <div class="explorer reveal">
-        <div class="xlist" role="tablist" aria-label="Projetos">
-          <button type="button" role="tab" id="tab-p1" aria-selected="true" aria-controls="pan-p1" tabindex="0"><span class="sec" data-i18n="p1s">B2B e SaaS</span><span data-i18n="p1h">Tecnologia para corretoras de seguros</span></button>
-          <button type="button" role="tab" id="tab-p9" aria-selected="false" aria-controls="pan-p9" tabindex="-1"><span class="sec" data-i18n="p9s">YouTube</span><span data-i18n="p9h">Canal Natureza Sinistra</span></button>
-          <button type="button" role="tab" id="tab-p10" aria-selected="false" aria-controls="pan-p10" tabindex="-1"><span class="sec" data-i18n="p10s">Vídeo curto</span><span data-i18n="p10h">Reels para um estudante de veterinária</span></button>
-          <button type="button" role="tab" id="tab-p11" aria-selected="false" aria-controls="pan-p11" tabindex="-1"><span class="sec" data-i18n="p11s">Blog</span><span data-i18n="p11h">Manual do Fim</span></button>
-          <button type="button" role="tab" id="tab-x9" aria-selected="false" aria-controls="pan-x9" tabindex="-1"><span class="sec" data-i18n="x9s">Serviços</span><span data-i18n="x9h">Agência de social media</span></button>
-          <button type="button" role="tab" id="tab-x11" aria-selected="false" aria-controls="pan-x11" tabindex="-1"><span class="sec" data-i18n="x11s">Imobiliário</span><span data-i18n="x11h">Imobiliária no Rio de Janeiro</span></button>
-          <button type="button" role="tab" id="tab-x10" aria-selected="false" aria-controls="pan-x10" tabindex="-1"><span class="sec" data-i18n="x10s">Saúde</span><span data-i18n="x10h">Consultório médico de diálise</span></button>
-          <button type="button" role="tab" id="tab-p2" aria-selected="false" aria-controls="pan-p2" tabindex="-1"><span class="sec" data-i18n="p2s">Indústria</span><span data-i18n="p2h">Fábrica de brindes corporativos</span></button>
-          <button type="button" role="tab" id="tab-p3" aria-selected="false" aria-controls="pan-p3" tabindex="-1"><span class="sec" data-i18n="p3s">B2B</span><span data-i18n="p3h">Gestão financeira de condomínios</span></button>
-          <button type="button" role="tab" id="tab-p4" aria-selected="false" aria-controls="pan-p4" tabindex="-1"><span class="sec" data-i18n="p4s">Agro</span><span data-i18n="p4h">Agtech de fertilizante orgânico</span></button>
-          <button type="button" role="tab" id="tab-p5" aria-selected="false" aria-controls="pan-p5" tabindex="-1"><span class="sec" data-i18n="p5s">Varejo</span><span data-i18n="p5h">Rede de lojas de smartphones</span></button>
-          <button type="button" role="tab" id="tab-p7" aria-selected="false" aria-controls="pan-p7" tabindex="-1"><span class="sec" data-i18n="p7s">Saúde e estética</span><span data-i18n="p7h">Clínica de harmonização orofacial</span></button>
-          <button type="button" role="tab" id="tab-p6" aria-selected="false" aria-controls="pan-p6" tabindex="-1"><span class="sec" data-i18n="p6s">Educação</span><span data-i18n="p6h">Educação financeira</span></button>
-          <button type="button" role="tab" id="tab-p8" aria-selected="false" aria-controls="pan-p8" tabindex="-1"><span class="sec" data-i18n="p8s">Conteúdo</span><span data-i18n="p8h">Canal próprio de cibersegurança</span></button>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p1" aria-expanded="false" aria-controls="pan-p1"><span class="sec" data-i18n="p1s">B2B e SaaS</span><span class="xt" data-i18n="p1h">Tecnologia para corretoras de seguros</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p1" role="region" aria-labelledby="tab-p1"><div><div class="xin">
+            <p data-i18n="p1p">Posicionamento B2B em dados e IA, copy do site e do LinkedIn, campanhas de lançamento e funil de tráfego.</p>
+          </div></div></div>
         </div>
-        <div class="xpanels">
-        <div class="xpanel" role="tabpanel" id="pan-p1" aria-labelledby="tab-p1">
-          <span class="sec" data-i18n="p1s">B2B e SaaS</span>
-          <h3 data-i18n="p1h">Tecnologia para corretoras de seguros</h3>
-          <p data-i18n="p1p">Posicionamento B2B em dados e IA, copy do site e do LinkedIn, campanhas de lançamento e funil de tráfego.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p9" aria-expanded="false" aria-controls="pan-p9"><span class="sec" data-i18n="p9s">YouTube</span><span class="xt" data-i18n="p9h">Canal Natureza Sinistra</span><span class="xn" data-i18n="xi4">4 imagens</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p9" role="region" aria-labelledby="tab-p9"><div><div class="xin">
+            <p data-i18n="p9p">Roteiros de documentários sobre desastres naturais. Aqui estão os dois vídeos no ar e as conversas com o dono do canal, do pedido ao aceite.</p>
+            <div class="xshots"><button class="print" type="button" data-print="rochelle"><img loading="lazy" decoding="async" src="documentario-rochelle-fairdale.webp" alt="Print do documentário de Rochelle-Fairdale no YouTube, com 363.419 visualizações"><span data-i18n="pr8">Rochelle-Fairdale: 363.419 visualizações</span></button><button class="print" type="button" data-print="video"><img loading="lazy" decoding="async" src="documentario-parkersburg-ef5.webp" alt="Print do documentário de Parkersburg no YouTube, com 323.568 visualizações"><span data-i18n="pr9">Parkersburg: 323.568 visualizações</span></button><button class="print chat" type="button" data-print="chat1"><img loading="lazy" decoding="async" src="conversa-rochelle-pt.webp" alt="Print da conversa com o cliente sobre o roteiro de Rochelle-Fairdale"><span data-i18n="pr10">Conversa sobre o Rochelle-Fairdale</span></button><button class="print chat" type="button" data-print="chat2"><img loading="lazy" decoding="async" src="conversa-parkersburg-pt.webp" alt="Print do briefing e da entrega do roteiro de Parkersburg"><span data-i18n="pr11">Briefing e entrega do Parkersburg</span></button></div>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p9" aria-labelledby="tab-p9" hidden>
-          <span class="sec" data-i18n="p9s">YouTube</span>
-          <h3 data-i18n="p9h">Canal Natureza Sinistra</h3>
-          <p data-i18n="p9p">Roteiros de documentários sobre desastres naturais. Aqui estão os dois vídeos no ar e as conversas com o dono do canal, do pedido ao aceite.</p>
-          <div class="xshots"><button class="print" type="button" data-print="rochelle"><img loading="lazy" decoding="async" src="documentario-rochelle-fairdale.webp" alt="Print do documentário de Rochelle-Fairdale no YouTube, com 363.419 visualizações"><span data-i18n="pr8">Rochelle-Fairdale: 363.419 visualizações</span></button><button class="print" type="button" data-print="video"><img loading="lazy" decoding="async" src="documentario-parkersburg-ef5.webp" alt="Print do documentário de Parkersburg no YouTube, com 323.568 visualizações"><span data-i18n="pr9">Parkersburg: 323.568 visualizações</span></button><button class="print chat" type="button" data-print="chat1"><img loading="lazy" decoding="async" src="conversa-rochelle-pt.webp" alt="Print da conversa com o cliente sobre o roteiro de Rochelle-Fairdale"><span data-i18n="pr10">Conversa sobre o Rochelle-Fairdale</span></button><button class="print chat" type="button" data-print="chat2"><img loading="lazy" decoding="async" src="conversa-parkersburg-pt.webp" alt="Print do briefing e da entrega do roteiro de Parkersburg"><span data-i18n="pr11">Briefing e entrega do Parkersburg</span></button></div>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p10" aria-expanded="false" aria-controls="pan-p10"><span class="sec" data-i18n="p10s">Vídeo curto</span><span class="xt" data-i18n="p10h">Reels para um estudante de veterinária</span><span class="xn" data-i18n="xi2">2 imagens</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p10" role="region" aria-labelledby="tab-p10"><div><div class="xin">
+            <p data-i18n="p10p">Roteiro, copy e edição de vídeos curtos que contam histórias reais e curiosidades do mundo animal em menos de um minuto.</p>
+            <div class="xshots reels"><button class="print" type="button" data-print="reel1"><img loading="lazy" decoding="async" src="reel-passarinho.webp" alt="Capa do Reel sobre o pássaro-alfaiate"><span data-i18n="pr13">O passarinho alfaiate</span></button><button class="print" type="button" data-print="reel2"><img loading="lazy" decoding="async" src="reel-natal.webp" alt="Capa do Reel sobre o cão que salvou a avó no Natal"><span data-i18n="pr14">O cão e a noite de Natal</span></button></div>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p10" aria-labelledby="tab-p10" hidden>
-          <span class="sec" data-i18n="p10s">Vídeo curto</span>
-          <h3 data-i18n="p10h">Reels para um estudante de veterinária</h3>
-          <p data-i18n="p10p">Roteiro, copy e edição de vídeos curtos que contam histórias reais e curiosidades do mundo animal em menos de um minuto.</p>
-          <div class="xshots reels"><button class="print" type="button" data-print="reel1"><img loading="lazy" decoding="async" src="reel-passarinho.webp" alt="Capa do Reel sobre o pássaro-alfaiate"><span data-i18n="pr13">O passarinho alfaiate</span></button><button class="print" type="button" data-print="reel2"><img loading="lazy" decoding="async" src="reel-natal.webp" alt="Capa do Reel sobre o cão que salvou a avó no Natal"><span data-i18n="pr14">O cão e a noite de Natal</span></button></div>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p11" aria-expanded="false" aria-controls="pan-p11"><span class="sec" data-i18n="p11s">Blog</span><span class="xt" data-i18n="p11h">Manual do Fim</span><span class="xn" data-i18n="xi2">2 imagens</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p11" role="region" aria-labelledby="tab-p11"><div><div class="xin">
+            <p data-i18n="p11p">Sou redator do blog, com diversos artigos publicados sobre clima, alertas e preparação para emergências. Cada texto parte de notícias e dados oficiais e cita as fontes.</p>
+            <div class="xshots"><button class="print" type="button" data-print="mf1"><img loading="lazy" decoding="async" src="manual-do-fim-blog.webp" alt="Print da página do blog Manual do Fim com os artigos mais recentes"><span data-i18n="pr15">Artigos recentes do blog</span></button><button class="print" type="button" data-print="mf2"><img loading="lazy" decoding="async" src="manual-do-fim-artigo.webp" alt="Print do artigo do Manual do Fim sobre chuva de granizo"><span data-i18n="pr18">Artigo com 12 fontes citadas</span></button></div>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p11" aria-labelledby="tab-p11" hidden>
-          <span class="sec" data-i18n="p11s">Blog</span>
-          <h3 data-i18n="p11h">Manual do Fim</h3>
-          <p data-i18n="p11p">Sou redator do blog, com diversos artigos publicados sobre clima, alertas e preparação para emergências. Cada texto parte de notícias e dados oficiais e cita as fontes.</p>
-          <div class="xshots"><button class="print" type="button" data-print="mf1"><img loading="lazy" decoding="async" src="manual-do-fim-blog.webp" alt="Print da página do blog Manual do Fim com os artigos mais recentes"><span data-i18n="pr15">Artigos recentes do blog</span></button><button class="print" type="button" data-print="mf2"><img loading="lazy" decoding="async" src="manual-do-fim-artigo.webp" alt="Print do artigo do Manual do Fim sobre chuva de granizo"><span data-i18n="pr18">Artigo com 12 fontes citadas</span></button></div>
+        <div class="xitem">
+          <h3><button type="button" id="tab-x9" aria-expanded="false" aria-controls="pan-x9"><span class="sec" data-i18n="x9s">Serviços</span><span class="xt" data-i18n="x9h">Agência de social media</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-x9" role="region" aria-labelledby="tab-x9"><div><div class="xin">
+            <p data-i18n="x9p">Fiz a pesquisa de mercado, defini o posicionamento e montei o funil de vendas completo: páginas de pré-venda, landing page e VSL, com foco em qualificar leads e aumentar o ticket médio. O funil aumentou o volume de contatos e trouxe contratos de alto ticket.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-x9" aria-labelledby="tab-x9" hidden>
-          <span class="sec" data-i18n="x9s">Serviços</span>
-          <h3 data-i18n="x9h">Agência de social media</h3>
-          <p data-i18n="x9p">Fiz a pesquisa de mercado, defini o posicionamento e montei o funil de vendas completo: páginas de pré-venda, landing page e VSL, com foco em qualificar leads e aumentar o ticket médio. O funil aumentou o volume de contatos e trouxe contratos de alto ticket.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-x11" aria-expanded="false" aria-controls="pan-x11"><span class="sec" data-i18n="x11s">Imobiliário</span><span class="xt" data-i18n="x11h">Imobiliária no Rio de Janeiro</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-x11" role="region" aria-labelledby="tab-x11"><div><div class="xin">
+            <p data-i18n="x11p">Otimizei scripts de vendas e a copy de atendimento para um volume alto de leads frios, ajustando a abordagem em tempo real para gerar interesse e levar o lead até a reunião presencial. A taxa de resposta subiu e as reuniões ficaram acima da média histórica.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-x11" aria-labelledby="tab-x11" hidden>
-          <span class="sec" data-i18n="x11s">Imobiliário</span>
-          <h3 data-i18n="x11h">Imobiliária no Rio de Janeiro</h3>
-          <p data-i18n="x11p">Otimizei scripts de vendas e a copy de atendimento para um volume alto de leads frios, ajustando a abordagem em tempo real para gerar interesse e levar o lead até a reunião presencial. A taxa de resposta subiu e as reuniões ficaram acima da média histórica.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-x10" aria-expanded="false" aria-controls="pan-x10"><span class="sec" data-i18n="x10s">Saúde</span><span class="xt" data-i18n="x10h">Consultório médico de diálise</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-x10" role="region" aria-labelledby="tab-x10"><div><div class="xin">
+            <p data-i18n="x10p">Escrevi a copy institucional e cuidei do SEO do site, organizando informações técnicas de forma clara e confiável para pacientes e familiares, com foco educativo e sem apelo comercial agressivo.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-x10" aria-labelledby="tab-x10" hidden>
-          <span class="sec" data-i18n="x10s">Saúde</span>
-          <h3 data-i18n="x10h">Consultório médico de diálise</h3>
-          <p data-i18n="x10p">Escrevi a copy institucional e cuidei do SEO do site, organizando informações técnicas de forma clara e confiável para pacientes e familiares, com foco educativo e sem apelo comercial agressivo.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p2" aria-expanded="false" aria-controls="pan-p2"><span class="sec" data-i18n="p2s">Indústria</span><span class="xt" data-i18n="p2h">Fábrica de brindes corporativos</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p2" role="region" aria-labelledby="tab-p2"><div><div class="xin">
+            <p data-i18n="p2p">UX writing, SEO e CRO do site, manual de copy, páginas por área compradora e pesquisa de cliente oculto.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p2" aria-labelledby="tab-p2" hidden>
-          <span class="sec" data-i18n="p2s">Indústria</span>
-          <h3 data-i18n="p2h">Fábrica de brindes corporativos</h3>
-          <p data-i18n="p2p">UX writing, SEO e CRO do site, manual de copy, páginas por área compradora e pesquisa de cliente oculto.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p3" aria-expanded="false" aria-controls="pan-p3"><span class="sec" data-i18n="p3s">B2B</span><span class="xt" data-i18n="p3h">Gestão financeira de condomínios</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p3" role="region" aria-labelledby="tab-p3"><div><div class="xin">
+            <p data-i18n="p3p">Apresentações comerciais para prospects e campanhas de captação no Meta.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p3" aria-labelledby="tab-p3" hidden>
-          <span class="sec" data-i18n="p3s">B2B</span>
-          <h3 data-i18n="p3h">Gestão financeira de condomínios</h3>
-          <p data-i18n="p3p">Apresentações comerciais para prospects e campanhas de captação no Meta.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p4" aria-expanded="false" aria-controls="pan-p4"><span class="sec" data-i18n="p4s">Agro</span><span class="xt" data-i18n="p4h">Agtech de fertilizante orgânico</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p4" role="region" aria-labelledby="tab-p4"><div><div class="xin">
+            <p data-i18n="p4p">Marca e estratégia de entrada no mercado, calendário editorial, plano de tráfego e roteiros.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p4" aria-labelledby="tab-p4" hidden>
-          <span class="sec" data-i18n="p4s">Agro</span>
-          <h3 data-i18n="p4h">Agtech de fertilizante orgânico</h3>
-          <p data-i18n="p4p">Marca e estratégia de entrada no mercado, calendário editorial, plano de tráfego e roteiros.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p5" aria-expanded="false" aria-controls="pan-p5"><span class="sec" data-i18n="p5s">Varejo</span><span class="xt" data-i18n="p5h">Rede de lojas de smartphones</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p5" role="region" aria-labelledby="tab-p5"><div><div class="xin">
+            <p data-i18n="p5p">Consultoria de marketing, persona, campanhas, calendário editorial e landing page para tráfego frio.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p5" aria-labelledby="tab-p5" hidden>
-          <span class="sec" data-i18n="p5s">Varejo</span>
-          <h3 data-i18n="p5h">Rede de lojas de smartphones</h3>
-          <p data-i18n="p5p">Consultoria de marketing, persona, campanhas, calendário editorial e landing page para tráfego frio.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p7" aria-expanded="false" aria-controls="pan-p7"><span class="sec" data-i18n="p7s">Saúde e estética</span><span class="xt" data-i18n="p7h">Clínica de harmonização orofacial</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p7" role="region" aria-labelledby="tab-p7"><div><div class="xin">
+            <p data-i18n="p7p">Consultoria para recuperar faturamento e estruturar a expansão.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p7" aria-labelledby="tab-p7" hidden>
-          <span class="sec" data-i18n="p7s">Saúde e estética</span>
-          <h3 data-i18n="p7h">Clínica de harmonização orofacial</h3>
-          <p data-i18n="p7p">Consultoria para recuperar faturamento e estruturar a expansão.</p>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p6" aria-expanded="false" aria-controls="pan-p6"><span class="sec" data-i18n="p6s">Educação</span><span class="xt" data-i18n="p6h">Educação financeira</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p6" role="region" aria-labelledby="tab-p6"><div><div class="xin">
+            <p data-i18n="p6p">Diagnóstico estratégico de produtos, público e funil.</p>
+          </div></div></div>
         </div>
-        <div class="xpanel" role="tabpanel" id="pan-p6" aria-labelledby="tab-p6" hidden>
-          <span class="sec" data-i18n="p6s">Educação</span>
-          <h3 data-i18n="p6h">Educação financeira</h3>
-          <p data-i18n="p6p">Diagnóstico estratégico de produtos, público e funil.</p>
-        </div>
-        <div class="xpanel" role="tabpanel" id="pan-p8" aria-labelledby="tab-p8" hidden>
-          <span class="sec" data-i18n="p8s">Conteúdo</span>
-          <h3 data-i18n="p8h">Canal próprio de cibersegurança</h3>
-          <p data-i18n="p8p">Documentários sobre ataques reais, do roteiro à edição, com narração em seis idiomas.</p>
-          <div class="xshots"><button class="print" type="button" data-print="eq"><img loading="lazy" decoding="async" src="canal-equifax.webp" alt="Capa do vídeo sobre o vazamento da Equifax"><span data-i18n="pr16">O caso Equifax</span></button><button class="print" type="button" data-print="ap"><img loading="lazy" decoding="async" src="canal-apagao.webp" alt="Capa do vídeo sobre o apagão cibernético global"><span data-i18n="pr17">Apagão cibernético global</span></button></div>
-        </div>
+        <div class="xitem">
+          <h3><button type="button" id="tab-p8" aria-expanded="false" aria-controls="pan-p8"><span class="sec" data-i18n="p8s">Conteúdo</span><span class="xt" data-i18n="p8h">Canal próprio de cibersegurança</span><span class="xn" data-i18n="xi2">2 imagens</span><i aria-hidden="true"></i></button></h3>
+          <div class="xbody" id="pan-p8" role="region" aria-labelledby="tab-p8"><div><div class="xin">
+            <p data-i18n="p8p">Documentários sobre ataques reais, do roteiro à edição, com narração em seis idiomas.</p>
+            <div class="xshots"><button class="print" type="button" data-print="eq"><img loading="lazy" decoding="async" src="canal-equifax.webp" alt="Capa do vídeo sobre o vazamento da Equifax"><span data-i18n="pr16">O caso Equifax</span></button><button class="print" type="button" data-print="ap"><img loading="lazy" decoding="async" src="canal-apagao.webp" alt="Capa do vídeo sobre o apagão cibernético global"><span data-i18n="pr17">Apagão cibernético global</span></button></div>
+          </div></div></div>
         </div>
       </div>
     </div>
@@ -880,10 +879,15 @@ document.querySelectorAll('.case-top').forEach(b => b.addEventListener('click', 
   b.setAttribute('aria-expanded', open); art.classList.toggle('open', open); b.nextElementSibling.hidden = !open;
   if (open) { art.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'nearest'}); try { window.clarity && clarity('event','abriu_case'); } catch(e){} }
 }));
-/* project explorer tabs */
-const tabs = [...document.querySelectorAll('.xlist [role=tab]')];
-function selectTab(t){ tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); }
-tabs.forEach((t,i) => { t.addEventListener('click', () => selectTab(t)); t.addEventListener('keydown', e => { const k = {ArrowDown:1, ArrowRight:1, ArrowUp:-1, ArrowLeft:-1}[e.key]; if (k){ e.preventDefault(); const n = tabs[(i + k + tabs.length) % tabs.length]; selectTab(n); n.focus(); } }); });
+/* outros projetos: abre no lugar, sem mover o item clicado */
+document.querySelectorAll('.xitem h3 button').forEach(b => b.addEventListener('click', () => {
+  const it = b.closest('.xitem'), on = !it.classList.contains('open'), y = b.getBoundingClientRect().top;
+  document.querySelectorAll('.xitem.open').forEach(o => { o.classList.remove('open'); o.querySelector('h3 button').setAttribute('aria-expanded','false'); });
+  it.classList.toggle('open', on); b.setAttribute('aria-expanded', on);
+  const t0 = performance.now();
+  (function keep(){ scrollBy({top: b.getBoundingClientRect().top - y, behavior:'instant'}); if (performance.now() - t0 < 340) requestAnimationFrame(keep); })();
+  if (on) try { window.clarity && clarity('event','abriu_projeto'); } catch(e){}
+}));
 </script>
 <!--aviso-idioma--><script>
 (function(){var en=document.documentElement.lang==='en',pt=/^pt/i.test(navigator.language||'');if(en!==pt)return;
