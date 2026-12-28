@@ -32,6 +32,7 @@ Read these customer conversations. List the 5 doubts or fears that come up most 
 ```
 You are a skeptical customer who has never heard of my company. Read the text below and point out: sentences that would fit any competitor, promises without proof, and what you still don't understand.
 ```
+For a reading without AI, use the [sales page analysis](/en/tools): it follows fixed rules and shows how it reached each result. Comparing the two helps you see where the AI went too far.
 **To vary without losing your voice:**
 ```
 Here are 3 texts I wrote. Describe my writing style in 5 rules. Then rewrite the draft below following those rules, without adding new information.

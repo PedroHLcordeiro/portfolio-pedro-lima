@@ -20,6 +20,7 @@ Hopkins described the process in the ads, in detail. The word “pure” stopped
 ## The mistake in the ad on this page
 Look at the image at the top again. It is from a competitor in the same city, in 1911: “the finest beer ever brewed”. It may even be true. But the line fits any beer, and that is why it proves nothing.
 Replace “beer” with whatever you sell. “Excellent service”, “guaranteed quality” and “complete solutions” have the same problem.
+Want to know if your site does this? The [sales page analysis](/en/tools) looks for stock phrases like these and shows the passage where they appear.
 ## How can you use this in your business?
 1. **List what you do before, during and after the sale.** Include what seems trivial.
 2. **Mark what the customer never sees.** An extra check, a test, a deadline you never miss.

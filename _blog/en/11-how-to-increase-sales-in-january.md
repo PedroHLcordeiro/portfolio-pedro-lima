@@ -39,7 +39,7 @@ Give the reason before the discount. Compare:
 - **Weak:** "Huge January sale! Up to 50% off!"
 - **Better:** "We have 38 bedding sets left from Christmas. We need the shelf space by Saturday, so they are half price."
 The second one is made up, just to show the shape. In your ad, the quantity, the deadline and the reason have to be real. If you say it ends on Saturday, end it on Saturday.
-Before you spend money on ads, check that your page or profile is ready for visitors. This guide on [how to market your business](how-to-market-your-business) shows the right order.
+Before you spend money on ads, check that your page or profile is ready for visitors. This guide on [how to market your business](how-to-market-your-business) shows the right order, and the [sales page analysis](/en/tools) points out what yours is missing.
 ## Frequently asked questions
 ? Is January the slowest month for retail sales?
 Not always. In the United States, retail sales in February were lower than in January in both 2025 and 2026, according to Census Bureau data without seasonal adjustment.

@@ -30,8 +30,9 @@ Every industry creates words that push outsiders away. Marketing overdoes it. Sa
 **ROAS.** Revenue divided by ad spend. US$4,000 in sales from US$1,000 in ads is a ROAS of 4.
 **ROI.** Profit divided by investment. It counts all costs, not just the ads.
 > A high ROAS with a low margin can still lose money. Look at the profit before celebrating.
+To do this math with your own numbers, use the [funnel and ROAS calculator](/en/tools/roas-calculator).
 ## The newer names
-**SEO.** The work of getting your page to show up well in search.
+**SEO.** The work of getting your page to show up well in search. The [SEO audit](/en/tools/seo-audit) shows how yours is doing.
 **GEO.** The work of getting your business cited in AI answers, such as ChatGPT and Gemini.
 **Zero-click search.** When a person finds the answer on the search page itself and visits no website. It is one of the topics in [marketing in 2027](marketing-in-2027).
 Missing one? Write to me through the website form and I will add it.

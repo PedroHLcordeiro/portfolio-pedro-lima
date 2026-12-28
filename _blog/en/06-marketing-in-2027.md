@@ -25,6 +25,7 @@ From here on, this is my own reading.
 2. Pick the five questions every customer asks and answer each one on its own page.
 3. Add something only you have: a case, a number, a real photo.
 4. Create a way to talk to people without depending on a platform, such as an email list.
+For the first step to work, search bots must be able to read your site. The [SEO audit](/en/tools/seo-audit) shows if your robots.txt blocks any of them, including AI ones, and if your questions have a direct answer.
 > In 2027, the question is no longer how many people visited, but how many remembered.
 ## Frequently asked questions
 ? How many Google searches end without a click?

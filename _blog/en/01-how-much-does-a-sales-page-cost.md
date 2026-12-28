@@ -31,9 +31,11 @@ Your business doesn't have the traffic of a presidential campaign. The logic is 
 ## How do you know if the page pays for itself?
 Do the math backwards. Divide the cost of the project by the profit you make on each sale. The result is how many extra sales the page has to bring.
 > If the project costs US$400 and you make US$80 per sale, that is 5 sales.
+If visits come from ads, include the cost of the click. The [funnel and ROAS calculator](/en/tools/roas-calculator) shows how many sales you need to break even and what changes if the page converts more.
 If nobody is visiting yet, the page alone won't fix it. In that case, start with the [guide to marketing your business](how-to-market-your-business).
 ## What should you have ready before asking for a quote?
 Have three things ready: what you sell and for how much, who buys today, and what people ask before buying. With that in hand, any professional can give you a fairer price.
+Already have a page online? Run the link through the free [sales page analysis](/en/tools). It shows what is missing, and sometimes a small fix solves it before a new project.
 ## Frequently asked questions
 ? How much does a sales page cost?
 In my work, sales page copy starts at US$400 per page. The final price depends on research, length and extra pieces such as ads and emails.

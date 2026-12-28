@@ -24,11 +24,12 @@ People will land somewhere: website, profile or chat. Check that within a few se
 - how much it costs, or how to get a price;
 - proof that it works;
 - a single next step.
+If you already have a website, the free [sales page analysis](/en/tools) checks these four points and more, straight from the link.
 ## 4. Choose one channel, not five
 If people already search for what you sell, start with search: Google and your business profile. If they don't know they need it yet, start where they spend their time, such as Instagram.
 One channel done well for three months teaches you more than five done halfway.
 ## 5. Only then pay for traffic
-Ads speed up what already exists. If the page doesn't convince, you just find that out faster and at a higher price. Start with an amount you can accept losing while you learn.
+Ads speed up what already exists. If the page doesn't convince, you just find that out faster and at a higher price. Start with an amount you can accept losing while you learn. Before that, put your numbers into the [funnel and ROAS calculator](/en/tools/roas-calculator) to see how much you can pay per click.
 ## 6. Measure what changes a decision
 Likes don't pay bills. To begin, track three numbers: how many people arrived, how many got in touch and how many bought. If a term sounds strange, check the [glossary](marketing-glossary).
 > Find out at which of the three numbers the sale gets stuck. That is your next job.
