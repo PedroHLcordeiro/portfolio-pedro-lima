@@ -83,7 +83,10 @@ async function entorno(u, fim) {
 }
 async function ler(endereco, seo) {
   const ini = Date.now(), fim = ini + PRAZO, r = await segue(endereco, fim), ms = Date.now() - ini;
-  const o = { url: r.u.href, status: r.c, robots: String(r.h['x-robots-tag'] || ''), saltos: r.saltos, ms, bytes: r.corpo.length, comprime: !!r.cod, html: texto(r.corpo, r.h['content-type']) };
+  // Tela de verificacao contra robos nao e a pagina: avisa em vez de analisar errado
+  const cod = texto(r.corpo, r.h['content-type']);
+  if (r.h['cf-mitigated'] || r.c === 202 || (cod.length < 60000 && /<title>\s*(?:just a moment|attention required|one moment, please|checking your browser|um momento)/i.test(cod.slice(0, 6000)))) throw new Erro('bloqueou', r.c);
+  const o = { url: r.u.href, status: r.c, robots: String(r.h['x-robots-tag'] || ''), saltos: r.saltos, ms, bytes: r.corpo.length, comprime: !!r.cod, seguranca: ['strict-transport-security', 'x-content-type-options', 'content-security-policy', 'referrer-policy', 'x-frame-options'].filter(k => r.h[k]), html: cod };
   if (seo) try { o.entorno = await entorno(r.u, fim); } catch { o.entorno = null; }
   return o;
 }
