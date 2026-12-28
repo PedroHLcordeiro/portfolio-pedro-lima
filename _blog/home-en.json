@@ -141,9 +141,9 @@
  "pr8": "Rochelle-Fairdale: 363,419 views",
  "pr9": "Parkersburg: 323,568 views",
  "bh": "About me",
- "b1": "I started in sales, and that's where I learned what makes someone buy. For about four years I've worked as a copywriting and communication specialist, at an agency and directly with companies and experts, leading teams when the project calls for it.",
- "b2": "I hold a degree in Cyber Defense from FIAP. It makes me comfortable with technology, data and privacy, which matters in niches like SaaS and health.",
- "b3": "One rule guides my work: I don't make up data, numbers or testimonials. Everything on this page happened.",
+ "b1": "I've always loved stories. I grew up playing sports and reading a lot from an early age, because I wanted to understand how the world works and be able to put it into words.",
+ "b2": "My path started in sales. As a teenager I sold brigadeiros, a Brazilian chocolate sweet, on the street, sold online and ran online stores, including a stationery shop. That's where I learned what makes someone buy.",
+ "b3": "Then I earned a degree in Cyber Defense from FIAP. Studying social engineering and persuasion in college is what led me to marketing and copywriting. I've been doing it for about four years: direct sales to cold leads, positioning, content marketing and writing, at an agency and directly with companies and experts.",
  "kh": "Shall we find where your sale is getting stuck?",
  "kp": "It takes under a minute. I'll read it, study your case and reply by email within one business day.",
  "kalt": "Prefer WhatsApp? <a href=\"https://wa.me/5521974515911\" target=\"_blank\" rel=\"noopener\">Send me a message</a>.",
@@ -192,6 +192,14 @@
  "pr18": "Article with 12 cited sources",
  "xi2": "2 images",
  "xi4": "4 images",
+ "b4": "From technology, I brought data analysis into my copy. And one rule guides my work: I don't make up data, numbers or testimonials.",
+ "s5h": "Premium package",
+ "s5p": "Positioning strategy, copy, paid traffic and team guidance in a single project.",
+ "s5v": "<small>from</small><b>US$1,250</b><small>ad spend not included</small>",
+ "xi5": "5 images",
+ "pr19": "FeLV, the feline virus",
+ "pr20": "Purring isn't always happiness",
+ "pr21": "Olive oil in the dog's bowl?",
  "_pagina": {
   "title": "Pedro Lima | Freelance copywriter and marketing strategist",
   "ogt": "Pedro Lima | Copy and strategy that turn into revenue",
@@ -337,6 +345,18 @@
    [
     "alt=\"Print do artigo do Manual do Fim sobre chuva de granizo\"",
     "alt=\"Screenshot of the Manual do Fim article on hailstorms\""
+   ],
+   [
+    "alt=\"Capa do Reel sobre FeLV, o vírus que pode estar no seu gato\"",
+    "alt=\"Cover of the Reel about FeLV, the virus your cat may carry\""
+   ],
+   [
+    "alt=\"Capa do Reel sobre por que ronronar nem sempre é felicidade\"",
+    "alt=\"Cover of the Reel about why purring isn't always happiness\""
+   ],
+   [
+    "alt=\"Capa do Reel sobre azeite na comida do cão\"",
+    "alt=\"Cover of the Reel about olive oil in dog food\""
    ]
   ],
   "negocio": {
