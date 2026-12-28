@@ -22,7 +22,7 @@ function ler(fonte,info={}){
   $$('[class*=cookie i],[id*=cookie i],[class*=consent i],[id*=consent i],[id*=onetrust i],[class*=cmplz],[class*=cky-],[class*=minicart i],[class*=mini-cart i],[class*=cart-drawer i],option,datalist',corpo).forEach(e=>{if(e.tagName!=='BODY'&&e.textContent.length<corpo.textContent.length*.3)e.remove()});
   $$('script,style,noscript,template,svg,iframe,dialog,[hidden]',corpo).forEach(e=>{if(!(e.hidden&&ctl.has(e.id)))e.remove()});
   /* separa palavras coladas entre elementos, sem partir palavra montada letra a letra */
-  $$('*',corpo).forEach(e=>{const s=e.nextSibling;if(e.childElementCount===0&&s){const a=e.textContent.slice(-1),b=(s.textContent||'').slice(0,1);if(/\p{Ll}/u.test(a)&&/\p{Ll}/u.test(b)&&e.tagName!=='BR')return}e.after(' ')});
+  $$('*',corpo).forEach(e=>{const s=e.nextSibling;if(e.childElementCount===0&&s){const a=e.textContent.slice(-1),b=(s.textContent||'').slice(0,1);if(e.tagName!=='BR'&&e.textContent.length<=3&&(s.textContent||'').trim().length<=3&&/\p{Ll}/u.test(a)&&/\p{Ll}/u.test(b))return}e.after(' ')});
   const blocos=[];
   const vis=new Set();
   $$('h1,h2,h3,h4,h5,h6,p,li,blockquote,figcaption,summary,dt,dd,td,button,a,label,b,strong,small,span,div',corpo).forEach(e=>{
