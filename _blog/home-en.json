@@ -197,6 +197,7 @@
  "s5p": "Positioning strategy, copy, paid traffic and team guidance in a single project.",
  "s5v": "<small>from</small><b>US$1,250</b><small>ad spend not included</small>",
  "xi5": "5 images",
+ "xi6": "6 images",
  "pr19": "FeLV, the feline virus",
  "pr20": "Purring isn't always happiness",
  "pr21": "Olive oil in the dog's bowl?",
@@ -206,6 +207,8 @@
   "desc": "Freelance copywriter and marketing strategist in Rio de Janeiro. Sales pages, paid traffic management and YouTube scripts for companies abroad.",
   "imgalt": "Pedro Lima, copywriter and marketing strategist",
   "troca": [
+   ["Print do WhatsApp: o estudante de medicina veterinária elogia os roteiros, as edições, a atenção aos detalhes e os prazos, e autoriza publicar o feedback", "WhatsApp screenshot in Portuguese: the veterinary student praises the scripts, the editing, the attention to detail and the deadlines, and agrees to have the feedback published"],
+   ["<span>O que o estudante de medicina veterinária achou do trabalho. Mensagem no WhatsApp, dez/2026</span></button></div>", "<span>What the veterinary student thinks of the work. WhatsApp message, Dec 2026</span></button><p class=\"fbt\">“I’m really enjoying the experience. You have been a great professional, always attentive to the smallest details. I’ve really liked the help and the way you treat the project. The scripts and the editing have been very good, and you have delivered everything with high quality and within the agreed deadlines.”</p></div>"],
    [
     "aria-label=\"Seções\"",
     "aria-label=\"Sections\""
